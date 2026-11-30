@@ -32,6 +32,14 @@ GitHub 的 **Source code** 下载项是仓库源码归档。
 
 ![绿屏模式按键参考](docs/images/green-menu.png)
 
+**进入绿屏模式后，选择 MIB**
+
+![进入绿屏模式后选择 MIB](docs/images/green-menu-select-mib.png)
+
+**进入 MIB 后，选择第一个 INSTALL**
+
+![选择第一个 INSTALL](docs/images/green-menu-select-install.png)
+
 **重启快捷键**
 
 ![重启快捷键](docs/images/restart-shortcut.png)
@@ -121,4 +129,6 @@ GitHub's **Source code** downloads are repository source archives.
 
 - [Engineering mode buttons](docs/images/engineering-mode.png)
 - [Green menu buttons](docs/images/green-menu.png)
+- [Select MIB in the green menu](docs/images/green-menu-select-mib.png)
+- [Select the first INSTALL option](docs/images/green-menu-select-install.png)
 - [Restart shortcut](docs/images/restart-shortcut.png)
