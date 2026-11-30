@@ -2,20 +2,33 @@
 
 C7PA_1006_2 分发包与包内现有脚本。GitHub 仓库：`vag-mib/MHI2-C7PA_1006_2-Carplay-Maps`。
 
-## 安装步骤
+## 版本要求 / Firmware requirement
 
-1. 解压缩安装包。
-2. 进入工程模式执行升级。升级完成后进入绿屏模式，选择 **MIB → install**，然后重启。
+适配版本：**`MHI2_CN_AU57X_1006_2`**。低于此版本的车机，请先自行升级到上述适配版本，升级完成后再安装并使用投屏功能。
 
-**工程模式按键参考**
+Supported firmware: **`MHI2_CN_AU57X_1006_2`**. If your unit is running an older firmware version, update it to the supported version above before installing and using screen mirroring.
+
+## 升级包下载 / Download
+
+- [C7PA_1006_2.zip](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/C7PA_1006_2/C7PA_1006_2.zip)：仅包含升级文件，解压后直接得到原始升级目录。 / Upgrade files only; extract to obtain the original upgrade layout.
+- [SHA-256 校验文件 / SHA-256 checksum](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/C7PA_1006_2/C7PA_1006_2.zip.sha256)
+
+GitHub 的 **Source code** 下载项是仓库源码归档。 / GitHub's **Source code** downloads are repository source archives.
+
+## 安装步骤 / Installation
+
+1. 解压缩升级包。 / Extract the upgrade package.
+2. 进入工程模式执行升级。升级完成后进入绿屏模式，选择 **MIB → install**，然后重启。 / Run the update from engineering mode. After the update, open the green engineering menu, select **MIB → install**, then restart the MMI.
+
+**工程模式按键参考 / Engineering mode buttons**
 
 ![工程模式按键参考](docs/images/engineering-mode.png)
 
-**绿屏模式按键参考**
+**绿屏模式按键参考 / Green menu buttons**
 
 ![绿屏模式按键参考](docs/images/green-menu.png)
 
-**重启快捷键**
+**重启快捷键 / Restart shortcut**
 
 ![重启快捷键](docs/images/restart-shortcut.png)
 
