@@ -1,0 +1,1 @@
+VIN/SN request and licence verification utility. Existing request/licence protocol and public verification key retained. pc is supplied by M.I.B.; original rights and licence terms remain applicable. Corresponding source is supplied separately. No private signing key or issued personal licence is included.

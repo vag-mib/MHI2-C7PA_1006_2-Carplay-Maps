@@ -1,0 +1,13 @@
+This patched IFS-root-stage2 image for Harman MHI2 contains patches for:
+
+FEC - FecContainer.fec signature check is removed
+VCRN - VCRN check is removed
+CP  - Component Protection is removed
+
+Download more - Link to VAG MIB Mega Archive:
+https://mibsolution.one
+user:guest pass:guest
+
+Contact:
+Besuche DEB - www.digital-eliteboard.com - ONLY post in GERMAN
+Visit our Telegram Channel: https://t.me/joinchat/EHt4RRksHcMQk6Xi6tFaBw

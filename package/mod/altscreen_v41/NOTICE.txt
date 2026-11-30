@@ -1,0 +1,1 @@
+AltScreen V4.4.7 uses mib-cluster-map (GPL-3.0) and AltScreen/RGI components. Original notices remain applicable. FFmpeg 6.1.5: LGPL-2.1-or-later. M.I.B.: original GPL-2.0. Corresponding source and build records accompany the V4.4.7 Origin edition.

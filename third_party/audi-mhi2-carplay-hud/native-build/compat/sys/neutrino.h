@@ -1,0 +1,3 @@
+#ifndef _QNX_COMPAT_SYS_NEUTRINO_H
+#define _QNX_COMPAT_SYS_NEUTRINO_H
+#endif

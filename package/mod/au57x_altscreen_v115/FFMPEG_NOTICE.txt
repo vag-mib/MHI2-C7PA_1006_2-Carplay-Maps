@@ -1,0 +1,1 @@
+FFmpeg 6.1.5, LGPL-2.1-or-later. Corresponding source, COPYING licences and build recipe are supplied separately. Original copyright notices remain applicable.

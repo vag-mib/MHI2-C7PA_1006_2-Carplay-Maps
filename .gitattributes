@@ -1,0 +1,6 @@
+*.md text eol=lf
+*.json text eol=lf
+MANIFEST.sha256 text eol=lf
+LICENSE -text
+package/** -text
+third_party/** -text

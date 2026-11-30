@@ -1,0 +1,2515 @@
+[
+  {
+    "path": "third_party/carplay-steering-wheel-controls/.gitignore",
+    "sha256": "2a93110e92cbf03f6067171e2fbca8729048ac012f7ce7fdd81c49ce42417ed3",
+    "bytes": 1086,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/COMPATIBILITY.md",
+    "sha256": "f396497d48eb09b819201c8ec1d70a47811bfb426cfe10982fe822b4412b5a05",
+    "bytes": 7531,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/ControlsTest.java",
+    "sha256": "8a4a200c3cc604e84ca75060cb987b6e4b4b0fad5295b9916421f02f4b04d3c1",
+    "bytes": 10989,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/DEPLOYMENT.md",
+    "sha256": "bfcc654406adf068c9706e6e68240773e97b2574f8e2cb19da0b8ef8f0cc9562",
+    "bytes": 12297,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/INTEGRATION.md",
+    "sha256": "81ccf4bc3c4eede01ba06b17d02b82bd3c794d048a76e0ac9347e7116e343b1e",
+    "bytes": 5996,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/LICENSE",
+    "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+    "bytes": 35823,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/NOTICE.md",
+    "sha256": "32d2eaff044e4052588ef6f5c1ce87c32db752693625d580ce21f28f399cb666",
+    "bytes": 2392,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/PRIVACY.md",
+    "sha256": "76fc268b509f3511c693aaa7cca47076cad033a390bb1d52fb2036264b417d3c",
+    "bytes": 2180,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/PlaybackPolicy.java",
+    "sha256": "40c52f834f5641a349be726700a2e2d6eae89816840f352ddf12ed50733b25a7",
+    "bytes": 2368,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/README.md",
+    "sha256": "8e429fd21117566abebe8197d0e1b3338b2441003f7ab300ff740361c72f4670",
+    "bytes": 14830,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/SECURITY.md",
+    "sha256": "a72f183e9f7f72993844f8c53c556b2f595ae8dcbf1d8b164afb426005e9491e",
+    "bytes": 861,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/SteeringWheelControls.java",
+    "sha256": "ec2063f5e5636467142d1944b6b2d55c7d868b1f05eb2e28807b0832f0a3c563",
+    "bytes": 8235,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/ADAPTER-NOTICE.md",
+    "sha256": "48c3beb0323dbe824a1ddbb7def935ace417529829bbed21112647551f3291e0",
+    "bytes": 2250,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/GEM-INSTALL.md",
+    "sha256": "7b53f7475af3ea525d21a45466b99b2695fb03c1f9ff8fbc89b7d0a3040b328c",
+    "bytes": 8975,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/build_gem.py",
+    "sha256": "95f7d9638980abde9b7569980660eb73332775a86bafbe696ee62c1069a409d1",
+    "bytes": 8469,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/gem/mod/command.sh",
+    "sha256": "67c21d08209e8caa0c1284777deb07528544d4a8b0e9d4903d9ee22fe562b456",
+    "bytes": 474,
+    "mode": "0o775",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/gem/mod/steering-controls/manage.sh",
+    "sha256": "a8a5b3ea773d90000c2ea868f8c7b398095d700543840a9ba1f7b9982521e22f",
+    "bytes": 9349,
+    "mode": "0o775",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/gem/mod/steering-controls/once.block",
+    "sha256": "fdb4fbb8cba4463ae6ec16187667468226dbf3f015cf74578f5ab58d0aa37bed",
+    "bytes": 1384,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/gem/mod/steering-controls/permanent.block",
+    "sha256": "990f89005597c97df092b0183235bb99d9a07980a793df75af5ac4a44ee1f7a1",
+    "bytes": 451,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/patches/CarplayDSILifecycleController$DSICarplayListenerImpl.patch",
+    "sha256": "3a9c59bbf19fee811ae12a8f6a537be009aaf2770106e4782dd25471638b2ed1",
+    "bytes": 8727,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/patches/DSICarplaySafeProxy.patch",
+    "sha256": "37358a232c658b050d2c87682170e9bcd5b13a4c1dc4dc3df87cbd238751e5b7",
+    "bytes": 3347,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/patches/KbdListener.patch",
+    "sha256": "335005b3cd97ed4dd41388d086fafd745722bf735a3c0bd3615ef6991419e539",
+    "bytes": 16613,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/profile.json",
+    "sha256": "51b03c1c34e35aae237863fa9cfb8b14df9cc358adcc0db1c74ccc7779a95145",
+    "bytes": 2982,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/src/de/audi/tghu/fwkbd/CarPlayAudioFocus.java",
+    "sha256": "50f003e19837fc1fc31c5da098eea3e001825b6d596e5dcada71e1b18bc532f7",
+    "bytes": 7609,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/src/de/audi/tghu/fwkbd/ConnectionPlaybackPolicy.java",
+    "sha256": "cf6695b9fe521e518a88d39a5b6f3d46feed1d368a0f1b85816a7816af975267",
+    "bytes": 2508,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/tests/test_builder.py",
+    "sha256": "feb8b9d68e2c0a15e6bed6c5d3263f5ca7bab56f24ccf65fb1df0a07f79b6416",
+    "bytes": 1030,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/adapter/tests/test_installer.py",
+    "sha256": "c4f7c296726af9bff7ec5604899c928ee0350e874626a36a398731468558f28b",
+    "bytes": 9716,
+    "mode": "0o664",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/build.sh",
+    "sha256": "0dd432ca3ea519b1a9350910f118e24944a3b5004089bc575bfecef87ce1ad23",
+    "bytes": 667,
+    "mode": "0o775",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/carplay-steering-wheel-controls/test.sh",
+    "sha256": "3a64d77ccdd2aaafe68fd1a99861780a278e7d40da400835dc45c5b00d370c90",
+    "bytes": 415,
+    "mode": "0o775",
+    "upstream_commit": "c4b496e75ae855165751d2ac4725527d37f449e7"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/.gitignore",
+    "sha256": "c1beb2c3cd56f041e125572bb1147f7016539fa51b597f05f23e6ff5cc1c7980",
+    "bytes": 207,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/GUIDE.md",
+    "sha256": "54ee766d3cce91670572e93e62033c7911cc2dc61b50314f8cf87f24828aa1ab",
+    "bytes": 11449,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/LICENSE",
+    "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+    "bytes": 35823,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/NOTICE.md",
+    "sha256": "ccf2120fb8644d58a172a77b33d3bda90b9f2c6f0796525b7e1ed83546579cd0",
+    "bytes": 2470,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/README.md",
+    "sha256": "64570daebd719363ef14390b684738be7f15eb5ba91a45f340f7adf575cfc1ad",
+    "bytes": 5894,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/SETUP-SSH.md",
+    "sha256": "ed25e357e15ef34cdb6a291f3a40a9559c22841ed3017ef1bead6c48e2806c0c",
+    "bytes": 2867,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/install.sh",
+    "sha256": "49b467ace171b00d49a193bf53c58224e44cecf2e10dc4bcd471a69bc3b1e8b1",
+    "bytes": 1644,
+    "mode": "0o775",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/install/custom.sh",
+    "sha256": "d034d84cf217d1db67d89b55444d9614b5a4153eb761fab44a781fb6192133f5",
+    "bytes": 455,
+    "mode": "0o775",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/install/k3663-rgi.sh",
+    "sha256": "3f3353f618fdebc973aaed69c4077889ed157d297eafb69edfc4270805223712",
+    "bytes": 6874,
+    "mode": "0o775",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/install/mm-ipod-rgi.sh",
+    "sha256": "eb4806b6b96c6a238d566d4fccc2b6a4f38c9d1268fc65bd7609f4894fbb6f57",
+    "bytes": 757,
+    "mode": "0o775",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/install/ssh-off.sh",
+    "sha256": "7ec8823aa29e6892a336539b4c6893c37bc0ac4bcc046e241d8b8edf9dfbf065",
+    "bytes": 948,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/install/test-install.sh",
+    "sha256": "1ce2daf6dd3b7ff83e86bfe1ea831b1e8d6b7aaa1f874d2522d9cf51ce68cd6a",
+    "bytes": 2201,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/java-k3663/BAPBridge.java",
+    "sha256": "986ce4da5a2a1fb82e025009da446759803b418a54c4c2cb6223838588bf8ef5",
+    "bytes": 23790,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/java-k3663/TestTable.java",
+    "sha256": "de42d3719f6fb08ff93bebc117877c7092e19047ec7a5e8fc1782e56155c3f46",
+    "bytes": 1586,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/java-k3663/build.sh",
+    "sha256": "60c39b246ade3e6ff8a870708204964734deab046026fed46f602c377d33d0dc",
+    "bytes": 1196,
+    "mode": "0o775",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/build.sh",
+    "sha256": "bca36a970b2b2d6ccca2cbf96654d43ca72718b8a592d15e702282d27b91b148",
+    "bytes": 2709,
+    "mode": "0o775",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/arpa/inet.h",
+    "sha256": "79d8235d3bcd02c72123c5f72b10cb51e150c2bf46e95b7a5ba939b9df1e5ede",
+    "bytes": 326,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/ctype.h",
+    "sha256": "61c6500de02bffdafe16e231c8c8b9642d7b12936537e772540bfbd6538fc2bf",
+    "bytes": 278,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/dlfcn.h",
+    "sha256": "3f6672043cde3b122a5b3eda7e825d81831801f98a572030fa5129fcb4a18afd",
+    "bytes": 436,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/errno.h",
+    "sha256": "95c52a4e09dbec7d245c00c9097d474806f89413e10e656cebebc409021173fb",
+    "bytes": 468,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/fcntl.h",
+    "sha256": "ed8d63bc5696c89cc3de3d3f0a0855b09e9154009d1183b0fd4d150b3840a455",
+    "bytes": 568,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/netinet/in.h",
+    "sha256": "c334aa0145fe4ee6f7db28fe24ade92979e08e2f60c31c4d5ad55519717f40ec",
+    "bytes": 765,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/netinet/tcp.h",
+    "sha256": "2f7bcf396f1bc137964e885087544c535be35eb9b3f37b1ad2936494c4e79c1f",
+    "bytes": 166,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/pthread.h",
+    "sha256": "c3ba98c16b78ef5fbf53343e43b7c546e433a4bbcde1d44a7a7166e66a68648c",
+    "bytes": 2547,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/signal.h",
+    "sha256": "0c2ad88cefb2e926495e9add1088a98fb81327f9d4ad9ba66d0521f2b966b055",
+    "bytes": 1253,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/stdio.h",
+    "sha256": "7796fb19d75e23f9733874e99f25a66f56761ea6ede165908945268482a2f858",
+    "bytes": 470,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/stdlib.h",
+    "sha256": "03cdead4d8a2564b1f2ca7f616805ca5bc6fb8f9c699d73e6c8098972ce0208e",
+    "bytes": 648,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/string.h",
+    "sha256": "e4c6e1af89c981a0a60530d7eb04ea5ac60d20a3723a07186cdbb73aaf19db89",
+    "bytes": 883,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/strings.h",
+    "sha256": "ab22be9fd77c1b247a79a02d715b44be5d5398bd7ff486b5ab7e489ea128a83c",
+    "bytes": 260,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/sys/neutrino.h",
+    "sha256": "d6f724f819416224ec01efaed09d5157cafefaa21ad334f043cfa512d5188d7f",
+    "bytes": 80,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/sys/select.h",
+    "sha256": "fac5af2d838c2d237eab71e80b1fb158b4ca7afdd9da1566f641ac54ff2d19c9",
+    "bytes": 632,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/sys/socket.h",
+    "sha256": "b96af1ea6a6c1e8b768b1a75cfa0ac1378cc6d870f7185ba9e25b72bf61e3ac1",
+    "bytes": 1731,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/sys/stat.h",
+    "sha256": "06e7114bae7c348e100164a71eb6ebb63756b07c726f226d0485672b52f88957",
+    "bytes": 715,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/sys/time.h",
+    "sha256": "af73d3f9d7bdce894d283aaf836e3388a8aa668e18153dd2b8e5e2216420c392",
+    "bytes": 151,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/sys/types.h",
+    "sha256": "262f7d65f7fe0329e81261a9333a0267c98a26731a960514f0501884933461ff",
+    "bytes": 696,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/sys/uio.h",
+    "sha256": "65b33cf7b7f1b5b888af33de0e2c01b6a77eccf1344430fa544e2174f783a775",
+    "bytes": 303,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/time.h",
+    "sha256": "391b32fa462aec084a2f601246739ea77b1028cd0387effefcac2e8cbc3bb65c",
+    "bytes": 1001,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/compat/unistd.h",
+    "sha256": "77ef5ba0a98c76e2961e15dac39e2c6fb255ee44a959f2446bd8ba3a4071a1fd",
+    "bytes": 682,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/native-build/exports.map",
+    "sha256": "8c70e9501579f8463a973f94726a57eee92dc9f02d162b426c7b609a6acf1284",
+    "bytes": 155,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/patches/java-k3663-activator.patch",
+    "sha256": "567474c34f60bafb6ff7a44735d9e5a56db6b637d56eb7c4af7b2d42818a3b37",
+    "bytes": 3539,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/patches/java-k3663-routeguidance.patch",
+    "sha256": "a4548fb5e89a286bf393d7f4a5f4ea433628c0cd4ae35252cccbb7b8c166a9e0",
+    "bytes": 628,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/patches/native-k3663.patch",
+    "sha256": "1ce6ef3d935444c595b2a43c2591d36f11ee1ddad9476f700859ef8910b20ac6",
+    "bytes": 6100,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/tools/qnxsyms.py",
+    "sha256": "c7bce853226eba357f8b516c134af273b26f6d76d335a4fe2ee8e604aac3bad5",
+    "bytes": 1889,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/audi-mhi2-carplay-hud/tools/rgi_decode.py",
+    "sha256": "808148ab284f0d02cb093c6df235ab3c414501d9326af8179a18ab8c5ca5b170",
+    "bytes": 3648,
+    "mode": "0o664",
+    "upstream_commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591"
+  },
+  {
+    "path": "third_party/mib-cluster-map/.gitattributes",
+    "sha256": "615394b876ba18f102afa0350d11c154071629f5d9a47202086a1e99d74fb6d6",
+    "bytes": 256,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/.github/ISSUE_TEMPLATE/config.yml",
+    "sha256": "5002ceb185bc8eec1e794da50f558c55e58b63e563fd39a6bec2137c63661e19",
+    "bytes": 512,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/.gitignore",
+    "sha256": "e4b88440fa1ca6b3ff51e6d443d8603419920394ed78a32937fe8652197e9510",
+    "bytes": 257,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/CONTRIBUTING.md",
+    "sha256": "629e6510e89aadbe39bb1820ccc16df2a9a2675a4a9384840c7ab5d7e0c26973",
+    "bytes": 7342,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/LICENSE",
+    "sha256": "e06146fedda96ab6df0e81431b3e763f24709b1c763fff393ad0ce06f95d37f6",
+    "bytes": 35705,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/README.md",
+    "sha256": "f42bfd50cc9987811b37f26f6a4ad79479d9877aaec5b16fc204a065751df010",
+    "bytes": 11395,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/build_local.sh",
+    "sha256": "1a1b8b2889add3b44508b0969bcf777628498bec8ac644dd001460546958a884",
+    "bytes": 16855,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/carplay/carplay_cluster.sh",
+    "sha256": "908fa0b18cefcad9f45e56491fb931d9720da5c4f113ae9ed161b796f096c491",
+    "bytes": 3644,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/carplay/carplay_launcher.c",
+    "sha256": "375ea083a2e923a6e960bad1cdeacdb868b26ddf7ba4823a7331ee21a36bb883",
+    "bytes": 3610,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/config/gal_dualscreen.conf",
+    "sha256": "1d62c80a50d01c3cbe95649056e3e1cbce79325c0543a3648616030577d1c404",
+    "bytes": 32659,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/config/profiles.conf",
+    "sha256": "59f56542dd1c5dd598e98cb90997c889b3dabfe4240a8281780c8bf1eb786b2b",
+    "bytes": 16195,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/dmdt_flush/dmdt_flush.c",
+    "sha256": "aa14b33308aa8bb1f4ceed07ad803dd45b389c52cdc3aa8a493c0e850963f38f",
+    "bytes": 679,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/CarPlay.md",
+    "sha256": "8c991465adad454beb5215d41cd59773f918bd7aab7deaf48f7872555cae238d",
+    "bytes": 22018,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/Development.md",
+    "sha256": "d8adc9f9c5c2b97c5cb1abb6bcd026a880dc24ff3e14d978f845a63f6fbce9a7",
+    "bytes": 19200,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/FAQ.md",
+    "sha256": "c33aaee32b652495848f07f3bb76b6a70405f332a78eadf26ed64c49f2235f07",
+    "bytes": 43621,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/Features.md",
+    "sha256": "9cf798978abaca4cba8c27c22640965900a988cc28404908467232f87911612c",
+    "bytes": 9740,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/Install.md",
+    "sha256": "bd6db98e3f9caadce939bde0a212eb5432ac94dffb347460cf83b5d1312728d8",
+    "bytes": 22972,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/Settings.md",
+    "sha256": "a0c1b284d4b436f4b9cf3969088bd819122470ac313c8a5e2b15ffd8787c7cef",
+    "bytes": 23638,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/Testing.md",
+    "sha256": "8a399c8758694b87a0a5c235f651400dda1ec6dcc7b09f4889e40e19bfc876e9",
+    "bytes": 4672,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/Unit-shell.md",
+    "sha256": "a3955a9527e172e60f2edcd029850ab6000494e6cfe93409647619b9aa2c5e67",
+    "bytes": 8935,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/research/wireless.md",
+    "sha256": "2af748a4a5093a22723c5dd4958b164c28de444da1f8ab67c71ca4aa90649ef7",
+    "bytes": 3341,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/research/wireless_tests/read_only_checks.sh",
+    "sha256": "134cd7c7c61977999ece1575c8f435f041467ba51573efeaac5059f82e57e688",
+    "bytes": 2565,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/research/wireless_tests/wifi_test_1.sh",
+    "sha256": "bff8f9f504a9afc9af077c14a52c4be0f44d6d2c19514a9461d6eb5f0dfee9bb",
+    "bytes": 2883,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/docs/research/wireless_tests/wifi_test_5ghz.sh",
+    "sha256": "8f8ce602047860651e683b1fab3a59fb12ebaf0ec68acbcb1e8a9ffd75d923c0",
+    "bytes": 2658,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/collect_for_porting.sh",
+    "sha256": "6488dc4643bcd6ec2d96c893100cbdf82bb259966180932d9f8232e0355deb29",
+    "bytes": 5817,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/collect_for_porting_full.sh",
+    "sha256": "ef6e873d15751f721479c3b22acd8a50768dc20284368e9684d50703d4e1f322",
+    "bytes": 287,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/common.sh",
+    "sha256": "c2e7e2d954be7246c09d44e0457c6a73c902e4136583885d50cbea34507856c6",
+    "bytes": 9562,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/full_frame_1080p.sh",
+    "sha256": "c5929fd442643dd43bc11aa1328f22b2d5f9f79cfb35278ed0b5b505ce2c842f",
+    "bytes": 84,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/full_frame_720p.sh",
+    "sha256": "90fda0fd726cf44f24b173488d5ee507c6fab12f24aa975a33b5678dbfc8811b",
+    "bytes": 83,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/full_frame_off.sh",
+    "sha256": "561592a9e6b74f0598ab86ef507d255317e7314f64671c10ac02542d81c9d3e2",
+    "bytes": 154,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/full_frame_on.sh",
+    "sha256": "6efa0d49e62f529218a5b3fd1ea54229afcd122b1164b5134320dd58c46b3d3a",
+    "bytes": 157,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/hw_check.sh",
+    "sha256": "563c30b5154df976bc17817164ebc0012cfc90b033a2fa9c8da5886044858686",
+    "bytes": 747,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/install.sh",
+    "sha256": "9f04cedb15d24f1ffb269dedfa6a98ac292d0e837b813d5db7f12da21359fb27",
+    "bytes": 5193,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_hw_off.sh",
+    "sha256": "26c8f1a5df0bf3041b3060a14f97b3dc825a83b388fd2a878d6d6270325a560e",
+    "bytes": 196,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_hw_on.sh",
+    "sha256": "c54aa2e7c48ad088c2db124ae0dd7267af8116d5219e711e1fce2660d4893391",
+    "bytes": 549,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_keepmap_off.sh",
+    "sha256": "b490a4f4da095be012451d6732f43397ffc5529c3289b4e54b3a8d46952f447b",
+    "bytes": 181,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_keepmap_on.sh",
+    "sha256": "42f0625cf6c9bfeb6257cac83cf583988e2673d67669fd963510707ed2832b90",
+    "bytes": 255,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_map_off.sh",
+    "sha256": "46091de8960598b65ce369e33d93b737d6dc3301a378726f3dcaf923da66c017",
+    "bytes": 236,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_map_on.sh",
+    "sha256": "8b202c64c6e58bff5f0c84b512555f41fba24b109a2af3d1eccf04c8be743c27",
+    "bytes": 174,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_stats_off.sh",
+    "sha256": "6b638e698fab3791b71c4d6d5311d8ee2e47f467bf90f8067482b6cf2207a71f",
+    "bytes": 195,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_stats_on.sh",
+    "sha256": "45b6836eb61a0fbd7049fac08ee89c43e91416eddb93ca4b52b4c51a53411d47",
+    "bytes": 194,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_theme_auto.sh",
+    "sha256": "becc5678368ff08c3cadb97a138130ea200d30fbf87529a4a7ca33826e13e996",
+    "bytes": 194,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_theme_dark.sh",
+    "sha256": "d842a3947c2c7725fff30901d1de56b71eb9724707e587355ded2323a0a20d13",
+    "bytes": 184,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/opt_theme_light.sh",
+    "sha256": "6228ff2abfc464912a57144b2b63951561f10d5ea06d7bd0cc1bed31e5bb15f7",
+    "bytes": 216,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/savelogs.sh",
+    "sha256": "7b612cc9266b88d51d8ff7e342c74acc75b9f930247f9037a48e2064dbc31643",
+    "bytes": 371,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/status.sh",
+    "sha256": "a5e77062d51bfbc4c6783dd10ca58470c4720c26dfc365c6f8552ce24daf79a9",
+    "bytes": 5534,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/switch_to_turn_by_turn.sh",
+    "sha256": "e45dccf381665e055770eac1534a32be3754b6a51bfb8ab55fa60bd602d696f6",
+    "bytes": 947,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/uninstall.sh",
+    "sha256": "4783823c9e151f7e60f9f3bfc5d33331af3e0702d4264519a81203e811f6bab1",
+    "bytes": 1267,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/view_classic.sh",
+    "sha256": "5db8b810c5d3d4eab1939f0b5fbda633c915e19f83b0e3962934aa646c02ce04",
+    "bytes": 744,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/view_large.sh",
+    "sha256": "d920826f6aedc999b55a3479d6e529c2e5073a82f62ec264074517f3cd198e98",
+    "bytes": 740,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/GEM/view_sport.sh",
+    "sha256": "6f19ddc9a00edc53cc1f8dc96bda5bfc0f5519deb0ef4d4c6c178bc20ec56e92",
+    "bytes": 740,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/greenmenu/cluster-map.esd",
+    "sha256": "18820583faf2f9c78239ac5443f06848bdd6059cd1fb04410d6969824bd2a9a7",
+    "bytes": 5107,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/build.sh",
+    "sha256": "7d7c83c667701c88b849864a49bb8855319cecb290e4e63b007d1dc28c4416aa",
+    "bytes": 3043,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/src/com/mhi2/androidadio/AAJavaBridge.java",
+    "sha256": "a6ab5b400e3de47f3d7808315e54c2ad1dc58db0fc8169a6e912656bf5dbded1",
+    "bytes": 10423,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/src/com/mhi2/androidadio/AAManeuverProvider.java",
+    "sha256": "a9e97481526b223f4c64ea1366e5c82fa3dc82f2fe2ea4a2fad7238c3345cb99",
+    "bytes": 11062,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/src/com/mhi2/androidadio/AATrackProvider.java",
+    "sha256": "d9c1b301aa1a20c95dd80911ca9b8678467fa9ff7881f53e9f2bdd543412d2de",
+    "bytes": 61420,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/src/de/audi/app/terminalmode/smartphone/androidauto2/AndroidAuto2ListenerDistributor.java",
+    "sha256": "d48033693d09709e744e37ac69930a60ab025c997cced73421b25dc84ca4d1a4",
+    "bytes": 19417,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/stubs/de/audi/app/terminalmode/IContext.java",
+    "sha256": "04aefc007f8833ecede274ff74490ee532ea41eaacd5a631f505dd2cb54919ab",
+    "bytes": 215,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/stubs/org/dsi/ifc/androidauto2/CallState.java",
+    "sha256": "75555ad11cccc3a063bcdb163e2cf12c713c4fcdc49eed4cd19226cf6c31023a",
+    "bytes": 212,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/stubs/org/dsi/ifc/androidauto2/DSIAndroidAuto2Listener.java",
+    "sha256": "36bb341a41b91602d7103468e7a37319d5750e6bce76b6d096178d99254fedc5",
+    "bytes": 1263,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/stubs/org/dsi/ifc/androidauto2/PlaybackInfo.java",
+    "sha256": "249f234f61f4cc39c83b2e4cf0c449d058dc191bf3bb528e9a68251ea4e2390b",
+    "bytes": 215,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/stubs/org/dsi/ifc/androidauto2/TelephonyState.java",
+    "sha256": "c32dc2eafc3425c8815e6ad2632779a165e6feef324e7dfcba5b626665580385",
+    "bytes": 217,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/stubs/org/dsi/ifc/androidauto2/TrackData.java",
+    "sha256": "fea445ed5af24d799f291e3389d4dce7c3ec8ffe365260a4571e3610c9b9c870",
+    "bytes": 351,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/stubs/org/dsi/ifc/global/ResourceLocator.java",
+    "sha256": "78c5cdbd9d867c0c5244bc3ac2e9119eaae1027931fa4f96e6e7dbd99bf8bce6",
+    "bytes": 256,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/stubs/org/dsi/ifc/navigation/BapManeuverDescriptor.java",
+    "sha256": "13f3446e77fa9d9c020824e73331531b0f6a9f222a3d40030fc7ca34c742bfd4",
+    "bytes": 290,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/androidadio/stubs/org/dsi/ifc/navigation/DistanceToNextManeuver.java",
+    "sha256": "c773c393338a9d59e861af93f6923c374261dc6bf78b268488d8faad43741fb2",
+    "bytes": 297,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/gfxkeep/build.sh",
+    "sha256": "82c1c1e669ebe6871c2739f022eca5f87ce9c31f9254ebefac680bf5c8b13f59",
+    "bytes": 3902,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/gfxkeep/src/de/audi/tghu/navi/app/cluster/UpdateGfxState.java",
+    "sha256": "7369233fe41ed20ebee3948de94ba98afcce81f8e9cffa74bc9332194e1694a3",
+    "bytes": 862,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/gfxkeep/src/local/clustermap/GfxKeep.java",
+    "sha256": "e62ad02be61dce0b51293a5d19303c173d5c1739a74a468077b206a3230d5f71",
+    "bytes": 13568,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/gfxkeep/stubs/de/audi/tghu/navi/app/eventbus/IEvent.java",
+    "sha256": "dbc2c078384b3e22ee6d6680e81a3ebc4b3f62d31348e58a70b9eedc7c43122c",
+    "bytes": 205,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/build.sh",
+    "sha256": "f8b90abc888f17b18c5fab3827d0ccbf35f22735cde210047938479041171100",
+    "bytes": 3317,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/src/de/audi/tghu/navasia/app/NavAsiaModelListener.java",
+    "sha256": "d6a06cea32b49e0bb3f0df4ea5f0704da0f4f980ef532b68c0e795e60d086baf",
+    "bytes": 20531,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/src/local/clustermap/NavAsiaZoom.java",
+    "sha256": "7b7576c31a6fb730bc75c5746e224d31923219e7d2460321fb857698b0c03497",
+    "bytes": 2591,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/README.md",
+    "sha256": "ba0dd2faf7412a4ee3bd0aace1672308a374af10f6e080ac96ec08495e6731a4",
+    "bytes": 407,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/base/IFrameworkAccess.java",
+    "sha256": "a00def355948e5129afa0388ccf7882565163d1369913227e7fcc5d3dc71eda9",
+    "bytes": 218,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/HMIService.java",
+    "sha256": "98fa255ac918a63fb521ad48fa50ede17a547d17a7e9b60b16501ccc69788d1a",
+    "bytes": 95,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/AbstractListModelListener.java",
+    "sha256": "b44817d9948a90dde3daef55e308377e94741decd56f7be346dcd63b3ca0266a",
+    "bytes": 80,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/AbstractModelBank.java",
+    "sha256": "f4153465288bbe5c44fdb64134f5f9b037fd97acec194fe2ba7eb5ce210ea615",
+    "bytes": 149,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/ButtonListener.java",
+    "sha256": "38aa256a4aabb130c4eb4a17045a94ed02521359d85a699e26fbb3736dc34759",
+    "bytes": 196,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/ChoiceListener.java",
+    "sha256": "282f12390b93a14fdc2ae13096c618d164e689e4b13aa880c7168727724bcdbd",
+    "bytes": 143,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/HMIModel.java",
+    "sha256": "e5e3bd0f176e827765e5ec9f9ede4a59350daa84cb5e84de4875a8337da081ea",
+    "bytes": 63,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/IntegerListCell.java",
+    "sha256": "9de8c2f452c4a6bc5bcc002d98a7417180a9cf1d8a58dfb60a9445cd41185f43",
+    "bytes": 138,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/ListCell.java",
+    "sha256": "fb1152cc184ceca4ec8c12f9154d6af941c3818a0126bcb5f5f8b16586d8ba3b",
+    "bytes": 63,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/ListListener.java",
+    "sha256": "b74ab03e3cfaed78c9adbc356fc6272b0a06032e0bd8b717482d018114560d97",
+    "bytes": 221,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/ListRow.java",
+    "sha256": "54841c223655745f66be89ca3712ac3cc33db5746cc2f29ca330e56462542bb3",
+    "bytes": 67,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/MatchSpellerListener.java",
+    "sha256": "305cf22d8e8cb5101a8431ac2c2ca0be820bd6c3b2549534e4d78c49adac479f",
+    "bytes": 99,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/MatchspellerListenerAsia.java",
+    "sha256": "0b254ea07b34861b69035465e37a1ea08ab529b448a417fc6e88c148d0f69cd2",
+    "bytes": 345,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/RangeListener.java",
+    "sha256": "9d029655d221d15e824fc315008c71fbd88382399bb02ea56c35d05f5b1741eb",
+    "bytes": 174,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/SlidingListModelListener.java",
+    "sha256": "10304eec62c9dd9939bd937e90438364e71d1f276e6ae7985676f068fcdb6d39",
+    "bytes": 233,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/SpellerListener.java",
+    "sha256": "95cf21ad684ee2dabbd7ac0ada102244fd7467b3d319ecf3ebb3e529451a271f",
+    "bytes": 70,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/SpellerListenerAsia.java",
+    "sha256": "c54ff1e37b5e793de93085cefb35c5081f617a68c9858010000dcfba70160714",
+    "bytes": 219,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/SpellerModel.java",
+    "sha256": "0764a9698f08267f0b21430ce383e181f0aaa4a59039028f57fda55cc3336888",
+    "bytes": 63,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/TooltipListener.java",
+    "sha256": "74c8aa4c162cb910f95c9a3553b0709a1a93c016977c4c481895e67eb3f48480",
+    "bytes": 308,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/model/VirtualButtonListener.java",
+    "sha256": "e622f3220e68bd48e81874f4695f48e74024751454633a132d59d7da6cf95947",
+    "bytes": 467,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/modelaccess/ButtonModelApp.java",
+    "sha256": "21f640199f93fb8e64fc7e4715075500c5c4010922540d5ccd034cf2b5e3625c",
+    "bytes": 313,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/modelaccess/ChoiceModelApp.java",
+    "sha256": "338a9cd779d15007de24d7fccf0c96fc0d7b71a82c0ca6007c199d87abcce2bf",
+    "bytes": 273,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/modelaccess/LabelModelApp.java",
+    "sha256": "0b658f221537985da14317d97b809ee4c7b9878c7d2401c3737e37b1733307cd",
+    "bytes": 159,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/modelaccess/ListModelApp.java",
+    "sha256": "bb393f9a473e1be0facd0bd0aaf015dfab05c9ed29b53360da08a19e974503cb",
+    "bytes": 388,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/modelaccess/MatchspellerModelAsiaApp.java",
+    "sha256": "595085a40c0bc4d6257d412219e85faee9f00464593064edc31e188e4ca885df",
+    "bytes": 307,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/modelaccess/RangeModelApp.java",
+    "sha256": "e7da107ebbf6f7ddcc2f0657c172e41a907e20499807d4aa4b3b341bd6404f3d",
+    "bytes": 271,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/modelaccess/SlidingListModelApp.java",
+    "sha256": "b2570942977ccf14822b360d70cb0c010046bed6fd3987d8e38cc4bba2fbb34a",
+    "bytes": 248,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/modelaccess/SpellerModelAsiaApp.java",
+    "sha256": "63db126a4f654ced4b6a1e801cf567f3d43ccbd3e99e73eca5a55a815aa9983b",
+    "bytes": 233,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/modelaccess/TooltipModelApp.java",
+    "sha256": "80a60fd3893edb36f900cfd584639759cc1322cf039a5818bab6fa027a9e23c3",
+    "bytes": 222,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/hmi/modelaccess/VirtualButtonModelApp.java",
+    "sha256": "61c0352f53eccb1bfeb6be373d60c66efdadeaca4341605fe01774492f90eed9",
+    "bytes": 218,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/log/LogChannel.java",
+    "sha256": "dbb8e987034d591fedd880bdd4941d24a3cf249a22f50755ba21bcd05ca90e4e",
+    "bytes": 231,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/sysapp/ISysApp.java",
+    "sha256": "fa2475227ae353f79f0c7853e61bae431fe5402ea4b4b7be1407655e8d0d3788",
+    "bytes": 257,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/timer/Timer.java",
+    "sha256": "33fd95557f17e7dc7f66a76afd622485b9b6a0f46928ca2a809eccbd1ad5469d",
+    "bytes": 52,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/atip/timer/TimerListener.java",
+    "sha256": "51d55d5c95c2080aa18246873f254ea4f9ec319507714c74db70caf998b8c671",
+    "bytes": 133,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/tghu/navasia/app/ListConfigurator.java",
+    "sha256": "70e9e119dab838b9a95f44e5778c52b6d9bfe360f1853e76db56d8ec569ce4e5",
+    "bytes": 138,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/tghu/navasia/app/NavAsiaApp.java",
+    "sha256": "06e8c560d91febd9a6f455192a7065083b7cb327295dc6931e3a7bb529e739f7",
+    "bytes": 1244,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/tghu/navasia/app/NavAsiaListRow.java",
+    "sha256": "c87d275fe81d722ef31c100a0e78d9a1e0902b7fcbe3717107f18a4b56597db1",
+    "bytes": 177,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/tghu/navasia/app/NavAsiaModelBank.java",
+    "sha256": "dff9cf4b2e94684b6f93346f55ee013733253e9eef826624c261f8919107cf35",
+    "bytes": 208,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/navasiazoom/stubs/de/audi/tghu/navasia/app/SpellerConfigurator.java",
+    "sha256": "274e02626a6c445b644c735cb10f41b29eb2873def9265871e275678124a2fa7",
+    "bytes": 144,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/wheelzoom/build.sh",
+    "sha256": "7edf165f473628f39f21744db4f4d5056f5a8a3b6791266cf9b30b7ba8bd0197",
+    "bytes": 3569,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/wheelzoom/src/de/audi/tghu/navi/app/map/CtxShown$ZoomUpdateDelayTimer.java",
+    "sha256": "859c19b7bffb8bb65a33582a081b3362916c35a507c2b6c1bc4e4362f109576a",
+    "bytes": 13115,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/wheelzoom/src/local/clustermap/WheelZoom.java",
+    "sha256": "ab26c90c6004baa3892ab45a4e8dd3b192fd087f249643f87dec5b724f18663a",
+    "bytes": 5958,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/wheelzoom/stubs/README.md",
+    "sha256": "cf77b80d774386243c177341f5686c492f1f4387bfa89b38320a33693dcc6913",
+    "bytes": 276,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/wheelzoom/stubs/de/audi/atip/timer/Timer.java",
+    "sha256": "d77133cdf1e60b827963d0288db940aba7e73c72ae38f795e9976656a46e0554",
+    "bytes": 232,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/wheelzoom/stubs/de/audi/atip/timer/TimerListener.java",
+    "sha256": "51d55d5c95c2080aa18246873f254ea4f9ec319507714c74db70caf998b8c671",
+    "bytes": 133,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/java/wheelzoom/stubs/de/audi/tghu/navi/app/map/CtxShown.java",
+    "sha256": "8e606ab9292cc53c11dcf9c2c3cbb5ae96c7457be9183f4422c3877d048366b0",
+    "bytes": 180,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/player/opengl_gpu.cc",
+    "sha256": "eae943e4308e800044efe325b8c28b7f62ac581f5e86c5fa3aa82520bdd533da",
+    "bytes": 144452,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/player/splash.h",
+    "sha256": "386f329b4024f683e1e8e619bab3ee88f4e63f08b721786e118dbee395bcbe2d",
+    "bytes": 7407,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/player/splash/splash.svg",
+    "sha256": "68bc8362a8121a3fa832d4978cb6e5ce2099d55fc3694f4c81b02eae59edfcfd",
+    "bytes": 892,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/player/splash_art.h",
+    "sha256": "b544d6e94e794c800eee3d89c713bb005042941bd0ee3d628c6ed27f6fcdc88a",
+    "bytes": 491589,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/collect_logs.sh",
+    "sha256": "1b6860a775a7055dae79c2f5a9e5da159840fcc3183616b66c2a6559ed5ef7ca",
+    "bytes": 10626,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/disable_hook.sh",
+    "sha256": "02f51b5a0319ea2101f1ae4c05c021672f1ca2e47070d58724dd607f6766f455",
+    "bytes": 12407,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/enable_hook.sh",
+    "sha256": "ec4a1cc5670086181445398b838ff02a5db7dd2468b119fe5c7d825498d33a2c",
+    "bytes": 107387,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/experiments/zoom_test.sh",
+    "sha256": "a6d48adb9ab4f299de98519892901ecf8da506ccc43583ffb3dfd25412b6f950",
+    "bytes": 2511,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/full_frame.sh",
+    "sha256": "07d333528dc35ebf8aa55188f892fc28e94b7765224a3a5f80009813dda739b5",
+    "bytes": 7105,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/hook_status.sh",
+    "sha256": "6a5c34aa322c816d306a7151935e701bb404beb8eb8c8084cca0fb1f892bb503",
+    "bytes": 9995,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/lib_app_mount.sh",
+    "sha256": "efa08709f65a3469be94ea6d8f3ad7a81d868cbf78de89d723d1eb9f3057f2ab",
+    "bytes": 4093,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/lib_cluster_frame.sh",
+    "sha256": "3f745fde1a85ff2a7df55f693327387f8d3ffdcbd31061a02dfd63f7026042c6",
+    "bytes": 6162,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/lib_keep_settings.sh",
+    "sha256": "bb18880b241ab628cd4a3f26ccfedb3e2927c3a5fb565e904837ba201801c9c2",
+    "bytes": 4471,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/lib_resolve_hook_log.sh",
+    "sha256": "1e60f1476778b9f36f0b419fea2dd7bc154015db0d1f8b3261733fb3c3778836",
+    "bytes": 701,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/lib_unit.sh",
+    "sha256": "cfc192da646fc842741d3edd65b55453fe8eb43f48d5f0e8125ac03613e3140a",
+    "bytes": 4259,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/lsd_jar.sh",
+    "sha256": "bc9279e12e8b2590be7385a8561b987814a4e8d16bd9d663d32c05e7263763fb",
+    "bytes": 16639,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/menu_switch.sh",
+    "sha256": "584122659701eb146720b56b957aadfd41b873c5d541d904c9cc3685e06282bb",
+    "bytes": 2842,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/turn_by_turn.sh",
+    "sha256": "bbb9ef5084a18f954885cfd94b8673907f51eca33250acc427a66c405705645f",
+    "bytes": 2964,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/unit_probe.sh",
+    "sha256": "701b9bd6090b3953fe243cd0b2a2016c44932101ee38a7cde9cb2d1feb222270",
+    "bytes": 11965,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/scripts/window_fix.sh",
+    "sha256": "ffac465b7147df822c68b7f91431737509a379241ee0ce6dd58ff7d72d25b149",
+    "bytes": 2493,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/firmware_profiles.h",
+    "sha256": "a74e7f821357ef701407c9cb030a8ea7421b03be4815985bd8f6b08f3485c6a0",
+    "bytes": 3850,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/focus_ctl.c",
+    "sha256": "47f2d3b2e14488e7f38b109519ebef1109ee6506fe7300605d476422ec7c0cee",
+    "bytes": 34846,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/focus_ctl.h",
+    "sha256": "ec6e69e6671a8989b4aaf0d74b43b0c63970c5bff162a55583a0879302834eea",
+    "bytes": 2278,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/gal_hook.c",
+    "sha256": "6f88a135368979030c2a5af84afe0982e94a0727ac905dad2815def6e35f35b0",
+    "bytes": 46218,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/gal_hook.h",
+    "sha256": "dd6ee56bae46d789e6f076669714c7def036f42bca9761912184fcfa9d45a71e",
+    "bytes": 7016,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/hd_frame_geometry.h",
+    "sha256": "d82ca5fa6b1d977f32ce7af65dd0d835d70e5226efbaaf4034b02e4ae1d78b07",
+    "bytes": 1356,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/nav_translate.c",
+    "sha256": "d8b5ee69016685cefeb9792162b9301096fc9e3ef892c40e55543e4ae15170d1",
+    "bytes": 12187,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/nav_translate.h",
+    "sha256": "c767eca60b9dff23f7141e7a0836bd31b5c100a2a718311bd99e06fc7ae3f402",
+    "bytes": 1194,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/profile_table.c",
+    "sha256": "a6c8bd4aac29b9d5b52d59f0b6d2b2ac4cadc96b29ecc5378b331ceecb3bb506",
+    "bytes": 2232,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/vc_player_mgr.c",
+    "sha256": "e2d0cf539cc8c5f2916bcb441d525642cbae113a868b5007367b662e9ee1be12",
+    "bytes": 34025,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/vc_player_mgr.h",
+    "sha256": "97ab4791ae72884f58ccb5e02d1d8bbf4242a21767bad45809976bda9ca40bed",
+    "bytes": 1095,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/vc_stream_out.c",
+    "sha256": "6b530dbb54c9daa5d94a28f68caef7ecbb9d5c55046e2a643c781d913c30a080",
+    "bytes": 42991,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/vc_stream_out.h",
+    "sha256": "b3c38f47176902be0c60f6f0c3dad94b26eab8ae40230b914aa4faf76eab128b",
+    "bytes": 2481,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/video_insets_payload.h",
+    "sha256": "8454bb8e34969d6fdeeba062c0f47bb18f677c45a80be8b195f917e4f496e38b",
+    "bytes": 2173,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/src/video_sink_hook.c",
+    "sha256": "b1cd0bbdc87f3f765aba872384892a82a380e73e2439421c1632eb11da5c8a9a",
+    "bytes": 154614,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/swdl/finalScript.sh",
+    "sha256": "c3468dcd26202ea8791496b692da5eca4d38b4847cb7c75cb702ca791a7bfc22",
+    "bytes": 1840,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/swdl/update_run.sh",
+    "sha256": "faf078fbb81d7e0a2d238cea3a24a6737a32dbda2dd290693fe2e3c9f9fd1f35",
+    "bytes": 4312,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/ack_every_frame_test.c",
+    "sha256": "794d04c04c94283a2694c8a05d11733f0ad3ebaf04153affde136e14c802731f",
+    "bytes": 5093,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/cluster_frame_test.sh",
+    "sha256": "8289320e175b41d951a24458f80d68384a7899d58d0d2fde84b096f24de54f13",
+    "bytes": 2090,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/README.md",
+    "sha256": "4d042d460011c2c77dc208e4177329565314a9dbe104f248e09e934419ec22ea",
+    "bytes": 510,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/de/audi/atip/base/IFrameworkAccess.java",
+    "sha256": "20d4ad11f4564b514fc6638942fc5a422c925df02b93eb6108335a6eff55933a",
+    "bytes": 111,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/de/audi/atip/hmi/modelaccess/ChoiceModelApp.java",
+    "sha256": "6046550d9baedcca96e8c0868654a86f57548c3d36955658935e85edd3aa4327",
+    "bytes": 121,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/de/audi/atip/sysapp/ISysApp.java",
+    "sha256": "d994562525908bfdf49ae3f480091457cb72a2532f2171f0939744160cebddde",
+    "bytes": 134,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/de/audi/atip/sysapp/SysConst.java",
+    "sha256": "ea35c58868eb984d094ba3fcf502af9653a04b7c2e67ea6e58c9fe78571c6f67",
+    "bytes": 155,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/de/audi/tghu/navi/app/Calls.java",
+    "sha256": "387d81b93abab5c36a980b9800eaca1fbeb686054f8c83032523afbe25e2ade7",
+    "bytes": 220,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/de/audi/tghu/navi/app/Navigation.java",
+    "sha256": "80c513e4c8b8b4f02211037e36649cde2f856b781ea1e2e61d6fd0ef7bb73b9b",
+    "bytes": 1779,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/de/audi/tghu/navi/app/cluster/ClusterService.java",
+    "sha256": "87352a439b58a9031bb9f5761f2ad0aa36c497bf50bd0338fad6fb4b936fa487",
+    "bytes": 228,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/de/audi/tghu/navi/app/cluster/ClusterViewMode.java",
+    "sha256": "3418fd3466eb355a65f8d012124a8cd8ba4fad9c833d69590a39b55d099570ea",
+    "bytes": 241,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/de/audi/tghu/navi/app/cluster/GfxStreamController.java",
+    "sha256": "a2ac11cece200c1e4a90029b49379267335618d5f272522aa6f311db039cb713",
+    "bytes": 521,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_fakes/de/audi/tghu/navi/app/eventbus/IEvent.java",
+    "sha256": "3f8473aace12167df29b0d838b9c1a927295efdb79a710ae14b1d0fd2a3f4dfe",
+    "bytes": 69,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/gfxkeep_logic_test.sh",
+    "sha256": "9975a8ec2e25dcb6d802d03c615884e7193e11d2ed63cb8dd96a4d56106f1a9f",
+    "bytes": 4202,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/hd_frame_insets_test.c",
+    "sha256": "e9947c17b8d47d0a9cd546ce0b1d6d6cb60a3ce9b48650b01b8de81e68617e7d",
+    "bytes": 1614,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/hwdecode.allow",
+    "sha256": "1353d79f7cc97f4d86f15d642050226a2d7121eda736e06dfa48a15fdc2d62cf",
+    "bytes": 100,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/lsd_jar_test.sh",
+    "sha256": "881fc9a5f23513f6fafa958b015e4c77a0c9536465f7df462e69d8773283ef1e",
+    "bytes": 9116,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/nav_translate_test.c",
+    "sha256": "b2848fbc76b0aa4e88fdcab4773e8c721b60457e5af00ea8cbab987cf26adbec",
+    "bytes": 6950,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/navasiazoom_check.sh",
+    "sha256": "5f836435066134a3f3c25691c719906cab6a5feaa2935bc2db4ef18a884531a8",
+    "bytes": 1292,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/profile_check_test.sh",
+    "sha256": "069bff80a7fe46567aa07b7813cc92e9d229d3efca9fe4d729a583934546b830",
+    "bytes": 487,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/regression_guards.sh",
+    "sha256": "3b253dc49ba55b0f0a98ef07d4c3a4192b6778ef3196d05406ff3f8023b0af0a",
+    "bytes": 10434,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/sda0.allow",
+    "sha256": "e787e4c45b225a4ffec31a1fa09b10b5edb15d8da6e7565bad749d4797982293",
+    "bytes": 478,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/unit_shell_lint_test.sh",
+    "sha256": "0b2848f0ca706c53d060184998d0d0ff335d3f86100d1929640c09e60d59ee40",
+    "bytes": 2691,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/unit_sim/Dockerfile",
+    "sha256": "8db0e888b601b70ab16b73785ce247cf36eb1a57100e6aad0d1285290c35e9ac",
+    "bytes": 1881,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/unit_sim/add_unit.sh",
+    "sha256": "e5c19eab2486e7fc80b5074c006037166dbdf852b1e679408d854caf190ad2c9",
+    "bytes": 852,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/unit_sim/make_unit.sh",
+    "sha256": "5540e2edf66ee6fde412bd9882049adc3875c65af63904c12238f825a703ae3a",
+    "bytes": 3131,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/unit_sim/probe_compare.sh",
+    "sha256": "194df489f747213599f639bf1d00e3b3324210ddd8f5c99bc85e2a4feda3b244",
+    "bytes": 1553,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/unit_sim/run.sh",
+    "sha256": "9f9ad80df924e93e6154dfaf9a070a2b8106e345b56101cf3a7c8af5122d43ca",
+    "bytes": 3971,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/unit_sim/scenarios.sh",
+    "sha256": "e8979c28c4389e330d9d866211f0cce2a01af7d2df211f24b1169cdfa70e2862",
+    "bytes": 6869,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_check.sh",
+    "sha256": "14b8d719b9a51100fe86b21d805eb12bc1501aae884fdcb916bac9e2c022997d",
+    "bytes": 760,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_fakes/de/audi/atip/timer/Timer.java",
+    "sha256": "adac0ce2f1cf431085e54304041f04e87f004e311f1bde7ab04bd0ff1b5457c4",
+    "bytes": 496,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_fakes/de/audi/atip/timer/TimerListener.java",
+    "sha256": "51d55d5c95c2080aa18246873f254ea4f9ec319507714c74db70caf998b8c671",
+    "bytes": 133,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_fakes/de/audi/tghu/navi/app/map/Calls.java",
+    "sha256": "d0d5b6f06311e9e899b6d4ea95c3ff6dad9f121c0d0cf8539243a2d4614cf349",
+    "bytes": 202,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_fakes/de/audi/tghu/navi/app/map/Context.java",
+    "sha256": "b2825219979337b4d12153ccb43926d201c1a45b22b9bb82998c45d1b9bd1100",
+    "bytes": 175,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_fakes/de/audi/tghu/navi/app/map/CtxMapInKombi.java",
+    "sha256": "e2a26683bea9eaa5b3b0af840880ea24996c42546f863a4e88ae7b00e86f6f89",
+    "bytes": 201,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_fakes/de/audi/tghu/navi/app/map/CtxShown.java",
+    "sha256": "784774330edeae61e8760b3e58e7237e57139bd3cb0a184baae78b9d94fc32c5",
+    "bytes": 781,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_fakes/de/audi/tghu/navi/app/map/GUIInterface.java",
+    "sha256": "7e42763b1d6edefd5dafee785d2ec17987a0d208086e790afec8120ad80ae1b9",
+    "bytes": 622,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_fakes/de/audi/tghu/navi/app/map/MVRequestControl.java",
+    "sha256": "edce9747dbd006a8c637dc67e59aa6043ace443cdb858dec23b7bcca74a4eed9",
+    "bytes": 166,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_fakes/de/audi/tghu/navi/app/map/Map.java",
+    "sha256": "412cca5171014d97990e9510851fe4d9f7ba1207b53d9d73ce4c4aef3b6ae9bc",
+    "bytes": 163,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tests/wheelzoom_logic_test.sh",
+    "sha256": "8a66597377781349f9714e30201d9de375567896bcda0a3fe2d728a417ca255c",
+    "bytes": 6007,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/after.jpg",
+    "sha256": "2a74ca95d220ded0b87359a049c2776cf6ebe48088b16836c63ee9022b7c3d86",
+    "bytes": 2789599,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/before.jpg",
+    "sha256": "261764262753a79557efc8fe4a728436cd815f7e160f209b05c1a6bb11c00545",
+    "bytes": 44739,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mhi2_altscreen_carplay/LICENSE",
+    "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0",
+    "bytes": 34674,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mhi2_altscreen_carplay/PROVENANCE.md",
+    "sha256": "f2579fbc9aad4dc71ebf28970490d1b6424758fbe774516920651fd84f15dd8a",
+    "bytes": 2469,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mhi2_altscreen_carplay/include/alt111.h",
+    "sha256": "dabcc98aa95b1c6b3cb5484d26c2b27d6ae5853e8d64cd6faadc256663305a5e",
+    "bytes": 6826,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mhi2_altscreen_carplay/libaltscreen111_gen2.c",
+    "sha256": "2ed9b0e7f8e8e394988c5416d29b69515bc7dbfffcaaa41e5db6a79d4879bc8d",
+    "bytes": 150674,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mhi2_altscreen_carplay/src/alt111_control.c",
+    "sha256": "0b315260a39822e13308b0d54f97ee0013fcfda946ea0b940dd5434c16317a6d",
+    "bytes": 5502,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mhi2_altscreen_carplay/src/alt111_profile.c",
+    "sha256": "c2e1e4b8c64145075eee8833ab0894bf380107410daa78deab3165daad70d008",
+    "bytes": 2347,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mhi2_altscreen_carplay/src/alt111_resync.c",
+    "sha256": "19f9ed3fba4cd41a70b748671ff5a63f9af356c8d1ee502f53c70ba271189356",
+    "bytes": 4110,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mhi2_altscreen_carplay/src/alt111_video.c",
+    "sha256": "3cc52a39a8604a9720fa8a40687f43feec0c490b84a65c10456f3dcc131d814e",
+    "bytes": 11011,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-android-auto-vc/LICENSE",
+    "sha256": "a06b279ed2856c63360ac038aea68bf4b48c6ca1da033f0d4997fd524ca12bc4",
+    "bytes": 1063,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-android-auto-vc/README.md",
+    "sha256": "052c149bc8123984964d7acff3aac2653ab72660973c26bdbbd1a25b27b6f94b",
+    "bytes": 6469,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-android-auto-vc/VCAndroidAuto.jar",
+    "sha256": "3f38cf44e470da977dfb9d2c7ec3b3ff8dc01d16b52a9d12fb32b6bdfc024afb",
+    "bytes": 67941,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-android-auto-vc/VCAndroidAutoMusic.jar",
+    "sha256": "703569c9715561cc017a7101b040f289c9d1bcc5ae6b5b2bdeebc8332523ee37",
+    "bytes": 51553,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-android-auto-vc/VCAndroidAutoMusic_K3342.jar",
+    "sha256": "67b8c00cb2a7a7a6c22645f7ef2692f55df0cd0bbf893bdb41ae4ef7671497f4",
+    "bytes": 51251,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-android-auto-vc/VCAndroidAutoTurns.jar",
+    "sha256": "4fa2f2b947fe39fcfc3b4e29704dbf4ffba76e3b47b22b53ba006090bebc5899",
+    "bytes": 67914,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-android-auto-vc/VCAndroidAutoTurns_K3342.jar",
+    "sha256": "237f5c55a7c2c65b7b3bb96c9f6fcd9be66e321051800331cbeee3f10bd4d2c3",
+    "bytes": 67395,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-toolbox/LICENSE",
+    "sha256": "8fa5ace7edfaf45d564dd3584336e1d7fc0379105208d4fb2ab6d43b8307981a",
+    "bytes": 1065,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-toolbox/NavActiveIgnore.jar",
+    "sha256": "a4803f7fd008152aca19d4e00b8b45789ac18dccf4cf405d129ce02297982ffe",
+    "bytes": 27179,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-toolbox/README.md",
+    "sha256": "456f67f7c2a56b0499e8c5ec8b49dfbbabcec990828ba04327c709fc3c25b116",
+    "bytes": 547,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/mib2-toolbox/metainfo2_signed_header.bin",
+    "sha256": "e6faf5fa19e31ae2a38b455e45268fc554f974f4e6ca2829709d5610c6f41d16",
+    "bytes": 899,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/navactiveignore-audi/LICENSE",
+    "sha256": "6f935bf788330d1c33ebf3ddb4b947ea9fd8b1727eb6e514e54863f3fa881284",
+    "bytes": 14939,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/navactiveignore-audi/NavActiveIgnore.jar",
+    "sha256": "c962834de249459209f7c1aa4210f6b4179e563bad84e39e1312e4848278fd46",
+    "bytes": 2645,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/thirdparty/navactiveignore-audi/README.md",
+    "sha256": "d8eea52b1ae78bb98dfa0d09fe68906717894f8b471a1873a5a36542ca796a08",
+    "bytes": 1157,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/StripFrames.java",
+    "sha256": "dc6b31215ad8e1ee4fc95bf3a82ebcd916921013441eded605991b2c5a64871f",
+    "bytes": 1275,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/WheelZoomCheck.java",
+    "sha256": "14a8d135e0136d79ee16adbf47a7f1b83638b6ba32d8374f1f80bfef08244565",
+    "bytes": 16718,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/armre.py",
+    "sha256": "31ac81ac6cfa92585921f66f306f7373929ac82aba2b95f1f6253a93d1daa57f",
+    "bytes": 4523,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/bytecode_diff.py",
+    "sha256": "0b4850d303b6531c38e25f824795db53caaefcdae365a3bd72eaa6dc4334ed35",
+    "bytes": 4364,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/check_scripts.py",
+    "sha256": "5e2e5c612d28565a755ef6dcbf6230f2898d3d184eee1ae5dcbe669ec50932fb",
+    "bytes": 2586,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/docker_image.sh",
+    "sha256": "d02784804f3b5a44ee55ccffd1e1ee8612947f08ef0b65bd8d7cc754255c50e6",
+    "bytes": 1715,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/ffmpeg_qnx_aligned.sh",
+    "sha256": "05764b947b928f24c6acdbf97e63d295016c6875008770a2b5e74dbb912f5a4a",
+    "bytes": 3180,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/find_profile.py",
+    "sha256": "a1929a91dc7883ee305a5889fd2fc51359bb1900b7864ad133180f9a3874605d",
+    "bytes": 11689,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/make_metainfo.py",
+    "sha256": "392a9fa9b2bd42d6e69dfff74a550c30da3e79ece3a2e15334cc9a73b7172644",
+    "bytes": 3267,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/make_splash_art.py",
+    "sha256": "0131874ac836f61bfbf6b048a9a367080403fdd36dd13494ae17ed18b812e33d",
+    "bytes": 2979,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/neon_audit.allow",
+    "sha256": "e95e71d3382bfd40fe42ecff08116886f58ec3a15799c21faddec98a899033f5",
+    "bytes": 927,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/neon_audit.py",
+    "sha256": "84c6531f215a4e4ebfc3b1c25c01cd07b8693483310f6d4302408b07acb188a8",
+    "bytes": 2479,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/nvprobe/clip_800x480.expect",
+    "sha256": "f6bf062462638ec98cb0825f3cfef4ec3eaef342d0fa404a0fae4414b2bc7c12",
+    "bytes": 638,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/nvprobe/nvprobe.c",
+    "sha256": "0e0e97daf40e8eb273508c3602b63ca68f7cbd10b97ff29c47e2fe995f860eb1",
+    "bytes": 21000,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/profile_check.c",
+    "sha256": "0e556838bff443d5a89f566eea1622aa7b0a5c3d4cbfb2814024839097949ac3",
+    "bytes": 5795,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/qnx_cc.sh",
+    "sha256": "476209e8e3b31e7b3a67e72af1317f858560a2833d85e7b6cf741d7616657296",
+    "bytes": 961,
+    "mode": "0o775",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/requirements.txt",
+    "sha256": "baa49db588d226fb3f4e47fdaa46cc6fac4a04a6534dd19efbae65164c109ace",
+    "bytes": 12,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/unit_shell_lint.py",
+    "sha256": "6fc3daf24400a571430e3e345ac30bb3a221b9630572c2d5c04c3ea4c1e1e079",
+    "bytes": 11342,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mib-cluster-map/tools/unit_tool_options.py",
+    "sha256": "714da10b9a4e0b79ae5d51dd049d612726cbcf61c365a9dbce4de60975210270",
+    "bytes": 4267,
+    "mode": "0o664",
+    "upstream_commit": "831236d867a1080d32f4188f7b78baccf526d652"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/.gitattributes",
+    "sha256": "efea4dd2282e4235f335b5ddc8cdf2c0f636bfc833309fac9bfc00ae1fae690c",
+    "bytes": 136,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/LICENSE",
+    "sha256": "b3586ab6150def52632ff1b1a119f52d4a79e305016acd41b0c9581108bce6b3",
+    "bytes": 1084,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/README.md",
+    "sha256": "5484199ba1f91f4bd8796d6a34b8b9c10e54fecf24838744cd49dbe88491ccd1",
+    "bytes": 35455,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/custom/greenmenu/mibstd2-carplay-vc.esd",
+    "sha256": "5d5126cf17e5a90199b2adc267206cfe46dea42ac14e19224e1cea5b3ba4db9b",
+    "bytes": 1420,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/custom/greenmenu/scripts/cpvc_install.sh",
+    "sha256": "0d7d46e2b1e05a2958c6f420beb46a35df3a133f7f61f1156334e81f613c6af9",
+    "bytes": 10755,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/custom/greenmenu/scripts/cpvc_install_debug.sh",
+    "sha256": "5a640a69db455f80b669276e4de2d6eebc1d5fa3c00114b9bfa5abeb2c5993c8",
+    "bytes": 217,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/custom/greenmenu/scripts/cpvc_lib.sh",
+    "sha256": "f99c8c5ff0b22e74670bc5cb6cbe91edcdd3a9458df143b7fcd75315feca9d1e",
+    "bytes": 17899,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/custom/greenmenu/scripts/cpvc_logs.sh",
+    "sha256": "430e864854de4b175e7b7af9838746b44b8d4b7a1914f0c3f20aa449427f7e70",
+    "bytes": 4577,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/custom/greenmenu/scripts/cpvc_state.sh",
+    "sha256": "78c1082804e0dc6cc62d5b7d678e52376cb971287eea53b2575ba0fbbd6bffa2",
+    "bytes": 4002,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/custom/greenmenu/scripts/cpvc_uninstall.sh",
+    "sha256": "e32dd67f2a0a8fd3b075fcd8342c47bf71ec683ac531c74aa80fc79a2cc889dc",
+    "bytes": 8073,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/1.jpg",
+    "sha256": "cfaa280e9c330c4d489573a7c05885101d8e767af213fc6a5db06631a83b3b63",
+    "bytes": 50598,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/10.jpg",
+    "sha256": "66566dca5349d584c869081adeaee734217a803d725e54a184b647d15a4d37dc",
+    "bytes": 69151,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/11.jpg",
+    "sha256": "926236709d56dcb2e754aa520329eec2207eda98d98eb097fe0baffdbeb6fa00",
+    "bytes": 42637,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/12.jpg",
+    "sha256": "baa9699555b579a35ffda7933665fc7daad65afc51b7aad1f942269f5e715887",
+    "bytes": 60530,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/13.jpg",
+    "sha256": "4d85ea2ac6a1a06a13f419930c9d486cbffcd001a98a659c0403c3c8651ed495",
+    "bytes": 43238,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/14.jpg",
+    "sha256": "3671689f5c30193918085b0e8370e122ef1f0545a585717a83e00228a4fb005d",
+    "bytes": 50916,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/15.jpg",
+    "sha256": "7ae3b33591c7091dbfb6268108288cf93c159fc4e5b794524ef7892684dceeb6",
+    "bytes": 90383,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/16.jpg",
+    "sha256": "b1d63f1166be2b964e7603423549a7fa676f644bf763f3d74fd44c9454b5d66e",
+    "bytes": 107007,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/17.jpg",
+    "sha256": "4acfad29becf91b6443797811fff2f8f2c90e563f5a6b885d5c8d1f7bb3b1dd9",
+    "bytes": 102096,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/18.jpg",
+    "sha256": "9974cd2e11a35369a5ddb87950e3b7dc58574255bffaaebf33a536a0c93fcf5a",
+    "bytes": 109576,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/19.jpg",
+    "sha256": "a452bc9d9dec3ba32cadb562b01d5efdc25c9c8d80dffeb32074fac5cbcbd8b6",
+    "bytes": 65042,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/2.jpg",
+    "sha256": "456ebe2f7da9e6deb25d60c1a1bbc3c7413dffb2a59c1beab45518d433da9072",
+    "bytes": 54934,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/20.jpg",
+    "sha256": "4ac31971eb337ae3dd5daf8f86aa750d204a977d681fdde98d0ce2d5d1dced8f",
+    "bytes": 60608,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/21.jpg",
+    "sha256": "1ea253384b8aa76b700784583f345a9558e4bcb7e2ee17318a840746d2e7cbb6",
+    "bytes": 54025,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/22.jpg",
+    "sha256": "dc53f38d047af51d9850f65848edc1e0ef6140171f02f8c6d13db31eab734380",
+    "bytes": 122898,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/23.jpg",
+    "sha256": "f100f79e2352bf30a1bbaf7566caa70ba919e472c76536072d0cb799b4f4c876",
+    "bytes": 150886,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/24.jpg",
+    "sha256": "7c3aa16a40b0a9efb2f8ba8c42d8b2d3d95277a63d1c0bb8ef6fa14e6fbc888a",
+    "bytes": 96250,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/25.jpg",
+    "sha256": "64742d8ffd3e3e06c1455557bcfdc9f91566ec9f28dc6a69762ff3e89f7219aa",
+    "bytes": 126780,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/26.jpg",
+    "sha256": "fc91368ea2ddab78643bd0dc4e1af8473554bcfb9475c6184fd7780f2987a69e",
+    "bytes": 168682,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/27.jpg",
+    "sha256": "433c4e4090a4b27581195ceb056a86a6bbbe4867c4c66c81ffaab944d76a6323",
+    "bytes": 139547,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/28.jpg",
+    "sha256": "8e8066557164e0daa319fbe5f4e5cd41920a798bc1b069a6db2300a96a46d27e",
+    "bytes": 175992,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/29.jpg",
+    "sha256": "73b18b0ac44ba38f713ac088bf7cbbb0cd45fc6410be20c1d27bdac84e11b631",
+    "bytes": 61000,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/3.jpg",
+    "sha256": "01802a19f8fd3a136c6af0e7d0ac0e904ff129646fc7ec12ce05bd4e9d9a2198",
+    "bytes": 73409,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/4.jpg",
+    "sha256": "78a59711b5167bc5941c1a077c8fcba0f6f3391b0b6d58ed36bde2ad2cf8ff53",
+    "bytes": 127684,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/5.jpg",
+    "sha256": "5d23da6e33c30b22157782e3b315f998bbc1fd6bf2fdb97bee30eb2dcf3ffc53",
+    "bytes": 88870,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/6.jpg",
+    "sha256": "863f70b790148715de84b0fcc4baee337e1d0022e33a4cb8bb42c8d6037b58fb",
+    "bytes": 50459,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/7.jpg",
+    "sha256": "89d9b39181d626a7c9be6979e1966ccdc9e7e23d01a7c280ab97ba595e72c307",
+    "bytes": 42466,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/8.jpg",
+    "sha256": "fe3dd0b6f2cca98961f4405d02f2cee0fee9f4c1a6e7c3f61f3e12514d6909b5",
+    "bytes": 78151,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/pics/9.jpg",
+    "sha256": "2b009b2755ed6396605ed747c5658e0f4183c88eef3055c97f5534332e8798bd",
+    "bytes": 51332,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/src/cover/cpvc-cover-elf.c",
+    "sha256": "41f02233fe8e05516e50e1660e91223e5299a8e2f60151b3283c6a28f7817307",
+    "bytes": 38294,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/src/java/com/mst2/carplay/bridge/BapStr.java",
+    "sha256": "d943f785287a614e6bb7785656f22abde214536529ac751200c21e29c202e7ea",
+    "bytes": 2318,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/src/java/com/mst2/carplay/bridge/Mst2Asl.java",
+    "sha256": "b479612f16915da7dc76d184f62d2de0d059a194af963b66077099e9dcd57c08",
+    "bytes": 2398,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/src/java/com/mst2/carplay/bridge/Mst2Log.java",
+    "sha256": "377001ffae835e930447d0ab307f8b26531b9a56ff7d71abd63b410144de2b01",
+    "bytes": 2693,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/src/java/com/mst2/carplay/bridge/Mst2NowPlayingBridge.java",
+    "sha256": "4b9d081332aa156ac06b86c1d9947b023ae3f68b888c87fe9c29fa75e7264d00",
+    "bytes": 55525,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/src/java/com/mst2/carplay/navi/Mst2NaviBridge.java",
+    "sha256": "c879a92937797987092444489b1018f15e68c01ad65809dfe766d2408bf9ca31",
+    "bytes": 10443,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/mst2-carplay-vc/tools/cpvc_clean_logs.py",
+    "sha256": "4fb0164da0c26ee01a6ceda3be4054a91e3ece75bbc62915f4ddd1e78fd418f2",
+    "bytes": 16714,
+    "mode": "0o664",
+    "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  }
+]

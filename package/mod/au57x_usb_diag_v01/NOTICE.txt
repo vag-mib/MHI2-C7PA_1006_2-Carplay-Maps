@@ -1,0 +1,1 @@
+USB snapshot diagnostic utility. GPL-3.0-or-later. Original copyright notices remain applicable; corresponding source is supplied separately.

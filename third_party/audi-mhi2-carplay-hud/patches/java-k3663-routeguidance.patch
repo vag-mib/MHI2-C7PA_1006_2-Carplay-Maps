@@ -1,0 +1,16 @@
+--- a/java/src/routeguidance/RouteGuidance.java	2026-10-20 23:22:49
++++ b/java/src/routeguidance/RouteGuidance.java	2026-10-20 23:22:49
+@@ -276,10 +276,9 @@
+         hasRouteUpdate = false;
+ 
+         CarplayBus.getInstance().off(CarplayBus.EVT_RGD_UPDATE);
+-        if (bap != null) {
+-            bap.dispose();
+-            bap = null;
+-        }
++        /* K3663: keep the bridge; a CarPlay reconnect (adapter <-> cable, replug) calls
++         * start() without init(), and a nulled bridge left the HUD dead until reboot. */
++        if (bap != null) bap.onStop();
+ 
+         Log.i(TAG, "Stopped");
+     }

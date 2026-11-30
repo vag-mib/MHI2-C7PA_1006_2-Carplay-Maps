@@ -1,0 +1,15 @@
+# Local credentials and device-generated data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.lic
+id_rsa*
+id_ed25519*
+logs/
+backups/
+.DS_Store
+Thumbs.db

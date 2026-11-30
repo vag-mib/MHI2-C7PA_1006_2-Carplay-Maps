@@ -1,0 +1,12 @@
+# Your unit's files and build output never belong in this repo (they are Audi/Harman/QNX property).
+unit/
+upstream/
+out/
+mmi-backup-*/
+*.jxe
+*.so
+*.so.*
+*.jar
+*.bin
+rgi-table.txt
+rgi-capture.txt

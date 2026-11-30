@@ -1,0 +1,62 @@
+[
+  {
+    "name": "carplay-steering-wheel-controls",
+    "url": "https://github.com/darth-j/carplay-steering-wheel-controls",
+    "feature": "方向盘按键控制与长按事件处理",
+    "author": "Skywalker (darth-j)",
+    "license": "GPL-3.0-only；适配器中的 OEM 上下文保留原有权利",
+    "commit": "c4b496e75ae855165751d2ac4725527d37f449e7",
+    "snapshot": "third_party/carplay-steering-wheel-controls",
+    "included_files": 29,
+    "excluded_paths": [],
+    "upstream_files_modified": false
+  },
+  {
+    "name": "audi-mhi2-carplay-hud",
+    "url": "https://github.com/ekuka86/audi-mhi2-carplay-hud",
+    "feature": "HUD 与仪表逐向导航箭头",
+    "author": "ekuka86",
+    "license": "本项目原创部分 GPL-3.0-or-later；外部依赖分别适用原有条款",
+    "commit": "8c0b2e78ef174f4f5c7caacd4e3909e2d8f23591",
+    "snapshot": "third_party/audi-mhi2-carplay-hud",
+    "included_files": 44,
+    "excluded_paths": [],
+    "upstream_files_modified": false
+  },
+  {
+    "name": "mib-cluster-map",
+    "url": "https://github.com/MacsInSpace/mib-cluster-map",
+    "feature": "CarPlay 仪表地图画面",
+    "author": "MacsInSpace 与上游贡献者",
+    "license": "主项目 GPL-3.0；随附第三方目录保留各自 GPL 和 MIT 等许可",
+    "commit": "831236d867a1080d32f4188f7b78baccf526d652",
+    "snapshot": "third_party/mib-cluster-map",
+    "included_files": 240,
+    "excluded_paths": [],
+    "upstream_files_modified": false
+  },
+  {
+    "name": "mst2-carplay-vc",
+    "url": "https://github.com/xPaiiN/mst2-carplay-vc",
+    "feature": "仪表媒体信息与专辑封面参考",
+    "author": "xPaiiN",
+    "license": "MIT 仅覆盖原创代码；de.vw.* 原厂派生类保留原有权利",
+    "commit": "5c104d183bf04c7223e986cb5728bcd077735577",
+    "snapshot": "third_party/mst2-carplay-vc",
+    "included_files": 46,
+    "excluded_paths": [
+      "custom/java/cpvc-bridge.jar",
+      "custom/java/cpvc-cover-elf",
+      "src/java/de/vw/mib/asl/internal/carplay/common/CarPlayGlobalProperies.java",
+      "src/java/de/vw/mib/asl/internal/carplay/common/NavigationHandler.java",
+      "src/java/de/vw/mib/asl/internal/kombipictureserver/usecaces/CoverArt.java",
+      "src/java/de/vw/mib/bap/mqbab2/audiosd/functions/ActiveSource.java",
+      "src/java/de/vw/mib/bap/mqbab2/audiosd/functions/CurrentStationHandle.java",
+      "src/java/de/vw/mib/bap/mqbab2/audiosd/functions/CurrentStationInfo.java",
+      "src/java/de/vw/mib/bap/mqbab2/audiosd/functions/CurrentStationInfoChinaJp.java",
+      "src/java/de/vw/mib/bap/mqbab2/audiosd/functions/SourceState.java",
+      "src/java/de/vw/mib/bap/mqbpq/audiosd/functions/CurrentStationInfo.java"
+    ],
+    "upstream_files_modified": false
+  }
+]

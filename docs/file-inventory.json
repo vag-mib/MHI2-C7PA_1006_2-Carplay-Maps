@@ -1,0 +1,2132 @@
+[
+  {
+    "path": "_Swdlautorun.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kind": "text"
+  },
+  {
+    "path": "ALTSCREEN_CARD.ID",
+    "bytes": 55,
+    "sha256": "8995bb072d302e692097ea68a45bb3bf7f9ca84c4c84507d011e299a0b4fd08c",
+    "kind": "text"
+  },
+  {
+    "path": "apps/addfec",
+    "bytes": 9753,
+    "sha256": "ade469364f1f6f15a099d5f60e2ba3c72490c7d5584cd76015a0f9f441026a1a",
+    "kind": "script"
+  },
+  {
+    "path": "apps/addimage",
+    "bytes": 4230,
+    "sha256": "94b618afddc0956acbd47bb319ea4938bf2590507f2d6297bc4b13a4b43ecb1c",
+    "kind": "script"
+  },
+  {
+    "path": "apps/allversions",
+    "bytes": 16356,
+    "sha256": "f0aa8ab381fbfefc8ef83cf4f81e9a9c56346b0167608d2d3214222b4e5a070d",
+    "kind": "script"
+  },
+  {
+    "path": "apps/ambient",
+    "bytes": 5170,
+    "sha256": "f978578d6d4caaca01ee646c2ae3dabe1e683d5f5344fb1b07a2a82f22583b3d",
+    "kind": "script"
+  },
+  {
+    "path": "apps/amp",
+    "bytes": 5112,
+    "sha256": "451db95506dfd3ef21b059e7a7a35698b1e8e725b25583cb8431b45ca5fded0b",
+    "kind": "script"
+  },
+  {
+    "path": "apps/backup",
+    "bytes": 22484,
+    "sha256": "c29c04885d6fcff1c6816699454ab2914309c147118e864df9374700a0bce589",
+    "kind": "script"
+  },
+  {
+    "path": "apps/backupplus",
+    "bytes": 13985,
+    "sha256": "5b1ff4ceaab31a9e78d7d4e8478e1eedcd01a9d13359c57350e36f44db8171b6",
+    "kind": "script"
+  },
+  {
+    "path": "apps/beta",
+    "bytes": 1763,
+    "sha256": "d161252ce415f20dc463c995f240fdfbf13e7353ba16e49d9200fa0725a49784",
+    "kind": "script"
+  },
+  {
+    "path": "apps/carmodel",
+    "bytes": 2089,
+    "sha256": "ae877f1f0da806a94c7aefcc78bd989ac0b2af9bac8b58010fa7808e368977d2",
+    "kind": "script"
+  },
+  {
+    "path": "apps/carp",
+    "bytes": 3551,
+    "sha256": "439a508188c92fb1e4a601ddd002745f4163c79e2ad90fac7aa62d67ce21a910",
+    "kind": "script"
+  },
+  {
+    "path": "apps/cleanup",
+    "bytes": 2250,
+    "sha256": "c4734986b0d61bcf7af0730c00cf43dddfc4bfd259c82e9e817fb21397c1ca70",
+    "kind": "script"
+  },
+  {
+    "path": "apps/crc16",
+    "bytes": 3140,
+    "sha256": "2ce8f380d4e4bbc37cea278004c2cc754991c9acaffe85ce553756572cf4cd18",
+    "kind": "script"
+  },
+  {
+    "path": "apps/delnavdb",
+    "bytes": 2463,
+    "sha256": "ecac01ce6d47dd305cadb7478aa2ca4e4222e71edbfcbabee93bf28454013b8a",
+    "kind": "script"
+  },
+  {
+    "path": "apps/dmenu",
+    "bytes": 2319,
+    "sha256": "de9c39671d792db08fc06c2ab202a1d96d0f905bb439440c4f80dd03942e61fa",
+    "kind": "script"
+  },
+  {
+    "path": "apps/edittmc",
+    "bytes": 8396,
+    "sha256": "bf03ec531ab8e7cf86e98339c92ff49e86a31f24c02c754b6aeee4b4560cc0f3",
+    "kind": "script"
+  },
+  {
+    "path": "apps/eeprom2bin",
+    "bytes": 2523,
+    "sha256": "a6bc46a396ede69a5e433bf9840e668aebc8b54377042f1cdd2fbf353090824a",
+    "kind": "script"
+  },
+  {
+    "path": "apps/fecel",
+    "bytes": 5311,
+    "sha256": "0ae8ad78049a5ce2d8879327bb604e9eed139206f34f527811da7ed6e337888b",
+    "kind": "script"
+  },
+  {
+    "path": "apps/flash",
+    "bytes": 10433,
+    "sha256": "3dddb28cdd380efd53f779a13373a16fd628706be20f7c39d544714cd2eda375",
+    "kind": "script"
+  },
+  {
+    "path": "apps/gem",
+    "bytes": 2490,
+    "sha256": "49e6a51331ad77309006f0ac79eb020a0214de5921b83b98e332de1fd8f51d34",
+    "kind": "script"
+  },
+  {
+    "path": "apps/hex2ascii",
+    "bytes": 2134,
+    "sha256": "7adb1750db22b85c30b871a6626984c2f4591f9248f5a7842d7f003624a52588",
+    "kind": "script"
+  },
+  {
+    "path": "apps/hotspot",
+    "bytes": 2577,
+    "sha256": "baa957618e4d18fdc700d0c952043c3f712ef6f33d7c3f7ada4fa454c160e201",
+    "kind": "script"
+  },
+  {
+    "path": "apps/ImageMod",
+    "bytes": 8306,
+    "sha256": "e01066428a092d983a3e1640d0d52ce7ce8bab49683a542a98b2cfcf09bbbbed",
+    "kind": "script"
+  },
+  {
+    "path": "apps/installjava",
+    "bytes": 9958,
+    "sha256": "6d0659bdcacd8a4c7f0728678ca6a3861cbcdda5526a80fdff46901a70b2e1b7",
+    "kind": "script"
+  },
+  {
+    "path": "apps/launcher",
+    "bytes": 5657,
+    "sha256": "3604f94fe355dd859f43053942835b2ae4043f0015a1c76b1bdde9ca51970422",
+    "kind": "script"
+  },
+  {
+    "path": "apps/mounts",
+    "bytes": 2216,
+    "sha256": "0531cafe4991997ed35483dccf06efee2b33ab245674b8dd178e0537b2b2cc7d",
+    "kind": "script"
+  },
+  {
+    "path": "apps/navon",
+    "bytes": 3384,
+    "sha256": "c9dfc04e51613e606a7523afab9dfdf55c193f789ab071e19d668f982f7ef3ae",
+    "kind": "script"
+  },
+  {
+    "path": "apps/obd",
+    "bytes": 2513,
+    "sha256": "3d325dd571f6a4f00ab91ab4cf4d3658947b8b4ca334c3b45be7e6586cdf26ee",
+    "kind": "script"
+  },
+  {
+    "path": "apps/offset",
+    "bytes": 4925,
+    "sha256": "7c0f58d5530e901fc083eefb685772ada66052a86b1f53a8f54aa6a5e9581aa1",
+    "kind": "script"
+  },
+  {
+    "path": "apps/pers",
+    "bytes": 2954,
+    "sha256": "0abedb6c93e515438a2b02ea57e7c9e4dbfa595059726f10657ac5947f451389",
+    "kind": "script"
+  },
+  {
+    "path": "apps/pwset",
+    "bytes": 2236,
+    "sha256": "45bd03fe6293160dab691db86709f42b7b8d3bfc66fee8639287a426ec247319",
+    "kind": "script"
+  },
+  {
+    "path": "apps/rccd",
+    "bytes": 2403,
+    "sha256": "6d56d4f379ab11afe0b9d63d7a4cc59807ad2a4094b3c755ad01b0f5a86bbb36",
+    "kind": "script"
+  },
+  {
+    "path": "apps/reboot",
+    "bytes": 2961,
+    "sha256": "b18428edd560ea89cebe906ffaefbaf2ddf4adacb88906e7805acc7198da3e8d",
+    "kind": "script"
+  },
+  {
+    "path": "apps/restore",
+    "bytes": 4182,
+    "sha256": "ebc6d3d2eb2f66b63be7305bf58644e865200f33f90fd00d4e082f1b74058a14",
+    "kind": "script"
+  },
+  {
+    "path": "apps/sbin/bc",
+    "bytes": 73206,
+    "sha256": "07ba66d1f6026fe7c937907989d5e8f753e08112d4307b476c97d4ba51b6ff92",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/beta/bc",
+    "bytes": 126752,
+    "sha256": "f5655f3c7d1a0fe9b8f775fe1c0e78dd98e1f4c15e7f0a35121de2e11e754577",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/beta/dd",
+    "bytes": 289363,
+    "sha256": "b8ce229196339a2506d49a10d4b043b34e041e27ed24645f95ce09ab764eeb3b",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/beta/gzip",
+    "bytes": 183444,
+    "sha256": "62f0da1e9aefae7a9ae6ec0beb524ef127ba9952cb1c2b06c7c37982144d3172",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/beta/micropython",
+    "bytes": 869396,
+    "sha256": "b1fa2f0226fadb8cbdf89cbd6e595511b8f6348cfbe2cf6ae01e9a145ff52fa2",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/beta/sed",
+    "bytes": 288248,
+    "sha256": "d5fc5455afaaed1f15e5dd8caf1cd6b69ad977379e310166d1c5aa4f682ae159",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/beta/tee",
+    "bytes": 258335,
+    "sha256": "3b51f9eecd3db444b42d16c1fbcebadf00be0bc2ee3ad13d1611486b2f7fc44b",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/beta/updatePersistence",
+    "bytes": 60448,
+    "sha256": "248ac025d002333c0473f87399a91aeb282e4a757902f9bd8856fba6232e6c18",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/beta/xxd",
+    "bytes": 77352,
+    "sha256": "22898752cb3dda92825741580a14853d8cfc6a5804ee37d0d91d5fcbe14022eb",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/cut",
+    "bytes": 14626,
+    "sha256": "9a5523d59cbd524c6d96fbdc2abae677f5a2c698b4084761ef7ac270363faa39",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/dd",
+    "bytes": 19439,
+    "sha256": "21c41f76760bbadc89b03a7f6feeec04ba09cff33d6bd62d3ad1ee54a9c4b14b",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/dumb_persistence_reader",
+    "bytes": 77280,
+    "sha256": "7da4a871586a035ef4f4e80999d5d81313506560ad945ad39807ff115e6b9f92",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/flashit",
+    "bytes": 15571,
+    "sha256": "7a1b89a356ba08475759aa6022807e36b44fc2a416e58fc5b21ba05f2eb8ff1a",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/flashlock",
+    "bytes": 14064,
+    "sha256": "cb5bcc4b2248b80f148d497e69302448b51f4fb23f58ec8abe09ae62106343f3",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/flashunlock",
+    "bytes": 14056,
+    "sha256": "2865fe12dd40f54a61f43015bc81cb284b59fe091cf94e54a6870d31257930d4",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/gzip",
+    "bytes": 118042,
+    "sha256": "1d96352b405617ecd320cd808efa4d84e80e245456e3330d7f8fb6ca33892e15",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/pc",
+    "bytes": 49033,
+    "sha256": "c2376826b41bb02b7bf1aa7b3eef541124a2ef19a99dd64c069fd40c416c03c0",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/rdiff",
+    "bytes": 297018,
+    "sha256": "e9ce4f2ca279084f46795b453dbe85ed79c505da82514f1b4f8e4edcfc686bab",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/sed",
+    "bytes": 199663,
+    "sha256": "8edf492a7fb2756e83a73cc3cc226a4a45f5277fa8677ca57b518e3d17399669",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/sha1sum",
+    "bytes": 11935,
+    "sha256": "da4393d1553c659fbb8d2c7eb872ffa00fae518a3103b4b81d780b915c8ad4b2",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/tee",
+    "bytes": 8889,
+    "sha256": "23649e78bd29ed9e3e17c34fec110abf74d01feac7bee794e79544c05c2d70b8",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/updatePersistence",
+    "bytes": 60448,
+    "sha256": "248ac025d002333c0473f87399a91aeb282e4a757902f9bd8856fba6232e6c18",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/sbin/xxd",
+    "bytes": 24261,
+    "sha256": "d18383d9f93af63c512b1ee0363a375a90605393df29956f8e7c51931eb9861e",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "apps/setlang",
+    "bytes": 18618,
+    "sha256": "40177e0f30bccc645be4e8406ead4655c11708decf58900d823d53f1c72ccf12",
+    "kind": "script"
+  },
+  {
+    "path": "apps/setlc",
+    "bytes": 3857,
+    "sha256": "c6a6b11d5815a88ab6cb4965ff5806b55af95b0e15ac8b7cfcecf84b96acf635",
+    "kind": "script"
+  },
+  {
+    "path": "apps/setreg",
+    "bytes": 6501,
+    "sha256": "266ccc69f0687c78f02f13174f7ccf5258276a910351882b567e25d15fe7fc8f",
+    "kind": "script"
+  },
+  {
+    "path": "apps/settrain",
+    "bytes": 7457,
+    "sha256": "c051fa164a9ccc55ebd64850618e83538b971ce193e19fb0df598e945d667911",
+    "kind": "script"
+  },
+  {
+    "path": "apps/setvariant",
+    "bytes": 5447,
+    "sha256": "536388cbbfb3871b72ff5606a9bfb794e119760d4d67f0c6c2a01c3838d3ec46",
+    "kind": "script"
+  },
+  {
+    "path": "apps/showimage",
+    "bytes": 3095,
+    "sha256": "88cd789b4c142c2525823afb60fcc3de7a2dadb248b4d580f78995dfa023e528",
+    "kind": "script"
+  },
+  {
+    "path": "apps/showlog",
+    "bytes": 1874,
+    "sha256": "4408f51af3ed8701593273cee457f0ec8f5adcdbe0b1fa37ab5790d7730fd42c",
+    "kind": "script"
+  },
+  {
+    "path": "apps/sshd",
+    "bytes": 3696,
+    "sha256": "3a77a405b4a3627d0b736c7613bf84d9a3df67e5b0c8e072c0575af0b0898010",
+    "kind": "script"
+  },
+  {
+    "path": "apps/subwoofer",
+    "bytes": 14866,
+    "sha256": "5714d9c6b0ade19accb74046a9ae5d4df93be054a2f90b41234b62d8925c99bc",
+    "kind": "script"
+  },
+  {
+    "path": "apps/svm",
+    "bytes": 4745,
+    "sha256": "b65bffde4dc50b65663566babed21ee128f038e0d14a7bcbeba0a816de5f0b8e",
+    "kind": "script"
+  },
+  {
+    "path": "apps/usbdev",
+    "bytes": 3970,
+    "sha256": "ab06b507943f1fa6f94035f23a48b76a21455640c676f4435b2e529202026b2c",
+    "kind": "script"
+  },
+  {
+    "path": "apps/vim",
+    "bytes": 4669,
+    "sha256": "3d0299b16265f32d33bb6874f1f18fc692e55da6a585a08cb090deee987fdbde",
+    "kind": "script"
+  },
+  {
+    "path": "apps/wlan",
+    "bytes": 3040,
+    "sha256": "7ea46085ec6ddac54ab631e833c2cad1a2c49f5558be90d5f5fbd4be73df2241",
+    "kind": "script"
+  },
+  {
+    "path": "apps/zlib",
+    "bytes": 4118,
+    "sha256": "57a03be0ead7c775a489225f614e299d7b8748fcf3aca38385edc07437cbe8aa",
+    "kind": "script"
+  },
+  {
+    "path": "config/GLOBALS",
+    "bytes": 4062,
+    "sha256": "f2cfecec570619918f256207155163cf02f9270b22514dc848cb52e97615d46e",
+    "kind": "text"
+  },
+  {
+    "path": "config/HEADER",
+    "bytes": 361,
+    "sha256": "a0b6947dd8f34617248d36696d0611d297f23cc27d68988e3f1813690f703cb7",
+    "kind": "script"
+  },
+  {
+    "path": "config/LOCALS",
+    "bytes": 2855,
+    "sha256": "8e6ffe002cfb1facc02100759eda06226da32fb09de1d7bc656e93c1579a9994",
+    "kind": "text"
+  },
+  {
+    "path": "config/LOGO",
+    "bytes": 132,
+    "sha256": "7bfe3b085227c772203598dbd7372082864b5343d8964cf816b0056e55c23ec9",
+    "kind": "text"
+  },
+  {
+    "path": "config/LOGS",
+    "bytes": 1915,
+    "sha256": "b7f3bd30abbcf7dbb5050ec1f6459fd87a11e2d61f088b7bae5e3adcadacba6d",
+    "kind": "text"
+  },
+  {
+    "path": "config/USB",
+    "bytes": 1643,
+    "sha256": "86420e51b9b106b96df96ae401e2dda458e004a0ac3807df80ce5da71baa1a5e",
+    "kind": "text"
+  },
+  {
+    "path": "config/VERSIONS",
+    "bytes": 101,
+    "sha256": "587079526f1c36c49cc21e142095bddcbcee37b9797dcf26300274c607e2e717",
+    "kind": "text"
+  },
+  {
+    "path": "esd/Launcher-sda0.esd",
+    "bytes": 108407,
+    "sha256": "a032c16b13c85afc1980208362708e5e86b6261f22e23b16ba49196a28a35c18",
+    "kind": "text"
+  },
+  {
+    "path": "esd/scripts/abackup.sh",
+    "bytes": 1475,
+    "sha256": "718124098b93877467a9100e26ae6263b6b09ba2805cb50caffc6ab126d9218a",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/aio_conversion_eu.sh",
+    "bytes": 1001,
+    "sha256": "e1f92948c47d13aaa6f5c85c2d6fc3d39f252b8c3a16e6e1a61400559d116103",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/ambient_patch.sh",
+    "bytes": 1000,
+    "sha256": "7f490a40113b49ff4b93b52cdceb2b7324807ba9e09db0417e18fb75af910efc",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/ambient_restore.sh",
+    "bytes": 1000,
+    "sha256": "3c157dd7c0f80a8aee94d74db2b06667a588ec2cbe6a2145ed1b1517c5ef9bd2",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/amp.sh",
+    "bytes": 997,
+    "sha256": "7daa9afce423b75d0394ebce5835764bd32bafdb40366ea4dbb1f7815c4b9d7b",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/amp_fw1.sh",
+    "bytes": 993,
+    "sha256": "8e21098fac937a967dbdb8cd591f407f8556b2d29aeb4e71dd809783d454f08f",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/amp_fw2.sh",
+    "bytes": 993,
+    "sha256": "d0bb996bd1088e70f8ffd6b99ccc95544ddc8afe83ef1ebcc8e720408f5248c9",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/au57x_as_v115_collect.sh",
+    "bytes": 2574,
+    "sha256": "de1d0f8878993a484e7e1e4cc16d37f8777aa8bfa3d3f2029c38e64d0a5d1e78",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/au57x_as_v115_install.sh",
+    "bytes": 2859,
+    "sha256": "99218f7d4a0648177cea03da6e0103b5eec843f02cd43ef22e65d3b01ac89911",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/au57x_as_v115_reboot.sh",
+    "bytes": 262,
+    "sha256": "0238998e427fbb5f0f21bbc4fe16daabf3365c669cdb2c0d6062f3f936cf7c1f",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/au57x_as_v115_request.sh",
+    "bytes": 1292,
+    "sha256": "bc62eeab0edeb1b655a5e929e2123ee2ff292dba54fb2bbc5eed809e05ab9080",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/au57x_as_v115_restore.sh",
+    "bytes": 2742,
+    "sha256": "ae70ccf185833766ff983f9d44217e575b9cf259de95546c7fcd080c8e9d9cf9",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/b2nand.sh",
+    "bytes": 1420,
+    "sha256": "9e545ae5bb603ccf6661fac7e30b475e82ef55bc801df77718767200986e96d3",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backup.sh",
+    "bytes": 1485,
+    "sha256": "41e1c8ae643e399f6ec26e4502848a16349b07f8f27cfe56c0536f19d4bf83ec",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_adb.sh",
+    "bytes": 1439,
+    "sha256": "984b1bcbdfb1d2f601c08cf3ea10d4d75c19e31254cb5e2f93efa9d03c236a0f",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_all.sh",
+    "bytes": 2144,
+    "sha256": "7fb0af6c85288fe4b0763d1f535a21708462eb8bb1c6c4922a13288a1e81ba2d",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_app.sh",
+    "bytes": 1434,
+    "sha256": "610e2242be59b450850f44bc269af3a67b667f2c184a7f3db539c9e6e62b027d",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_appf.sh",
+    "bytes": 1441,
+    "sha256": "4241cde769f94bc759699fe0d3a897f4f0fc959038b7712a4da923649ba44d22",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_bb.sh",
+    "bytes": 1435,
+    "sha256": "04717b3fff9c170e7ca93c6a0b3975f1c279671292bd195da095e2ff451d8233",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_gndb.sh",
+    "bytes": 1439,
+    "sha256": "8f5fd951adcd524d22de8943a2493e2f8aadde2e4d365b2c058612f13a04c078",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_media.sh",
+    "bytes": 1440,
+    "sha256": "82c6ea0e9fc850b6d062787d2bed233afeb48ba07034a5ae969290d0b96b5381",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_nav.sh",
+    "bytes": 1432,
+    "sha256": "cb0857a730d6a616e35844949b97a1994d2dbb847270fd938c8dd8b68eca728c",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_rcc.sh",
+    "bytes": 1430,
+    "sha256": "05119f1ddf4bb42d3e772dcceae25ec2ece50681d8c8cc4735642ddd97db4694",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_RSDB.sh",
+    "bytes": 1434,
+    "sha256": "f84ad2678ee3b392a51b90965097985230072eecd756c99684d2bdfd3b32c88c",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_special.sh",
+    "bytes": 1437,
+    "sha256": "27cd138bfa03073f825482ac260bba777917e049597c44de4f6511c6d7429c49",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/backupplus_system.sh",
+    "bytes": 1437,
+    "sha256": "637b1e5dff314619b66be7163f0285de0d6be8c4461c468e939cec9c8e0bbba3",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/bfecel.sh",
+    "bytes": 976,
+    "sha256": "3db49869c588e800d98a9ce8b19cc79a47a926811bdaa100c610e8ff6ed92ac1",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/carplay.sh",
+    "bytes": 935,
+    "sha256": "81fe8bb1c8252f603081b3181ae68441a9b7ba6724178cb36767bfa22c060376",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/conversion_fix_eu.sh",
+    "bytes": 900,
+    "sha256": "36801b35417a62b152ff406a7a6befbf3a6dfbd6bcbdcbe73ff0d95b56b59699",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/cswdl.sh",
+    "bytes": 1950,
+    "sha256": "23ae6d748c696097db7c3f2fde90c4f569556aa909877b9d07e1ab1edc8e24eb",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/delnavdb.sh",
+    "bytes": 1167,
+    "sha256": "fd86463f2b3171a8ace600fcb72cdad26a9e9552fd107ef4b921e4af66a1c5ca",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/fecel.sh",
+    "bytes": 1126,
+    "sha256": "e0e4627bac51ee260bec4dfff7564967be3b966c68753f54e062ad807a693aee",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/feclist.sh",
+    "bytes": 1211,
+    "sha256": "c29e493faa5d53c8d6b943c6f03bd5e945d09052108bec46e17c02e06a5a380d",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/fecrestore.sh",
+    "bytes": 1224,
+    "sha256": "f0e15202f31afe7c36ad863b9874851cd4f2abc24ddf12a8364d0c75d41731ea",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/g24_fson.sh",
+    "bytes": 1174,
+    "sha256": "772d2ab74b8e046d220e75a1e3d8b92a23cc23eda17ceaef13341ccf6139fb9d",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/g24_off.sh",
+    "bytes": 1171,
+    "sha256": "b91f2851b4d7b2a616ba923ffd4f19a2702d92bec4caa2929d869a7ab2272dbe",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/g24_wson.sh",
+    "bytes": 1174,
+    "sha256": "940d57fcc0431f4c19411a3966a45b475f75b673ea4852b3362f8e9c462e9514",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/gem.sh",
+    "bytes": 994,
+    "sha256": "bf5db700cf5ea9ee6d23cf420a0fd9348b477b5e393915e4fc561171e6e5859c",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/gpl.sh",
+    "bytes": 425,
+    "sha256": "c51adbb6bb5162a18b48641bb97b46c349c0e0d89087ef6ad71c8a664fb41427",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/hotspot.sh",
+    "bytes": 942,
+    "sha256": "728391c853e76adbc65483092f16c1cf5ad7563444cdaeddc6854faf72dde134",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/ImageMod.sh",
+    "bytes": 994,
+    "sha256": "5eadea1edf27deecac85cf6e98b5f469e780295f16803219b50b616a5a96bbbc",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/ImageRestore.sh",
+    "bytes": 994,
+    "sha256": "7e0d6b5b9fd2f6c51c307c6bd198a5491802aac7f64e5538c98154ff9374ccc9",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/individual.sh",
+    "bytes": 1275,
+    "sha256": "85d3aa197437858a46e1b23f9e10f70eb9f9a4ff18d7dee0cb6a019293065875",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/most.sh",
+    "bytes": 1328,
+    "sha256": "9efdec4b72f61263dcd6dd75484ae98e1abb8bbd55c70fd9bd961dbfa2bf1ac9",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/NavActiveIgnore_off.sh",
+    "bytes": 1190,
+    "sha256": "60bdf8e0db8e6cb0d07d85616c5c033d001844d1478f1477030195a0df6e71fc",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/NavActiveIgnore_on.sh",
+    "bytes": 1189,
+    "sha256": "b85e3b9fd94b88b5358f874a3c184135b5bc7f2857d745a811a4f9e92ef7db5a",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/navon_1.sh",
+    "bytes": 988,
+    "sha256": "bc76d2339384f4a758bb0118dff8d76606d41c5d85046b75bc7b2db5283a7140",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/navon_2.sh",
+    "bytes": 951,
+    "sha256": "9f098ff3033c1a18d9f40022046afcc1b6b32c0c60f0bd98170c8ae9aad2a259",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/navon_4.sh",
+    "bytes": 950,
+    "sha256": "6278334113f6033e99667ce52bb235e52febf564761cb49b83cef1c9f24c4d90",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/navon_5.sh",
+    "bytes": 950,
+    "sha256": "24f82202474e867bbb7a30248e5cf36bf551599741c59c973b4a27f422e6622f",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/navon_6.sh",
+    "bytes": 950,
+    "sha256": "f96b93119350c854cca96f2f4c70909e56eaf6d395813af398347e2cd42aebed",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/navon_8.sh",
+    "bytes": 957,
+    "sha256": "80cba5bc6515970f6e75296fb4694f8d6035dae59c3f071e9d18cf9f955278d6",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/obd.sh",
+    "bytes": 976,
+    "sha256": "316312d66be7422258b2a9221a4aa8a9cdd5c2048a458e058448d5fbbc6d6ad0",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/patch.sh",
+    "bytes": 1151,
+    "sha256": "028095103c0d1c8bb7b6aadff663dae37ca17a077ef34b0a6946fd09c120d1ee",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/patch_aio.sh",
+    "bytes": 1595,
+    "sha256": "2994037efbe11f376b3ec1a8418b8092a766f3447be743fd5da8aea43f526953",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/pog11_boff.sh",
+    "bytes": 1173,
+    "sha256": "4b0b5194caa12aeb4114ca3a2dfa32f56ee52d74d45a714f6f441e238ca7318a",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/pog11_bon.sh",
+    "bytes": 1172,
+    "sha256": "95d17b7bdbe7c1d0b0dcb937ab8a4e6f19950b1633a09306b7fb7ebb53e92a75",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/pwset.sh",
+    "bytes": 1026,
+    "sha256": "ba13dc2f0b6a8dcc377a95f7ea4d5a886eab1389df60f9f03833edd12ba6caf7",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/reboot.sh",
+    "bytes": 1257,
+    "sha256": "e1fa2c643b511104e32c7bef4151563ba168cb2dc6650abc71abed7cdc9fb9ce",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/revert.sh",
+    "bytes": 1160,
+    "sha256": "ed9ebfa1435a2ea7ef5907041ff49fc1a331e009168c072b05c35d7e4f521f01",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/rnand.sh",
+    "bytes": 1214,
+    "sha256": "909257c35e5fbd6c981dc76311bcd1371c10ac894ebd4d691eba1f13cfcc72e9",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/rsdb.sh",
+    "bytes": 1573,
+    "sha256": "12b7938022b4e09810feac60ab8fdb6645b9ba681ab1273a747ec9c7b5e7151d",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/rstorage.sh",
+    "bytes": 1221,
+    "sha256": "3e24c0e793a1fcac36e93b26a66db8ca1853760b0aaf80a20e2679896d7f94d9",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/setlang_ar.sh",
+    "bytes": 1164,
+    "sha256": "a563a94364e28ad497e33373ea8602ccb0a138277bc8afeec8eee024a62926b2",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/setlang_cn.sh",
+    "bytes": 1164,
+    "sha256": "9e5ca6f9a27b68f3cf2c3e59c2ffb8e9ad87358d8e6903f67a0f6fee3fd8dccd",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/setlang_eu.sh",
+    "bytes": 1164,
+    "sha256": "110330258a14ec7030ee64f1f3f36c62deee47733838ffd308244f86d862c4c0",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/setlang_jp.sh",
+    "bytes": 1164,
+    "sha256": "74caaf415fd11e0d065b7d7fcf1efe320dfd255156bd4c98436e9c2a8f14e111",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/setlang_kr.sh",
+    "bytes": 1164,
+    "sha256": "741038e0f0cd66871e23bafa43868743a1d916ea7747336251b5e91c5e40058d",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/setlang_nar.sh",
+    "bytes": 1166,
+    "sha256": "c77294e90a9cb4aa95c3f5ef62df76f7bb97073ee60f119d55589e742195c946",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/setlang_tw.sh",
+    "bytes": 1164,
+    "sha256": "71100479f477a7f979e234333c464460770610eba1231068a11c8f583c579d88",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/settrain.sh",
+    "bytes": 1138,
+    "sha256": "a775df13c7b921c6005ffb42965dc7b73b19ecd0e1f1ca136b31b7024ad3f0ed",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/setvariant.sh",
+    "bytes": 966,
+    "sha256": "78a5c590803e12a266ef3fad60a412cfc938633fb42e29e23d47668c6aaceccd",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/show_qr.sh",
+    "bytes": 607,
+    "sha256": "bfd508559401ff5a2453a0dc65638eba6695834671d72ec6dfd902183dbb1085",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/show_qr_image_mod_SK.sh",
+    "bytes": 597,
+    "sha256": "c93e99d9628edad6ff27a1e8bd2185eebf85de24dbe420a60a4d0e9a4e31f4a9",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/show_qr_image_mod_VW.sh",
+    "bytes": 597,
+    "sha256": "5ad4686fc640163f64fb3798d794dfc43c2a8a0426496815bcf4c354ea7c262e",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/showimage_test.sh",
+    "bytes": 1242,
+    "sha256": "d6e73f2e3e2f99ced5e178db35b0284a9efda81e009e23a15006e190596f1989",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/sub2.sh",
+    "bytes": 1008,
+    "sha256": "ad8367d2b8a4681635298cfca0a95f58a9bcba08748ad2cb0deec850d4a92072",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/sub4.sh",
+    "bytes": 1008,
+    "sha256": "95212fc68ede3b644831b2a07f55b0d8411a3602cd2501f549bc670c6c25421b",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/sub6.sh",
+    "bytes": 1008,
+    "sha256": "57f974dc427e58947b0e64e6b745d8f067b14db482765c66b211c1b0133c98f7",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/sub8.sh",
+    "bytes": 1008,
+    "sha256": "35c58d2b8e727775bd8248ce1ff434637a22eccee6853eaf1650b3496cb44df3",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/sub_off.sh",
+    "bytes": 1006,
+    "sha256": "fe35e43d6666ebe1c95247c1217c2af3621e3976e434fa5a99191e9a5f966744",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/sub_on.sh",
+    "bytes": 1004,
+    "sha256": "35066bf870680ebc0f109b5b6b2a0a288d2c673edc447a4c5252509dbc4de075",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/svm.sh",
+    "bytes": 1113,
+    "sha256": "b7645c2e26da389afb0b08c5d0cf2eb9742d790a77a298380ae9fc74a65ab1a2",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/tmc_replace.sh",
+    "bytes": 1004,
+    "sha256": "3d69f98d230e6892f33b80cbc0e7559f4e989dfd1405934c7bd71b2c8e437441",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/tmc_restore.sh",
+    "bytes": 1004,
+    "sha256": "631f55d8e49c28eda99df082c05b03eea5d9f218f35093ca06562b106e227156",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/tones.sh",
+    "bytes": 1406,
+    "sha256": "10cc35fc1b8d515cbd45816cb906b0d7f1738ea534a6940ef6261124527d9323",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/udevice.sh",
+    "bytes": 1806,
+    "sha256": "cd818cc6911b89255b9c1ff8a4fd82236301944319e5984b557a877870a8b27f",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/vim.sh",
+    "bytes": 1054,
+    "sha256": "b2fde4864fb6ef36aefe599e07d215ca18abee48a8fb03799927f9c4ad3adc8c",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/vim06.sh",
+    "bytes": 1102,
+    "sha256": "b40c0c556112b0cd6cfd3f7631884ddf8a2c670338fde45dc41f32443aea28ad",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/vim199.sh",
+    "bytes": 1101,
+    "sha256": "b00d27be82ec7bf2fd6c2ec6cb8ed6aed42ce0b4d4e7f0abecac50c75553fa3b",
+    "kind": "script"
+  },
+  {
+    "path": "esd/scripts/wlan.sh",
+    "bytes": 887,
+    "sha256": "c1ef13cffeb60788a282dd5a32b159fd50448c9719565c014e1851152c130839",
+    "kind": "script"
+  },
+  {
+    "path": "Launcher/final/DONT_TOUCH_THIS_FOLDER",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kind": "text"
+  },
+  {
+    "path": "Launcher/final/finalScript.sh",
+    "bytes": 319,
+    "sha256": "ff292e3c09772873d2107475b85cca1c0fe7716270ec01159fdd0539ddfa38d3",
+    "kind": "script"
+  },
+  {
+    "path": "Launcher/final/hashes.txt",
+    "bytes": 325,
+    "sha256": "7ce68a597a8164a592850405b9a87ad48bfe915ea9323f9e5bc68873aac5e58d",
+    "kind": "text"
+  },
+  {
+    "path": "Launcher/stuff.sh",
+    "bytes": 645,
+    "sha256": "bac7f77c6b267f438a57d1dca92550d9ead0e4ad5b4c8505e480b180e0096964",
+    "kind": "script"
+  },
+  {
+    "path": "Launcher/version/DONT_TOUCH_THIS_FOLDER",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kind": "text"
+  },
+  {
+    "path": "Launcher/version/MIB",
+    "bytes": 29,
+    "sha256": "d21e017daa0adc68a93d298edacccd32d6ca5618204a0bb7430563f13e52ba87",
+    "kind": "text"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 14939,
+    "sha256": "6f935bf788330d1c33ebf3ddb4b947ea9fd8b1727eb6e514e54863f3fa881284",
+    "kind": "text"
+  },
+  {
+    "path": "metainfo2.txt",
+    "bytes": 2040,
+    "sha256": "308f3223b30098951b8ce2bef313074859f15f8883fbd2b2c8488a4f19d0d857",
+    "kind": "text"
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g200",
+    "bytes": 22264,
+    "sha256": "0056e5d5f4b74cc7f524c55bad52bdc0ab28fedf080c5dbc54d597e50a44e13b",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g201",
+    "bytes": 22400,
+    "sha256": "7f7f9673db196a9451548260f9754deb91cfa82a6679c1d1b6aec5d581ad383d",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g202",
+    "bytes": 22628,
+    "sha256": "caec5f2576e6cccb9a3320bbd8c82edf235b2c5f6a154fd51535bc4438621989",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g203",
+    "bytes": 22768,
+    "sha256": "d2511e06b14ae94c5e302336b518888d5335ac93c9250060447b0e8ca4bbec87",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g204",
+    "bytes": 22908,
+    "sha256": "9e2c92e83eba018da49c488f6e744c75dd4bc55da4b401e7054f6934528c01c7",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g205",
+    "bytes": 23048,
+    "sha256": "2016bcd5aa25af642ce0e6ed396c6669f79388b6574be39bc2d0d8c85b60c311",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g206",
+    "bytes": 23188,
+    "sha256": "a4bcce15ea64ae694fb19639f1b96a9c106326cac18474fef0bb155245877ec6",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g207",
+    "bytes": 23328,
+    "sha256": "31539b14a2d61f6be4397936f4c76aa93de722ffc246ed14d4c2ebc39e2596e8",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g208",
+    "bytes": 27389,
+    "sha256": "4e9044161035e38aa993063cf8d0b0e3c492f68bd00b0cbbc7c1bde0d7ed54ba",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g209",
+    "bytes": 27533,
+    "sha256": "ae659aebe46d8b3a44aa592bd7ec8e1a54df1a28af8eba4e6a6ad246392eccb8",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g210",
+    "bytes": 27713,
+    "sha256": "61c4a2de6fc6d20d3d7c04684cfb541f9c9e64da6a5ca56be657bb6923caed7c",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g211",
+    "bytes": 27813,
+    "sha256": "46a286c01eb94ee94b26ac37e181698090474e5ef28c2f5017a6d3b10d0bc595",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g212",
+    "bytes": 27997,
+    "sha256": "d2005bf487d165698f6a5cb50e4e9dc537cce433d12962f916a55a532fa58426",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g213",
+    "bytes": 28097,
+    "sha256": "8af607ac5a38a666cd4cb08318618bf7c98a5feddd90776224a8f087577bbbee",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g214",
+    "bytes": 28277,
+    "sha256": "ca61eeaf0de1f9c86738fb229b8a155449adc6b0a583a2ed99c7469449e82e3e",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g215",
+    "bytes": 28377,
+    "sha256": "876b658bfbd88ab1ac5e19eac378e9a43d376572dd65d895b50b559e9dad4ae7",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g216",
+    "bytes": 28553,
+    "sha256": "210420bdc7b07dbe50c10b9929c89d2adf8cf6426ba10dbff40c908dbda84e8b",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g217",
+    "bytes": 28673,
+    "sha256": "c45e68f69205e3ca92562e531663880ea6896ebd679be4bca22d0994c6799229",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g217-a8",
+    "bytes": 28885,
+    "sha256": "a877e52c64bce911fa1661702c0b10e72ed24a06f4cb9ca72384ed4845662765",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g218",
+    "bytes": 29153,
+    "sha256": "65aeba7982473a8a7baf56e32ee7f7c90b8385b95b563ee447da574ea4f27e7f",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g219",
+    "bytes": 29305,
+    "sha256": "2a174b9486c825b80106a93ad1d8d2937fbb5c9be6117bcff0621b6b8594606d",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g220",
+    "bytes": 29429,
+    "sha256": "ab903cfb0708661fe3ab50da55ae9e932cb8525385760dbc2c6e99545c56faac",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g221",
+    "bytes": 29585,
+    "sha256": "19e7c6ad79ef5655cc9ece8121089c8773023b83e735e16ec03c411db3efb4a0",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g222",
+    "bytes": 29709,
+    "sha256": "56a46ed53d1383757bf86faf5f155a735d0e5b4be46b35d683894a39bee219b4",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g223",
+    "bytes": 29865,
+    "sha256": "8eef7a597a60efde2ae68969bff2c457342902ecd8c533a3c7056d2bafc31b27",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g224",
+    "bytes": 29989,
+    "sha256": "2b4136162e3329e3c784637250e55d4ec12bf0f1ada48e27a1716069045c7905",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g225",
+    "bytes": 30145,
+    "sha256": "4fdc64ee732721460c8fb171918e6a072959b075c0b79df1921d1a76efd70066",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g226",
+    "bytes": 30269,
+    "sha256": "73765f7edc92637b3c055f3e01444f60ebdba857ac8bed72b23b979ba44bee99",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g227",
+    "bytes": 30425,
+    "sha256": "3a517711716c86f491fd40caefb813eebaa04b29957d76d31a7ffa616ad34450",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g228",
+    "bytes": 30549,
+    "sha256": "146d2c7a526994fdddd7824c40a84170ade97c23f0797cf6757b3e9413b50a1e",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g229",
+    "bytes": 30705,
+    "sha256": "ee3be7d67e51013c3bc688ba390064d4660557c4929445659f8a5810d9e76fe6",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-restore-g230",
+    "bytes": 30865,
+    "sha256": "008d90db16176a2b7e930a1f2406c28a824b63e31c64895d5e4d3ad8d160a1a5",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/as41-setup",
+    "bytes": 34337,
+    "sha256": "2b91b8a86a966e00651ae6157ef311e71f6988ac28c5dcd6e0428a76fac28464",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/entry.sh",
+    "bytes": 17489,
+    "sha256": "05f36ea4abc3ff879caf74d525c21ee2f600df17fd750d7db4f7aeab8465fca5",
+    "kind": "script"
+  },
+  {
+    "path": "mod/altscreen_v41/FFMPEG-LGPL-2.1.txt",
+    "bytes": 26517,
+    "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30",
+    "kind": "text"
+  },
+  {
+    "path": "mod/altscreen_v41/GPL-3.0.txt",
+    "bytes": 35705,
+    "sha256": "e06146fedda96ab6df0e81431b3e763f24709b1c763fff393ad0ce06f95d37f6",
+    "kind": "text"
+  },
+  {
+    "path": "mod/altscreen_v41/NOTICE.txt",
+    "bytes": 249,
+    "sha256": "b242dae797a1ddaa8f964d634bae533e1e8da8739161ae832731eadafc5bf260",
+    "kind": "text"
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/AltScreenV41.jar",
+    "bytes": 293157,
+    "sha256": "e882525cfb318ed498857e2e0db55147ea8345e33add70339af448ead4ea9684",
+    "kind": "JAR_archive",
+    "class_count": 103,
+    "source_entries": []
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/as41-check",
+    "bytes": 11373,
+    "sha256": "4407507accff759868aafe8eeb9e03688acdaf7ef6aabbb6b2ef5c20ca84bf2c",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/as41-layout",
+    "bytes": 8952,
+    "sha256": "5823168ec9d799143360d1e20e9da5ccd7b40d414fd3931e41646d24a0b5719a",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/as41-netdiag",
+    "bytes": 16985,
+    "sha256": "b44529da61e1586f11148ab3d1fd061297831f409c9f701fb5e711d5a770e3ea",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/as41-rgi-launch",
+    "bytes": 10514,
+    "sha256": "1c1e2880978b6f57be111288babba46ea09ccf30f94336afe58ca5e3f1c3c14a",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/carplay_cluster.sh",
+    "bytes": 4103,
+    "sha256": "2c7ba518cb25626fafc6b049add7b4deed6ab44aa80f169cc8201c08ee8e0d33",
+    "kind": "script"
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/fusion_bundles.properties",
+    "bytes": 7130,
+    "sha256": "84942cd4fdbb0bb3938b40004069cee3a0e0f2b60274000ee16b51982979b280",
+    "kind": "text"
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/fusion_iap2.cfg",
+    "bytes": 6168,
+    "sha256": "7cb996a885299859afc186c0acf61517588d4d9902c9fbaa6c57275e50f2d353",
+    "kind": "text"
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/gal_dualscreen.conf",
+    "bytes": 405,
+    "sha256": "7492dc24b6bc7666883257314945b6b6ed9d19b18dfc9f01117e60eaa2783b60",
+    "kind": "text"
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/lib_cluster_frame.sh",
+    "bytes": 3366,
+    "sha256": "093c2e9f8ac428ec9c5aa8f5804eef0914c1e6efa3db2d0d29f0488e11e86bf0",
+    "kind": "text"
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/libcarplay_cluster.so",
+    "bytes": 115282,
+    "sha256": "2e2fee690ffc2620fb35baa1f7877bc59d0fc62d95b9b6becd3477baaccdbe3c",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/libdmdt_flush.so",
+    "bytes": 5328,
+    "sha256": "4e3202f0f41b5ad5a96d86ff49adbe574ce550f7b168c9a5f385069ca0e5222f",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/libfusion_rgi.so",
+    "bytes": 44908,
+    "sha256": "6f87c2a3c9dbff2440745c2c5ce0380faa367ec3e094ca54dfe3912e4cb77597",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/log.sh",
+    "bytes": 6118,
+    "sha256": "256933ffbd00a8bf8dd8ce9c443c6eb9da71b203edc72e3a60e26e0eea12f3c4",
+    "kind": "script"
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/mibr-carplay111-safearea.conf",
+    "bytes": 22,
+    "sha256": "9877e860c0ddfeb680bf9475c6925f190751f6cb8e81302838245511beb558c9",
+    "kind": "text"
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/stream-player",
+    "bytes": 1662936,
+    "sha256": "d564c4778499facb029e3ddb79b3a513ca6c86aa7c596c33b9e98b9da49be177",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/altscreen_v41/runtime/window_fix.sh",
+    "bytes": 2384,
+    "sha256": "34217adefabb43fe1f5fb8a02ae6410a62839fbd32f90544753fc2387e512af4",
+    "kind": "script"
+  },
+  {
+    "path": "mod/altscreen_v41/VERSION",
+    "bytes": 28,
+    "sha256": "2e88da9a4462282c35f0183651dc097ce01e3513300034c080e93affa77a1636",
+    "kind": "text"
+  },
+  {
+    "path": "mod/ambient/0/010484495b38fded5876dd72eb6ad44838b2440e.gca",
+    "bytes": 262,
+    "sha256": "53ef733ff880ca12ad7659f8ab68dccca8dbfdb079dcb3ebeab5d7f2b765ea42",
+    "kind": "binary_data"
+  },
+  {
+    "path": "mod/ambient/0/872d958a1c12b7fe40faccee6e930550f6461740.gca",
+    "bytes": 422,
+    "sha256": "f729167fd1134dee0dcf91ca758ba78d3f97da1be8cf5b9c450d5d0fe5430836",
+    "kind": "binary_data"
+  },
+  {
+    "path": "mod/ambient/0/96a8f6f634f761e255d98d4b967798a456782bce.gca",
+    "bytes": 414,
+    "sha256": "eae04fd9e3a2bdda5ff4037f0324cbfb8c099748d4080aab5b9a4fa61c55025e",
+    "kind": "binary_data"
+  },
+  {
+    "path": "mod/ambient/0/979276442ab1feb4ff0398fb63f723e3e585abfe.gca",
+    "bytes": 372,
+    "sha256": "c3746c82ec83d296f2999eb821b3ad92f3b0dc1e8330635e5220074e9da41ed5",
+    "kind": "binary_data"
+  },
+  {
+    "path": "mod/ambient/0/b82d8fd16702702395be418ed202a8dad1500dd9.gca",
+    "bytes": 422,
+    "sha256": "4a3d890cbb608702f2cf931a8ab33dd8c23fee21d7c020132c4b094b40a7009f",
+    "kind": "binary_data"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/as-g0-entry",
+    "bytes": 36303,
+    "sha256": "2bdb317bacfe042087957c7dcc9eba44a309fdc1fdba391f327475f5724f9fe7",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/AUDI_NAVIGNORE_LICENSE.txt",
+    "bytes": 14939,
+    "sha256": "6f935bf788330d1c33ebf3ddb4b947ea9fd8b1727eb6e514e54863f3fa881284",
+    "kind": "text"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/AltScreenControls.jar",
+    "bytes": 270162,
+    "sha256": "88230bb3eb6588169097b91658257c6c10e40c29ebb97a1e23ec415ff5e67da9",
+    "kind": "JAR_archive",
+    "class_count": 92,
+    "source_entries": []
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as-g0-guard",
+    "bytes": 8327,
+    "sha256": "b74888fd06f9259b176335ed3024d09ca7f1a0560de97e89967a5a3d85dce364",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_app_install",
+    "bytes": 14667,
+    "sha256": "c495d259d71e62449b9a511503236fb0d32038bc93a29be3fdaa9658bd3409f4",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_daily",
+    "bytes": 31275,
+    "sha256": "dffee3d6729e4ffd1eb388864dc9ab8ae7ec14a37a049d7625bf1130932522a7",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_display_selftest",
+    "bytes": 32859,
+    "sha256": "103ca2b37f353f585b1ef240f10417dcddc634547a735b5ec7f3e22876ee1d34",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_failure_log",
+    "bytes": 20391,
+    "sha256": "788ff25152c8c7d21d8627cde85d87b7ecf9e759b1b53a65694905ee5ba63b89",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_features",
+    "bytes": 22655,
+    "sha256": "c29fad969e248b108ecac4f9e93b2238f13df9275ea8ffd63e0709ac1bd2df32",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_g0_boot",
+    "bytes": 47320,
+    "sha256": "44739d0e6c10a9c26378685aa3a1ce404dc64f668a7fa1f98a533509a9b3f1a0",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_g0_boot.sha256",
+    "bytes": 65,
+    "sha256": "5b897bf2521e7d2bc2cbca398da751b251a5673467162eac3c08567e10b46f63",
+    "kind": "text"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_g0_ctl",
+    "bytes": 28491,
+    "sha256": "a0df11971e40947168d79e33ba46c6ae09e5dbef792905ed5152dc44fe30c7c4",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_g0_retire",
+    "bytes": 38955,
+    "sha256": "21b621e2fa817ebb5a107cdcd3976919802632514911371d20506601d657a1b8",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_g0_selftest",
+    "bytes": 8391,
+    "sha256": "65ae110a4370af333367074b59cc689d9ace154cf7a89061d01b4741bb8301c7",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_live_ctl",
+    "bytes": 31063,
+    "sha256": "392ccf9a8573f9c8743c5ed5b07eea292ed2595a8905cb68fb4a8cfad2e7570b",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_repeat_install",
+    "bytes": 62407,
+    "sha256": "09a14f4a9c6804b42c38367fe034658dcd6faf349911903bcbc237bc4e3579f6",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_session_worker",
+    "bytes": 1618887,
+    "sha256": "f2ca379d72dbe3a89bff671965d247f426cbf277ac2e66443e9d89748a289133",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/as_spool",
+    "bytes": 26955,
+    "sha256": "d9b30f6b119ebf42b623b88aae640e7d118d32562d65adbd1f16198fb3b91bdf",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/fusion_bundles.properties",
+    "bytes": 7130,
+    "sha256": "84942cd4fdbb0bb3938b40004069cee3a0e0f2b60274000ee16b51982979b280",
+    "kind": "text"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/fusion_iap2.cfg",
+    "bytes": 6168,
+    "sha256": "7cb996a885299859afc186c0acf61517588d4d9902c9fbaa6c57275e50f2d353",
+    "kind": "text"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/fusion_otg.lua",
+    "bytes": 22300,
+    "sha256": "076391cfd4d75326b76c712f2e01d48c16fdf0cbed357adf84e7ab05f8ef9cb4",
+    "kind": "text"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/fusion_rgi.so",
+    "bytes": 44908,
+    "sha256": "6f87c2a3c9dbff2440745c2c5ce0380faa367ec3e094ca54dfe3912e4cb77597",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/fusion_runHMI.sh",
+    "bytes": 1840,
+    "sha256": "f930b692090c7cee016366f91dc53c80cf98bbceee6f2643a8313a9ec5e54e9d",
+    "kind": "script"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/fusion_usb.lua",
+    "bytes": 22734,
+    "sha256": "65eb0cf26fb090df9641eb19221b0fafd30965bc284df51ca6cc059191ab4d9e",
+    "kind": "text"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/libas_dio.so",
+    "bytes": 73451,
+    "sha256": "ceea9ddaca7222fd571070ee5f3de8d1668564f74dd774980cd48a70de6bf004",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/libas_g0.so",
+    "bytes": 85612,
+    "sha256": "8fd93a426561535a1dc34d7cf7ed055fcb6605d806570119fa68432f027dd735",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/bin/NavActiveIgnore_Audi.jar",
+    "bytes": 231,
+    "sha256": "fe946163691e9d9b45eebc241b306dd79948406774cb5ba93d8b50b0623e238f",
+    "kind": "JAR_archive",
+    "class_count": 0,
+    "source_entries": []
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/FFMPEG_NOTICE.txt",
+    "bytes": 160,
+    "sha256": "79a69698e0994d6fb92f69bc1ab43d4ea4ac8dead3f6df2ada6e0b817176b51b",
+    "kind": "text"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/GPL-3.0.txt",
+    "bytes": 34675,
+    "sha256": "203c10ae2f92356d658522ee61db97e5daad634c5dc4190bc0bd23a1511a33b4",
+    "kind": "text"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/NOTICE.txt",
+    "bytes": 448,
+    "sha256": "7322e10416a2d0ae022a86931cd474af5ab46e89afd0e346e3522d1bd2eb2929",
+    "kind": "text"
+  },
+  {
+    "path": "mod/au57x_altscreen_v115/VERSION",
+    "bytes": 61,
+    "sha256": "9c6a2959eac488ca57361b79f494c040dca0064a42e57436adfce892365eab13",
+    "kind": "text"
+  },
+  {
+    "path": "mod/au57x_usb_diag_v01/as_usb_snapshot",
+    "bytes": 17859,
+    "sha256": "43b22ad86ad0bd4b87edd435f64250ffef492a180a2e34b8600c85e508dace40",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/au57x_usb_diag_v01/NOTICE.txt",
+    "bytes": 142,
+    "sha256": "048d2de1993ca840817c77330a5fe7c5d242b407f3933fe5da00051b5b0d1211",
+    "kind": "text"
+  },
+  {
+    "path": "mod/gem/GEM412",
+    "bytes": 250996,
+    "sha256": "15f47b0b3f282ac7d3da6afcd740b8f22706dfb4ea2ce34b597c25be744f0c6b",
+    "kind": "ZIP_archive",
+    "class_count": 189,
+    "source_entries": []
+  },
+  {
+    "path": "mod/images/POG11/3000042.png",
+    "bytes": 7881,
+    "sha256": "a43dd720e7487d848ca0afe72977e9ad1fd1b4e53dfe0014684ca8cd6601b6c5",
+    "kind": "PNG_image"
+  },
+  {
+    "path": "mod/images/POG11/3000087.png",
+    "bytes": 8755,
+    "sha256": "4dba7826474c5f35756a2efcd060f0a82abe8976b4b6d9b8a24457c56ab4af9b",
+    "kind": "PNG_image"
+  },
+  {
+    "path": "mod/images/showimage/1280x640.png",
+    "bytes": 21126,
+    "sha256": "5e0cb6daa0591e5015d525b0cf5c91a6362391d425650bce13ad72bd9e4d9504",
+    "kind": "PNG_image"
+  },
+  {
+    "path": "mod/images/showimage/640x480.png",
+    "bytes": 54075,
+    "sha256": "97bd43ee6b6a6d0c45fd37cd0a7d3b7c52b29050895468a4016489a4e4c38ac0",
+    "kind": "PNG_image"
+  },
+  {
+    "path": "mod/images/showimage/800x600.png",
+    "bytes": 910405,
+    "sha256": "6a4bd16d2b3958a7d1ee9cb3e443ca05950045b992928e337e1fb0a0c094216c",
+    "kind": "PNG_image"
+  },
+  {
+    "path": "mod/images/showimage/MoreIncredibleBash_splash_v2.png",
+    "bytes": 55358,
+    "sha256": "02f0cb248475f4cc169040dfa9113ca4e0053fb08db667effd809cd217ba0472",
+    "kind": "PNG_image"
+  },
+  {
+    "path": "mod/images/showimage/qr_skg13_image_mod.png",
+    "bytes": 164815,
+    "sha256": "d7409cc89f523b13357633868f275450ea0fea5800be28807ed95af119cba0a3",
+    "kind": "PNG_image"
+  },
+  {
+    "path": "mod/images/showimage/qr_vwg13_image_mod.png",
+    "bytes": 164300,
+    "sha256": "e161dfd12db3e99571d9f01988021a89579426e9631deead2f08adc43e70ac8e",
+    "kind": "PNG_image"
+  },
+  {
+    "path": "mod/images/showimage/success.png",
+    "bytes": 7398,
+    "sha256": "15023d10a48fc285ee3ad4cdf6ccacd29baab98ca4ba8e554d41124728011d13",
+    "kind": "PNG_image"
+  },
+  {
+    "path": "mod/images/SKG13_P4526/skin0/images.mcf.delta",
+    "bytes": 957939,
+    "sha256": "4f3eca620060482b6c1e2188d516c7d5affd37fdabdc0826ecf34657ab45df6d",
+    "kind": "binary_data"
+  },
+  {
+    "path": "mod/images/SKG13_P4526/skin3/images.mcf.delta",
+    "bytes": 10036885,
+    "sha256": "d107dba3b38d06f07455e3aaf0182e4b8116c183c487eb3491bbe3d595d13ff4",
+    "kind": "binary_data"
+  },
+  {
+    "path": "mod/images/SKG13_P4526/skin3/info.txt",
+    "bytes": 1434,
+    "sha256": "c750e66f29180cb4246a2ba493846344dc69a8586cef112a4393c616fa64de25",
+    "kind": "text"
+  },
+  {
+    "path": "mod/images/VWG13_P4521/skin5/ambienceColorMap.res",
+    "bytes": 498,
+    "sha256": "ab1eb1cd8fae7cbbc9c0bb9cec769b4971ad10ea03b55e4457a517688134b89c",
+    "kind": "binary_data"
+  },
+  {
+    "path": "mod/images/VWG13_P4521/skin5/images.mcf.delta",
+    "bytes": 391007,
+    "sha256": "def195ee41bda86e49dc60cb925ee9304f9ee5fae2f78cacbea413b72da87832",
+    "kind": "binary_data"
+  },
+  {
+    "path": "mod/images/VWG13_P4521/skin5/info.txt",
+    "bytes": 1358,
+    "sha256": "0b185351534151dcbac5fcd46349fc47a12428b83c8743e396b86009b8f4a8de",
+    "kind": "text"
+  },
+  {
+    "path": "mod/images/VWG13_P4521/skin6/ambienceColorMap.res",
+    "bytes": 498,
+    "sha256": "560ad970e29b5dce32b96e6f28c278a8da5e60c20b90d8e33f33b68cf2ed6f79",
+    "kind": "binary_data"
+  },
+  {
+    "path": "mod/images/VWG13_P4521/skin6/info.txt",
+    "bytes": 1359,
+    "sha256": "ab4f2efdb6058cc087fab4dd8ed0a7d040f7ccc98686e79e946ce5e743048efe",
+    "kind": "text"
+  },
+  {
+    "path": "mod/java/g24fullscreen.jar",
+    "bytes": 5421,
+    "sha256": "2874bc9c193c325d644ec46b377abb771c77a3f3600d88fe93a439f7acb4169d",
+    "kind": "JAR_archive",
+    "class_count": 2,
+    "source_entries": []
+  },
+  {
+    "path": "mod/java/g24widescreen.jar",
+    "bytes": 1672,
+    "sha256": "0d0a233828db0612b3431b8eb970bce5840943138b6f66bd7816c0a50bfca15c",
+    "kind": "JAR_archive",
+    "class_count": 1,
+    "source_entries": []
+  },
+  {
+    "path": "mod/java/navignore_audi.jar",
+    "bytes": 2645,
+    "sha256": "c962834de249459209f7c1aa4210f6b4179e563bad84e39e1312e4848278fd46",
+    "kind": "JAR_archive",
+    "class_count": 2,
+    "source_entries": []
+  },
+  {
+    "path": "mod/java/navignore_vw.jar",
+    "bytes": 23733,
+    "sha256": "115ed7618194157955e9bbd6061c2629951ae30c910a5636e4c3562d948c5984",
+    "kind": "JAR_archive",
+    "class_count": 8,
+    "source_entries": []
+  },
+  {
+    "path": "mod/model_db/MODEL_DB",
+    "bytes": 3213,
+    "sha256": "ebf009e8087c0adbb726380cc328295e890d8ecfbc8500d115b651dd64b908ea",
+    "kind": "text"
+  },
+  {
+    "path": "mod/ringtones/Tones are stored here",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kind": "text"
+  },
+  {
+    "path": "mod/RSDB/place VW_STL_DB.sqlite here",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kind": "text"
+  },
+  {
+    "path": "mod/tmc/paytmc.json",
+    "bytes": 93676,
+    "sha256": "25eda3d40ed72104f7da80f5c431065d6b9f91fc1729545d0ea1ac5c5f6cdfed",
+    "kind": "text"
+  },
+  {
+    "path": "mod/tmc/paytmc_aus.json",
+    "bytes": 47323,
+    "sha256": "e77cda67002be8f179812a275d52b7902f5b0a40c8f107ea5caa37a9113b60b1",
+    "kind": "text"
+  },
+  {
+    "path": "mod/usblauncher/usblauncher_sda0.lua",
+    "bytes": 1197,
+    "sha256": "5d7691bd364765a2ad4267155216916ad4292214399ef0b1b47131e0cc2d5c80",
+    "kind": "text"
+  },
+  {
+    "path": "mod/vin_export/as_vin_auth",
+    "bytes": 22835,
+    "sha256": "ee53aaa8a57ec7ab48e56174ec85fa4bb87d5eb850d8fe36f29cfa1efc667814",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "mod/vin_export/NOTICE.txt",
+    "bytes": 308,
+    "sha256": "136e7e0595498007cd6502bb8bbdf8eb922556b174a4125f57f9e93279a047f7",
+    "kind": "text"
+  },
+  {
+    "path": "mod/vin_export/pc",
+    "bytes": 49033,
+    "sha256": "c2376826b41bb02b7bf1aa7b3eef541124a2ef19a99dd64c069fd40c416c03c0",
+    "kind": "ELF_binary",
+    "bits": 32,
+    "machine": 40
+  },
+  {
+    "path": "patches/addFec/Audi/CN/addFecs.txt",
+    "bytes": 72,
+    "sha256": "eccbc8ed6d2265bcd111d296adbd96f1dce48e3df61dbee7ff39c04492623c54",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/Audi/ER/addFecs.txt",
+    "bytes": 63,
+    "sha256": "acb7b43d7a22854694cdf0fb791011dd2778002cad418b2b5206cc62d007f898",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/Audi/US/addFecs.txt",
+    "bytes": 63,
+    "sha256": "604028217b0be39aae92f7c0132fbef2683e923a823830b22890d6f70edfd322",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/Bentley/ER/addFecs.txt",
+    "bytes": 81,
+    "sha256": "106b204247ea8fff92ad6c24fcf6ce172697ff80f2076461116ca6bec8b5fb17",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/ExceptionList.txt",
+    "bytes": 670,
+    "sha256": "6d121d13ab5b95ef0b2fd185087838fbcf2e67f3da44a54abefca7da4b0ac0ce",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/FEC List.pdf",
+    "bytes": 106039,
+    "sha256": "4eed303854b6cfc6397a1db84562a9ef3797c3faa17de4e14d177cd98d1fc65d",
+    "kind": "PDF_document"
+  },
+  {
+    "path": "patches/addFec/Porsche/ER/addFecs.txt",
+    "bytes": 108,
+    "sha256": "dfb1ca55d44b48207dbe5ec1e6fe271a6aee5f29de51de7b6d33080379c985df",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/Porsche/KR/addFecs.txt",
+    "bytes": 108,
+    "sha256": "60c27cf2e3cedb43c8942a01aaf436c070efc5eef61c645f48df266c67919011",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/Seat/ER/addFecs.txt",
+    "bytes": 81,
+    "sha256": "a5434672e27ec9cbffa943ed96673bfb372a200d5ab3a5be38d26810bbc2fd09",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/Skoda/ER/addFecs.txt",
+    "bytes": 81,
+    "sha256": "a77b462636698e2bb63764e41ae80bf4a5962cf8c7f4f55ac9fd7004a5f15078",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/VW/CN/addFecs.txt",
+    "bytes": 81,
+    "sha256": "ad5a3ef546a62013fe01f500faf0304f643fa5206c6a99febc7f6497b6f740ef",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/VW/ER/addFecs.txt",
+    "bytes": 81,
+    "sha256": "e9c26097fda2f4cb888ee4ef73b9f99f99a847954a5e2c6edbb8267a3e226cbf",
+    "kind": "text"
+  },
+  {
+    "path": "patches/addFec/VW/JP/addFecs.txt",
+    "bytes": 81,
+    "sha256": "2b8317b281a043e108f4859d6dce730d9c88687c83faad77f95275a6addd3463",
+    "kind": "text"
+  },
+  {
+    "path": "patches/copy patches here",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kind": "text"
+  },
+  {
+    "path": "patches/MHI2_CN_AU57x_K1006_MU1005_PATCH/addFecs.txt",
+    "bytes": 72,
+    "sha256": "eccbc8ed6d2265bcd111d296adbd96f1dce48e3df61dbee7ff39c04492623c54",
+    "kind": "text"
+  },
+  {
+    "path": "patches/MHI2_CN_AU57x_K1006_MU1005_PATCH/ExceptionList.txt",
+    "bytes": 695,
+    "sha256": "4e4dc41502e7aab9fc17ba46acbce2fd29c7c75e8227eaafc1cb94a2555c5603",
+    "kind": "text"
+  },
+  {
+    "path": "patches/MHI2_CN_AU57x_K1006_MU1005_PATCH/Info.txt",
+    "bytes": 443,
+    "sha256": "f752e16b8db590c12cfb8c427fa8c6f49b1385ce7b9954da27315bd3fd725305",
+    "kind": "text"
+  },
+  {
+    "path": "patches/MHI2_CN_AU57x_K1006_MU1005_PATCH/MU1005-ifs-root-part2-0x00ba0000-88D8F200.ifs",
+    "bytes": 15915156,
+    "sha256": "310acd876b8ee073ef8db5c9c8355a3bab156a98e16f51a90e026ef065e0c887",
+    "kind": "binary_data"
+  },
+  {
+    "path": "patches/MHI2_CN_AU57x_K1006_MU1005_PATCH/NOT FOR COMMERCIAL USE - IF YOU BOUGHT THIS YOU GOT RIPPED OFF.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kind": "text"
+  },
+  {
+    "path": "start",
+    "bytes": 7874,
+    "sha256": "c6054ea301b690c8d2d775f8082edf280acea8fa0c7d490059abdd5bc80853c7",
+    "kind": "script"
+  },
+  {
+    "path": "VERSION",
+    "bytes": 20,
+    "sha256": "7c0bfcc68bfcf8c70f260b0d53201dc777b131fcdb3b10364b8022c13220eaed",
+    "kind": "text"
+  }
+]

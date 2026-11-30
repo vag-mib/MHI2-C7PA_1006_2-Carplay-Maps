@@ -1,0 +1,174 @@
+diff -ru native.orig/ident_hook.c native/ident_hook.c
+--- a/native/ident_hook.c	2026-10-20 13:32:40
++++ b/native/ident_hook.c	2026-10-20 13:32:40
+@@ -8,10 +8,10 @@
+ typedef int (*packet_addparam_blob_fn)(void *ctx, void *pkt, uint16_t parameter_id,
+                                       const void *data, size_t data_length);
+ enum {
+-    K2161_IDENT_ID_OFFSET = 0x000a7d80,
+-    K2161_IDENT_BUILDER_OFFSET = 0x000a7d84,
+-    K2161_GPS_BUILDER_OFFSET = 0x0000a11c,
+-    K2161_ADDPARAM_BLOB_OFFSET = 0x0001d0d8
++    K2161_IDENT_ID_OFFSET = 0x000a9ba0,
++    K2161_IDENT_BUILDER_OFFSET = 0x000a9ba4,
++    K2161_GPS_BUILDER_OFFSET = 0x0000cb70,
++    K2161_ADDPARAM_BLOB_OFFSET = 0x0001e2c4
+ };
+ static ident_builder_fn original_gps_builder;
+ static ident_builder_fn *gps_builder_slot;
+diff -ru native.orig/message_table.c native/message_table.c
+--- a/native/message_table.c	2026-10-20 13:32:40
++++ b/native/message_table.c	2026-10-20 13:32:40
+@@ -5,7 +5,7 @@
+ #include "diagnostics.h"
+ 
+ enum {
+-    K2161_CTRL_MSG_TABLE_OFFSET = 0x000ab050,
++    K2161_CTRL_MSG_TABLE_OFFSET = 0x000ace80,
+ 
+     K2161_RGI_GROUP = 0x52,
+     K2161_RGI_GROUP_COUNT = 5,
+@@ -14,15 +14,15 @@
+      * Exact stock K2161 reference entries used to verify that the
+      * validated driver base, table offset and structure layout all match.
+      */
+-    K2161_GROUP50_NAME_OFFSET     = 0x000237dc,
+-    K2161_GROUP50_MESSAGES_OFFSET = 0x000ac4dc,
+-    K2161_GROUP68_NAME_OFFSET     = 0x000237e8,
+-    K2161_GROUP68_MESSAGES_OFFSET = 0x000ac50c,
++    K2161_GROUP50_NAME_OFFSET     = 0x0002518c,
++    K2161_GROUP50_MESSAGES_OFFSET = 0x000ae30c,
++    K2161_GROUP68_NAME_OFFSET     = 0x000251bc,
++    K2161_GROUP68_MESSAGES_OFFSET = 0x000ae36c,
+ 
+-    K2161_NP_START_NAME_OFFSET    = 0x00023b80,
+-    K2161_NP_START_PARAMS_OFFSET  = 0x00026bd8,
+-    K2161_NP_UPDATE_NAME_OFFSET   = 0x00023b98,
+-    K2161_NP_UPDATE_PARAMS_OFFSET = 0x00026bf8
++    K2161_NP_START_NAME_OFFSET    = 0x00025554,
++    K2161_NP_START_PARAMS_OFFSET  = 0x00028918,
++    K2161_NP_UPDATE_NAME_OFFSET   = 0x0002556c,
++    K2161_NP_UPDATE_PARAMS_OFFSET = 0x00028938
+ };
+ 
+ struct k2161_msg_info {
+diff -ru native.orig/observer.c native/observer.c
+--- a/native/observer.c	2026-10-20 13:32:40
++++ b/native/observer.c	2026-10-20 17:01:04
+@@ -97,10 +97,10 @@
+     }
+ 
+     base_from_module =
+-        (uintptr_t)ipod_module - (uintptr_t)0x2614c;
++        (uintptr_t)ipod_module - (uintptr_t)0x27e7c;
+ 
+     base_from_blob =
+-        (uintptr_t)blob_symbol - (uintptr_t)0x1d0d8;
++        (uintptr_t)blob_symbol - (uintptr_t)0x1e2c4;
+ 
+     if (base_from_module != base_from_blob) {
+         write_marker("K2161_RGI_RX base_crosscheck_failed\n",
+@@ -271,7 +271,7 @@
+     void *result = fn != NULL ? fn(dst, src, n) : fallback_memcpy(dst, src, n);
+ 
+     if (driver_base != 0 &&
+-        caller == driver_base + (uintptr_t)0x11428) {
++        caller == driver_base + (uintptr_t)0x125e8) {
+ 
+         ++k2161_rx_callsite_count;
+ 
+diff -ru native.orig/send_hook.c native/send_hook.c
+--- a/native/send_hook.c	2026-10-20 13:32:40
++++ b/native/send_hook.c	2026-10-20 22:43:04
+@@ -27,15 +27,15 @@
+ typedef int (*msgreply_fn)(int, int, const void *, int);
+ 
+ enum {
+-    IAP2_MSG_SLOT_OFFSET = 0x000a7dac,
+-    IAP2_CLOSE_SLOT_OFFSET = 0x000a7dc0,
+-    IAP2_MSG_OFFSET = 0x0000e484,
+-    IAP2_CLOSE_OFFSET = 0x0000f760,
+-    ADDPARAM_NODATA_OFFSET = 0x0001cf50,
+-    ADDPARAM_NUM_OFFSET = 0x0001d210,
+-    SENDLIST_POP_OFFSET = 0x0001dfac,
+-    SENDLIST_PUSH_OFFSET = 0x0001dc14,
+-    LINK_SEND_MESSAGE_OFFSET = 0x00010530
++    IAP2_MSG_SLOT_OFFSET = 0x000a9bd4,
++    IAP2_CLOSE_SLOT_OFFSET = 0x000a9be8,
++    IAP2_MSG_OFFSET = 0x0000f4c8,
++    IAP2_CLOSE_OFFSET = 0x000107b4,
++    ADDPARAM_NODATA_OFFSET = 0x0001e13c,
++    ADDPARAM_NUM_OFFSET = 0x0001e3fc,
++    SENDLIST_POP_OFFSET = 0x0001f198,
++    SENDLIST_PUSH_OFFSET = 0x0001ee00,
++    LINK_SEND_MESSAGE_OFFSET = 0x0001165c
+ };
+ 
+ volatile unsigned int k2161_rgi_start_sent;
+@@ -404,15 +404,54 @@
+     return send_rc;
+ }
+ 
++/* K3663: the driver also answers with MsgReplyv (6 calls in iap2_msg), so both
++ * reply paths run the same "after the real reply" trigger. */
++static void after_real_reply(int rcvid);
++
+ int MsgReply(int rcvid, int status, const void *msg, int size)
+ {
+-    int rc, soft_rearm = 0;
+-    void *ctx = NULL;
+-    unsigned int generation = 0;
+-    unsigned int i;
++    int rc;
+     if (!real_MsgReply) real_MsgReply = (msgreply_fn)dlsym(RTLD_NEXT, "MsgReply");
+     if (!real_MsgReply) return -1;
+     rc = real_MsgReply(rcvid, status, msg, size);
++    after_real_reply(rcvid);
++    return rc;
++}
++
++typedef int (*msgreplyv_fn)(int, int, const void *, int);
++static msgreplyv_fn real_MsgReplyv;
++
++int MsgReplyv(int rcvid, int status, const void *riov, int rparts)
++{
++    int rc;
++    if (!real_MsgReplyv) real_MsgReplyv = (msgreplyv_fn)dlsym(RTLD_NEXT, "MsgReplyv");
++    if (!real_MsgReplyv) return -1;
++    rc = real_MsgReplyv(rcvid, status, riov, rparts);
++    after_real_reply(rcvid);
++    return rc;
++}
++
++/* K3663: iap2_msg answers 0x2700 with MsgError when gps_info_send fails
++ * (0x101cc -> 0x106d4), so the error reply must arm 0x5200 too. */
++typedef int (*msgerror_fn)(int, int);
++static msgerror_fn real_MsgError;
++
++int MsgError(int rcvid, int err)
++{
++    int rc;
++    if (!real_MsgError) real_MsgError = (msgerror_fn)dlsym(RTLD_NEXT, "MsgError");
++    if (!real_MsgError) return -1;
++    rc = real_MsgError(rcvid, err);
++    after_real_reply(rcvid);
++    return rc;
++}
++
++static void after_real_reply(int rcvid)
++{
++    int soft_rearm = 0;
++    void *ctx = NULL;
++    unsigned int generation = 0;
++    unsigned int i;
+     pthread_mutex_lock(&pending_lock);
+     for (i = 0; i < 8; ++i) {
+         if (pending_replies[i].active && pending_replies[i].rcvid == rcvid) {
+@@ -437,7 +476,6 @@
+             rcvid, generation);
+         (void)k2161_send_start_route_guidance(ctx);
+     }
+-    return rc;
+ }
+ 
+ 

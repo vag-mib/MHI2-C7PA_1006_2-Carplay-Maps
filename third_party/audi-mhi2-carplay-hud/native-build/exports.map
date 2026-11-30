@@ -1,0 +1,2 @@
+/* Only the hooks are visible to mm-ipod; everything else stays inside the .so. */
+{ global: memcpy; dlopen; MsgReply; MsgReplyv; MsgError; local: *; };
