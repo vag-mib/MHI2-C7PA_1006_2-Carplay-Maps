@@ -22,7 +22,7 @@ GitHub 的 **Source code** 下载项是仓库源码归档。
 ## 安装步骤
 
 1. 解压缩升级包。
-2. 进入工程模式执行升级。升级完成后进入绿屏模式，选择 **MIB → install**，然后重启。
+2. 进入工程模式执行升级。升级完成后进入绿屏模式，选择 **MIB**，再选择第一个 **INSTALL**。等待片刻后，根据提示，同时按下图示的主机三个按键重启主机。重启后，测试 CarPlay 是否在仪表上显示。
 
 **工程模式按键参考**
 
@@ -36,7 +36,7 @@ GitHub 的 **Source code** 下载项是仓库源码归档。
 
 ![进入绿屏模式后选择 MIB](docs/images/green-menu-select-mib.png)
 
-**进入 MIB 后，选择第一个 INSTALL**
+**进入 MIB 后，选择第一个 INSTALL**。等待片刻后，根据提示，同时按下图示的主机三个按键重启主机。重启后，测试 CarPlay 是否在仪表上显示。
 
 ![选择第一个 INSTALL](docs/images/green-menu-select-install.png)
 
@@ -123,7 +123,7 @@ GitHub's **Source code** downloads are repository source archives.
 ### Installation
 
 1. Extract the upgrade package.
-2. Run the update from engineering mode. After the update, open the green engineering menu, select **MIB → install**, then restart the MMI.
+2. Run the update from engineering mode. After the update, open the green engineering menu, select **MIB**, then the first **INSTALL** option. Wait briefly, then follow the on-screen prompt and press the three head-unit buttons shown in the restart diagram simultaneously to restart the MMI. After the restart, check whether CarPlay is displayed on the instrument cluster.
 
 ### Button references
 
