@@ -6,6 +6,12 @@ C7PA_1006_2 分发包与包内现有脚本。GitHub 仓库：`vag-mib/MHI2-C7PA_
 
 适配版本：**`MHI2_CN_AU57X_1006_2`**。低于此版本的车机，请先自行升级到上述适配版本，升级完成后再安装并使用投屏功能。
 
+## 效果图
+
+![效果图 1](docs/images/preview-01.png)
+
+![效果图 2](docs/images/preview-02.png)
+
 ## 升级包下载
 
 - [C7PA_1006_2.zip](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/C7PA_1006_2/C7PA_1006_2.zip)：仅包含升级文件，解压后直接得到原始升级目录。
