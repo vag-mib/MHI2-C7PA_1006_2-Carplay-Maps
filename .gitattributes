@@ -4,3 +4,10 @@ MANIFEST.sha256 text eol=lf
 LICENSE -text
 package/** -text
 third_party/** -text
+
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/docs/ORIGINAL_MANIFEST.sha256 text eol=lf
+src/cockpit-overlay/** -text
+*.png -text
+*.jpg -text

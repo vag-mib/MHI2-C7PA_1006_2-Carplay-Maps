@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "runtime": "PC Mesa GLES2, software, 800x298 offscreen surface",
+  "vehicle_tested": false,
+  "output": "REAL_GLES_TESTS_PASSED=27\n"
+}

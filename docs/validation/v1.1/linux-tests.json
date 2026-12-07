@@ -1,0 +1,276 @@
+{
+  "passed": 67,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "host hash compiles",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 0",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 1",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 3",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 55",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 56",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 57",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 63",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 64",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 65",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 127",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 128",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 4096",
+      "passed": true
+    },
+    {
+      "name": "SHA256 length 1000000",
+      "passed": true
+    },
+    {
+      "name": "overlay unit compiles",
+      "passed": true
+    },
+    {
+      "name": "overlay unit cruise/stale/invalid",
+      "passed": true
+    },
+    {
+      "name": "overlay unit conf",
+      "passed": true
+    },
+    {
+      "name": "overlay unit badalpha",
+      "passed": true
+    },
+    {
+      "name": "overlay unit fueloff",
+      "passed": true
+    },
+    {
+      "name": "overlay unit limit",
+      "passed": true
+    },
+    {
+      "name": "overlay individual assertions",
+      "passed": true
+    },
+    {
+      "name": "install succeeds",
+      "passed": true
+    },
+    {
+      "name": "native map is not replaced",
+      "passed": true
+    },
+    {
+      "name": "base startup backup retained",
+      "passed": true
+    },
+    {
+      "name": "remount rw then ro",
+      "passed": true
+    },
+    {
+      "name": "repeated install idempotent",
+      "passed": true
+    },
+    {
+      "name": "boot prepends overlay jar",
+      "passed": true
+    },
+    {
+      "name": "boot creates pending guard",
+      "passed": true
+    },
+    {
+      "name": "interrupted boot disables feature only",
+      "passed": true
+    },
+    {
+      "name": "manual reinstall rearms boot guard",
+      "passed": true
+    },
+    {
+      "name": "feature removal succeeds",
+      "passed": true
+    },
+    {
+      "name": "removal preserves core launcher verification",
+      "passed": true
+    },
+    {
+      "name": "removal idempotent",
+      "passed": true
+    },
+    {
+      "name": "reinstall after removal",
+      "passed": true
+    },
+    {
+      "name": "failure rw reported",
+      "passed": true
+    },
+    {
+      "name": "failure rw restores three base files",
+      "passed": true
+    },
+    {
+      "name": "failure finalcheck reported",
+      "passed": true
+    },
+    {
+      "name": "failure finalcheck restores three base files",
+      "passed": true
+    },
+    {
+      "name": "failure replace-lsd reported",
+      "passed": true
+    },
+    {
+      "name": "failure replace-lsd restores three base files",
+      "passed": true
+    },
+    {
+      "name": "failure replace-checker reported",
+      "passed": true
+    },
+    {
+      "name": "failure replace-checker restores three base files",
+      "passed": true
+    },
+    {
+      "name": "failure sync reported",
+      "passed": true
+    },
+    {
+      "name": "failure sync restores three base files",
+      "passed": true
+    },
+    {
+      "name": "bad-payload rejected without changing base",
+      "passed": true
+    },
+    {
+      "name": "unknown-lsd rejected without changing base",
+      "passed": true
+    },
+    {
+      "name": "bad-jxe rejected without changing base",
+      "passed": true
+    },
+    {
+      "name": "symlink rejected without changing base",
+      "passed": true
+    },
+    {
+      "name": "busy rejected without changing base",
+      "passed": true
+    },
+    {
+      "name": "conflict fixture installed",
+      "passed": true
+    },
+    {
+      "name": "removal preserves unrelated startup edit",
+      "passed": true
+    },
+    {
+      "name": "feature source sdb0",
+      "passed": true
+    },
+    {
+      "name": "feature source usb0_0",
+      "passed": true
+    },
+    {
+      "name": "feature source usb1_0",
+      "passed": true
+    },
+    {
+      "name": "upgrade fixture prepared False",
+      "passed": true
+    },
+    {
+      "name": "known 0.1.0 upgrade succeeds",
+      "passed": true
+    },
+    {
+      "name": "upgrade installs new data and renderer",
+      "passed": true
+    },
+    {
+      "name": "upgrade boot block not duplicated",
+      "passed": true
+    },
+    {
+      "name": "upgrade fixture prepared True",
+      "passed": true
+    },
+    {
+      "name": "unknown previous component is preserved and rejected",
+      "passed": true
+    },
+    {
+      "name": "POSIX syntax install-feature.sh",
+      "passed": true
+    },
+    {
+      "name": "POSIX syntax collect-overlay-logs.sh",
+      "passed": true
+    },
+    {
+      "name": "POSIX syntax install-overlay.sh",
+      "passed": true
+    },
+    {
+      "name": "POSIX syntax overlay-status.sh",
+      "passed": true
+    },
+    {
+      "name": "POSIX syntax remove-overlay.sh",
+      "passed": true
+    },
+    {
+      "name": "POSIX syntax au57x_as_v115_install.sh",
+      "passed": true
+    },
+    {
+      "name": "POSIX syntax au57x_as_v115_restore.sh",
+      "passed": true
+    }
+  ],
+  "overlay_assertions": 42,
+  "vehicle_tested": false
+}

@@ -1,0 +1,66 @@
+{
+  "passed": 12,
+  "cases": [
+    {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    },
+    {
+      "bytes": 1,
+      "sha256": "e7cf46a078fed4fafd0b5e3aff144802b853f8ae459a4f0c14add3314b7cc3a6",
+      "passed": true
+    },
+    {
+      "bytes": 3,
+      "sha256": "b6f723bc7d5540024f9945403dd827e0b8fdf4fe95e9a5e560617915a94cd2b1",
+      "passed": true
+    },
+    {
+      "bytes": 55,
+      "sha256": "1c78d7cc748ec50b55bcc164fd1a65cb1f02f505e1967f298971688c1d0225cd",
+      "passed": true
+    },
+    {
+      "bytes": 56,
+      "sha256": "e5c03138cbcae90c29577557922f8779d8612f591afce5e0835b496137445117",
+      "passed": true
+    },
+    {
+      "bytes": 57,
+      "sha256": "cfe0365d23e1de2889061749b4c5b21a6a231894058535089a400eb20bb45275",
+      "passed": true
+    },
+    {
+      "bytes": 63,
+      "sha256": "39d5d7bfa8462bd34890e7b0f10ea1bf2588b22024d91aef710a8a04bb717612",
+      "passed": true
+    },
+    {
+      "bytes": 64,
+      "sha256": "142f359d2a2c73d91c697227a47adaca734bdea95126ea52eec249c84e2b4d0b",
+      "passed": true
+    },
+    {
+      "bytes": 65,
+      "sha256": "08c96f1ddd0b6a45fed6bda150a28e819c0ccd5fbc8a2e491af21559859f3490",
+      "passed": true
+    },
+    {
+      "bytes": 127,
+      "sha256": "ee64844e8184ef3454e5b78e85437d45f41154165180ed83247ea0076ab27fb6",
+      "passed": true
+    },
+    {
+      "bytes": 128,
+      "sha256": "44b2ffa645bf7a8f24e9f4c7e2863b9d4dfda70351c12a827d3ff90187ba075a",
+      "passed": true
+    },
+    {
+      "bytes": 4096,
+      "sha256": "e3020694c68589f736dc4d406fb88277d4623d572a7632239b6ebef52abbb35e",
+      "passed": true
+    }
+  ],
+  "method": "Actual ARM SHA-256 instructions; libc file I/O and formatting stubbed"
+}

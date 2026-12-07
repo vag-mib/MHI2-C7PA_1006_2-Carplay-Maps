@@ -2511,5 +2511,719 @@
     "bytes": 16714,
     "mode": "0o664",
     "upstream_commit": "5c104d183bf04c7223e986cb5728bcd077735577"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/.gitattributes",
+    "sha256": "bb2e3c27fa8d9a17346b8d52455e1d0bcb29e208c95f810bf9b9bb4940094c38",
+    "bytes": 86,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/.github/FUNDING.yml",
+    "sha256": "5a9869707a38378e305b294c514f2bd09dc735799fe64b318fb3182470618777",
+    "bytes": 27,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/.gitignore",
+    "sha256": "60f7de59a66ca4aab6028df2ed68d19ba49a63ffb326dfb7f70a9abd5ed55418",
+    "bytes": 56,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/LICENSE",
+    "sha256": "e6b01bf317e3b33038e3d74bc9297f2078b1581fc596aa8326b8a6c6a3e682f5",
+    "bytes": 36388,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/README.md",
+    "sha256": "bd3ed98e96a1a3cf8b821697b68f381cbc1b5b709683e527ec5f59000512c728",
+    "bytes": 16025,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/00-safety.md",
+    "sha256": "fabbca0e2f8bee3430d5477e7ce70ad2eeb1e1d03a9fcb0f60c9e6230718336a",
+    "bytes": 2327,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/01-unit-basics.md",
+    "sha256": "07854dd7cbecdd6744d88aec279ebf1fad99fbe17854addb0d417b18c81c0cd7",
+    "bytes": 3287,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/02-carplay-map-in-cockpit.md",
+    "sha256": "b7bcd93675953b8ce485737d80890e63126370be80396a50f6fd7ef02ebb1275",
+    "bytes": 2460,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/03-kzb-format.md",
+    "sha256": "d9ac47bca387c16b2da86da4f33e8645da5858b7f20dfb1d4816a2455db2948f",
+    "bytes": 5984,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/04-3d-car-model.md",
+    "sha256": "1ff5394cc5f06ed651b5a4617d3ff8996e199b03784792236f63fb409dff10d2",
+    "bytes": 9168,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/05-car-menu-icon.md",
+    "sha256": "aaf4a3a13dddf0bfc6c159bbb25ba90c7087e299a336a127a5e9a2d84ca15ee6",
+    "bytes": 2479,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/06-swdl-installer.md",
+    "sha256": "0ba40141430788dd2a494810450affbabd7f40c725a0b581a6da9f1fdc282f56",
+    "bytes": 4743,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/07-display-manager-and-rear-camera.md",
+    "sha256": "450bba09eaca104a884004286db93688d5b08aaea15e54921ef369cfd32e2252",
+    "bytes": 6814,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/08-limits-faq.md",
+    "sha256": "67f75d4dd93adbd6167eaa6e2c0f3b8fb1797ec7df971c1078ec8a459daf8458",
+    "bytes": 4340,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/09-startup-image-canim.md",
+    "sha256": "587be7246fbc1725d39375249fa19d2b63a5c580014bfca79d87c52af6d523fb",
+    "bytes": 939,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/10-star-button-and-touchpad-in-carplay.md",
+    "sha256": "7559777124ebd0c055ededca6ecce8a096c641521d1e692399319a7747a4822f",
+    "bytes": 6877,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/11-vehicle-data-logger.md",
+    "sha256": "8df8f9a0b547e36b312f44c0bbe796d53fba0dcc6f9a6152d4f0a21b150b9e6f",
+    "bytes": 11845,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/12-vehicle-data-catalog.md",
+    "sha256": "4573f63b869c8a1f70ba5fc03cc848bec8da9e8d86260cfa50d77fb9a36bf73b",
+    "bytes": 37113,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/13-cockpit-overlay.md",
+    "sha256": "749360130eb81b2fb11c7744d50b0ed6cc76884e6dd2834f5322b36dabacb3aa",
+    "bytes": 14559,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/14-our-complete-setup.md",
+    "sha256": "f711d6c61aaaa53098c5fa51aa72b3894bf4044b3241217ff6a41867be70386c",
+    "bytes": 7463,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/images/car_menu_model.jpg",
+    "sha256": "a6044c1c3b66b5469343ac81a3ebe846798192c8887fa584fb61dd753ecebe0c",
+    "bytes": 178383,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/images/cockpit_final_1.jpg",
+    "sha256": "48fb457ccd9abc0f5fccda5b14e897bfc8990ca07d0a2d65131ed64ad4f7e2af",
+    "bytes": 165634,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/images/cockpit_final_2.jpg",
+    "sha256": "bf3053a1d640f7f101300ed544c00f4f40def9640bd5bb5d4d926d5a0e08a5a4",
+    "bytes": 168097,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/images/cockpit_overlay_preview.png",
+    "sha256": "555ff8d6575bca8ce6e081852ba90aec153a221fe7111a5bdf02cbdd3673bdf0",
+    "bytes": 11543,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/images/drive_select_model.jpg",
+    "sha256": "fd218a12a969363353d675075e097c125ceac74f3b28dea555326f705be01671",
+    "bytes": 180374,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/docs/images/main_menu_car_icon.jpg",
+    "sha256": "db6a7c6628f5f7e1cd51d41ee55433235f58c2624706543014cd7db7d0c297e4",
+    "bytes": 113608,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/README.md",
+    "sha256": "952b4c31ed495565234ae0e3d0e267df2355d54d0afdcee5d03cbf98c928d394",
+    "bytes": 1987,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/camera/camera_scan.sh",
+    "sha256": "34df223d2a5f63d8a872a42d7976991f40a67e93bdefe85c8ccdbdd60a7f086c",
+    "bytes": 1633,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/camera/camera_to_cockpit_test.sh",
+    "sha256": "611d6e002b79adcc51c346317134dfb76af0226f2e94f11c7896dc9a0e3c3c8e",
+    "bytes": 2967,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/camera/savelogs.sh",
+    "sha256": "d5f5446b8a9687d3894175497bb5294319246751bf65de584a8bcfd5ebc9218e",
+    "bytes": 935,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/carlook/make_menu_icon.py",
+    "sha256": "9da0d9e2f09c28ebdc7e0f30872e2127d9391916a56fce644c8e424349ea85cd",
+    "bytes": 2570,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/carlook/stage1_swap_model.py",
+    "sha256": "b7a7980cdabd88b401c7b4fcf224d8121a9f24533f863a77a40016ea1ba304b8",
+    "bytes": 1709,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/carlook/stage1b_menu_icon.py",
+    "sha256": "cfc25a280ebe36d4917211fbf0c7ac2f92b142a5b72e4c5da7c3ca522de15f75",
+    "bytes": 2183,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/carlook/stage2_lower_rims_calipers_black.py",
+    "sha256": "e0090dee2c2ace3ec9a016422f3c8cea87bc0d9213a4f95c899b123d71911fa1",
+    "bytes": 7354,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/kzb/kzb_dir.py",
+    "sha256": "368b56e6b8cf4ac7413fb82d479684f902f260cedff357adace7f9cdd69e3b19",
+    "bytes": 1468,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/kzb/kzb_extract.py",
+    "sha256": "020e6bcf7e971548ddb4b3dd5008d3835faf44b2fc19aa96341c111c281fa776",
+    "bytes": 3721,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/kzb/kzbmesh.py",
+    "sha256": "c594d968bc45e351d656b5f30161908deecc28f81e2f63a2b59c0f2c5e757c50",
+    "bytes": 2241,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/kzb/kzbpng.py",
+    "sha256": "b7aa699f377063ce04ba43053dde29ac53348f38ad41bdf68715e4bc31c18559",
+    "bytes": 675,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/README.md",
+    "sha256": "5f70d6400cd53fca98d723c3be6cff64015a9c6ad50e05fc70a2f85a6c51b515",
+    "bytes": 1176,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/composite2.py",
+    "sha256": "39118159ef8a80fe2197da326bc5e45fcdb64b9a43baa2104b48f1fb4485eb24",
+    "bytes": 4249,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/composite4.py",
+    "sha256": "f9c0492829ad263c254c577546084ca9efa9d2efcc81a0bddbe0c71f79ed1090",
+    "bytes": 6514,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/parts.py",
+    "sha256": "1f947143fdc60c77c0e9aa1c7e91995eb28357b87a2c8a7a46248342c8d99627",
+    "bytes": 3634,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/parts2.py",
+    "sha256": "57bae6f34907566abb81a2d86f42f3fbdcb56050b6b5b41015dade885d97e819",
+    "bytes": 3225,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/parts3.py",
+    "sha256": "ce2ac07849c9894d08981bd2ec2c86d82c445293997b260765fef1c64d4305f2",
+    "bytes": 4097,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/parts4.py",
+    "sha256": "91794cf2a9b4aed7a4692c26350ca824a6e218c1ff8af615b851ebe4a28745af",
+    "bytes": 2411,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/parts5.py",
+    "sha256": "8b0c7503c9832f2e431dffc38228b82b61040255f0aeb70fba54e533f9ddc714",
+    "bytes": 1370,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/render2.py",
+    "sha256": "1de49c7e5ff937b50276dd8a390f8adfc7cd37f43d08c9470e35b862ed8874a8",
+    "bytes": 1974,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/rotor.py",
+    "sha256": "693c0bddfa95b7d339d386b2a2d04c8e7607ee9235457a6ddbab794ecf2ac855",
+    "bytes": 2530,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/archive/slicer.py",
+    "sha256": "b1d5e2b03c94aa474a9ebf970a71c346a38610c313939638a612bee8db93f280",
+    "bytes": 336,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/bodykit.py",
+    "sha256": "054f50afd2ee375a3f4768c5fa1a222b6fe3650629d10b376ab53118fe26849e",
+    "bytes": 3865,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/design.py",
+    "sha256": "897a8b79d4bc1af648f43c2577cdbc3c561e173e3c93afcf98cf1655aaf065c3",
+    "bytes": 5008,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/glrender.py",
+    "sha256": "b8da0506e15e618e15b2b550260dd845577fb0861da23d559cfb2e72ed687856",
+    "bytes": 4514,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/grille.py",
+    "sha256": "9e7642e32641338a2fb92d63184cab50b29790fc8bbae70364570a8067cb924e",
+    "bytes": 1816,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/obj_preview.py",
+    "sha256": "fe47b088bca6117b959b1c6576bffef428527ad5a4b0a89084a4b059b6654456",
+    "bytes": 2140,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/render_from_kzb.py",
+    "sha256": "2f0f7c1d846c2364fcae89422df8f2062fa4cf1f64b59ea241499145607a72b5",
+    "bytes": 3733,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/scene.py",
+    "sha256": "b9456d28443605b23fb2de8106c24ec7932a2b319df4f4c8736da2f25e004096",
+    "bytes": 1198,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/preview/startup.py",
+    "sha256": "7496ee2bb15a9ac1b12611fe1a498e4861b578561827521597bd706ed1fd36c3",
+    "bytes": 4421,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/speedoverlay/README.md",
+    "sha256": "752ad1cdba7720578225ff126de262765ccd3f2e5c98bd315c6a5d8423aab293",
+    "bytes": 3964,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/speedoverlay/mcm-v1.2.6-opengl_gpu.patch",
+    "sha256": "d28c4c46655b03eebaa8a4e6903186753c17a8fc11ca8c345402aa237789a400",
+    "bytes": 931,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/speedoverlay/player/DejaVu-LICENSE.txt",
+    "sha256": "baa2e5e5cdb29e9052bbe4e171b2feb4b3314116ef9032fe11bd874c803cc815",
+    "bytes": 3937,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/speedoverlay/player/speed_font.h",
+    "sha256": "62b76c1980bf4cac8257d755f9371104bfef35f11d1fb3f22e7af0ad0af8860f",
+    "bytes": 40065,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/speedoverlay/player/speed_font_small.h",
+    "sha256": "7eee796cbae401b4a43532f7e164008ab870927f5f8192f270c15c2dc82b85a3",
+    "bytes": 18112,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/speedoverlay/player/speed_overlay.h",
+    "sha256": "fa1de511a6388cb39e5c0bac21cd715cbf7068d55cf4d4477ed0e4608d94955c",
+    "bytes": 21731,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/speedoverlay/test/overlay_test.cc",
+    "sha256": "c43a0029814319c8a063ae4ecc5571e5dc727a9744be2243c0e456d5ed720f73",
+    "bytes": 12552,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/speedoverlay/tools/make_font.py",
+    "sha256": "f9add9e61c0464825374e27d3b8f5d617f4136353f3b92de1862e021d51399c5",
+    "bytes": 1679,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/speedoverlay/tools/make_font_small.py",
+    "sha256": "5102b13b6313a752bbb4c817df9ad0ce6ab703bb2f9769795bf12048659a26ab",
+    "bytes": 3347,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/swdl/build_package.py",
+    "sha256": "ff6b10327aedaf5712f02da97fb9f9ecac38e9dd50c2f2494efee8a31835c51e",
+    "bytes": 6685,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/swdl/install.sh",
+    "sha256": "6e05445a248e512b07366faa5020e126a3321617bb3c61a3de2beb94c021e67d",
+    "bytes": 5046,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/swdl/metainfo2_template.txt",
+    "sha256": "0050810244f7d0d81137d55f270f977441a5d23efdd5bd2718e5f04ddf2e9b55",
+    "bytes": 1377,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/README.md",
+    "sha256": "b07682870c1915d2bddb9a6e78cbb7ab8cb2afb00e010a94a50634d75a5a4727",
+    "bytes": 5565,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/build_tools/check_refs.py",
+    "sha256": "e5b2972e1d46b8b593562a24c7b292bc2ffc91dbd6a7c64d5d95582875ad4556",
+    "bytes": 2025,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/build_tools/gen_listener.py",
+    "sha256": "915c9cf0896f3c4b00d999506236d7375218976c5757777940e76ef776d550fd",
+    "bytes": 1337,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/build_tools/keep_kombi.java",
+    "sha256": "44b2a8255a1f221996c22284b1656ce0de566560a9f1dce6e0b4c62caa90e5ce",
+    "bytes": 2915,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/build_tools/keep_vehicle.java",
+    "sha256": "9104f8457e4fc26b59f78bf17d82e6264b8765c585a9735dc1e4b8ce9b1b3f8f",
+    "bytes": 1008,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/sd/mod/command.sh",
+    "sha256": "767545ad6505f806b88a41048a44a8d355ac2b5afc4bc0a6330b7112f9e70919",
+    "bytes": 11360,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/sd/vehlog/carplay_card.txt",
+    "sha256": "0fa688a99130064bb165bb044e81762209c35788be12de3909a0112bbc8b53ec",
+    "bytes": 7,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/sd/vehlog/carplay_safearea.txt",
+    "sha256": "0a6b5e02cbe592ef9285db1440db99874166326dff103608c6dfd5068ec714f5",
+    "bytes": 4,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/sd/vehlog/dmdt_snapshot.sh",
+    "sha256": "911cb7ccadc37850c7341f736978566b7d2fca2c7a6dae913a295b53ce3c6557",
+    "bytes": 942,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/sd/vehlog/listen.txt",
+    "sha256": "5f83d28513d145eecfc18170706d6e6de8644c8b20d23ad237ca079e99003648",
+    "bytes": 4,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/sd/vehlog/speedoverlay.conf",
+    "sha256": "c435fc812ffee7d9e8e5a273fe2722cc81fac15262c09bc1e3327653af260ffe",
+    "bytes": 64,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/sd/vehlog/speedoverlay.sh",
+    "sha256": "39cab9e1213130e427acf210e4f5bb31e597ab89992d5bfcd5292a72d683bb96",
+    "bytes": 5890,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/sd/vehlog/street_blank.txt",
+    "sha256": "5f83d28513d145eecfc18170706d6e6de8644c8b20d23ad237ca079e99003648",
+    "bytes": 4,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/sd/vehlog/tel2acp.txt",
+    "sha256": "5f83d28513d145eecfc18170706d6e6de8644c8b20d23ad237ca079e99003648",
+    "bytes": 4,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/sd/vehlog/vehlog.sh",
+    "sha256": "19fab9bd2c516429305b7af0c0f91b9722d7232655264a1791c004c679252401",
+    "bytes": 11817,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/src/local/vehlog/Catalog.java",
+    "sha256": "0e630af059ec1ed646b4ded7aac9b2cc4f1add6863f546bbdc24ad4417eaa778",
+    "bytes": 10055,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/src/local/vehlog/Fuel.java",
+    "sha256": "203deb8d57e70d4b69548c0589cdae89e247a78b0e4777f504d9af1fe59f3f61",
+    "bytes": 8173,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/src/local/vehlog/KombiListener.java",
+    "sha256": "e1c1a3e8f47fff5bd3daf04daef04875c2eab0784a3c10736c6f00537ddcb263",
+    "bytes": 15009,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/src/local/vehlog/Listen.java",
+    "sha256": "64e78fc779f804aab04a7fcd35574b84c03c8f0bde514335c1b5de6b86cc7915",
+    "bytes": 12881,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/src/local/vehlog/StreetBlank.java",
+    "sha256": "3c8dcf4105964188ecb80f05c412c3d47bfb5a4f3f6b41bfd44a382db931ab63",
+    "bytes": 13649,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/src/local/vehlog/VehLog.java",
+    "sha256": "a8f17bbe9b8a0ef2d8b15a7681148979ffa5bdc012b583776bc96bddb0ff7a9f",
+    "bytes": 21012,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/src/local/vehlog/VehicleListener.java",
+    "sha256": "6b7bcd3becc1051ec92fd324e8fd7a831e9290dec32f74a187d5ed6ab2a3a8c5",
+    "bytes": 2739,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/src/org/dsi/ifc/global/CarViewOption.java",
+    "sha256": "63cf85b4b42017a7e5c67019a9b0402c0cc05e2a3f103bf36ef00ea51c1cfbc9",
+    "bytes": 1574,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/test/de/audi/app/car/MenuCtrl.java",
+    "sha256": "5fd66d77f4900f979263d6f2c65785262fd0388db88589a617d3058e113b29b7",
+    "bytes": 293,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/test/de/audi/tghu/navi/app/Navigation.java",
+    "sha256": "2c130afb273df455a80925d083868a3d52c67be162c11dd8408f11f11f8fed17",
+    "bytes": 476,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/test/de/audi/tghu/navi/app/cluster/DSIKOMOManager.java",
+    "sha256": "eea0a402a97c7c31992697bc06af4e4acfeada06d12e0b7e47f2f766bf26614a",
+    "bytes": 483,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/test/harness/CatalogTest.java",
+    "sha256": "26f0d9b6f8a79d588e957d3a4586f69e199fdf648939cb4314af9ff75c5e76f2",
+    "bytes": 3034,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/test/harness/FilterTest.java",
+    "sha256": "86c5803ec647eb094ea4b06312c82c8f30bb37a74a9ee74e35723160ec438ee4",
+    "bytes": 6559,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/test/harness/FuelTest.java",
+    "sha256": "0c311cd598c4d7ed1e3357dbc1d0643cef165bba97ed79d592764ddfd74aa9f7",
+    "bytes": 12062,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/test/harness/ListenTest.java",
+    "sha256": "99f3db29e21db8a6832c4649456ef48ae4393533fb69904fc69546a47fdd74dc",
+    "bytes": 9246,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/test/harness/Rearm.java",
+    "sha256": "fceebdc7547a5fc9eb442d63ae8b346fcd284ad352b7044f7bf3bb2bc9118e42",
+    "bytes": 3167,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/test/harness/Run.java",
+    "sha256": "5459b3fccbe142a92711c678dd1533704c6660b7575dcb7ea2a10c04e7f9f9d2",
+    "bytes": 5746,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
+  },
+  {
+    "path": "third_party/toprr-cockpit-overlay/tools/vehlog/test/harness/StreetTest.java",
+    "sha256": "560baeb833991f78954f114d96d96c11c38d47ba284003813b495d087758ae44",
+    "bytes": 3729,
+    "mode": "0o664",
+    "upstream_commit": "9585ea88907411958a58ebb01e89b3c452abc73c"
   }
 ]

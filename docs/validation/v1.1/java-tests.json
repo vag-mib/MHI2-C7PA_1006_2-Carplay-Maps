@@ -1,0 +1,9 @@
+{
+  "data_assertions": 22,
+  "speed_limit_assertions": 31,
+  "unchanged_stock_methods": 3,
+  "constructor_additions": "guarded start call only",
+  "stock_member_references_valid": true,
+  "overlap_with_existing_jar": [],
+  "vehicle_tested": false
+}

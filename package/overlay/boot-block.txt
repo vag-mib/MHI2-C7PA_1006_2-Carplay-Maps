@@ -1,0 +1,8 @@
+# C7PA_OVERLAY_V010_BEGIN
+if [ "$RUN_MODE" = normal ] && [ -f /mnt/app/eso/lib/c7pa-overlay-v010/c7pa-filehash ]; then
+    c7pa_hash_check=$(set -- $(cksum < /mnt/app/eso/lib/c7pa-overlay-v010/c7pa-filehash); echo "${1:-} ${2:-}")
+    if [ "$c7pa_hash_check" = '1916727214 6585' ] && [ "$(/mnt/app/eso/lib/c7pa-overlay-v010/c7pa-filehash /mnt/app/eso/lib/c7pa-overlay-v010/boot.sh)" = '38b6080e8c1714b4b33d748a08e257d2a54284b6882862c9874dc6ebd9e9bb5d' ]; then
+        . /mnt/app/eso/lib/c7pa-overlay-v010/boot.sh
+    fi
+fi
+# C7PA_OVERLAY_V010_END

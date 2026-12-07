@@ -1,0 +1,223 @@
+{
+  "passed": 54,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "as41-setup executable code unchanged",
+      "passed": true
+    },
+    {
+      "name": "as41-setup pin carplay_cluster.sh",
+      "passed": true
+    },
+    {
+      "name": "as41-setup pin as41-check",
+      "passed": true
+    },
+    {
+      "name": "as41-setup only digest constants changed",
+      "passed": true
+    },
+    {
+      "name": "as41-setup actual ARM verifier accepts new runtime",
+      "passed": true
+    },
+    {
+      "name": "as41-setup original ARM verifier rejects changed runtime",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper AltScreenV41.jar",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper as41-check",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper as41-layout",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper as41-netdiag",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper as41-rgi-launch",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper carplay_cluster.sh",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper fusion_bundles.properties",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper fusion_iap2.cfg",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper gal_dualscreen.conf",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper lib_cluster_frame.sh",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper libcarplay_cluster.so",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper libdmdt_flush.so",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper libfusion_rgi.so",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper log.sh",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper mibr-carplay111-safearea.conf",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper stream-player",
+      "passed": true
+    },
+    {
+      "name": "as41-setup still rejects tamper window_fix.sh",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check executable code unchanged",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check pin carplay_cluster.sh",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check only digest constants changed",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check actual ARM verifier accepts new runtime",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check original ARM verifier rejects changed runtime",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper AltScreenV41.jar",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper as41-layout",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper as41-netdiag",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper as41-rgi-launch",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper carplay_cluster.sh",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper fusion_bundles.properties",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper fusion_iap2.cfg",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper gal_dualscreen.conf",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper lib_cluster_frame.sh",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper libcarplay_cluster.so",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper libdmdt_flush.so",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper libfusion_rgi.so",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper log.sh",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper mibr-carplay111-safearea.conf",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper stream-player",
+      "passed": true
+    },
+    {
+      "name": "runtime/as41-check still rejects tamper window_fix.sh",
+      "passed": true
+    },
+    {
+      "name": "stream-player preserved byte for byte",
+      "passed": true
+    },
+    {
+      "name": "AltScreenV41.jar preserved byte for byte",
+      "passed": true
+    },
+    {
+      "name": "libcarplay_cluster.so preserved byte for byte",
+      "passed": true
+    },
+    {
+      "name": "libfusion_rgi.so preserved byte for byte",
+      "passed": true
+    },
+    {
+      "name": "libc7pa_overlay.so ARM32 little endian",
+      "passed": true
+    },
+    {
+      "name": "libc7pa_overlay.so no text relocation",
+      "passed": true
+    },
+    {
+      "name": "libc7pa_overlay.so QNX library dependencies",
+      "passed": true
+    },
+    {
+      "name": "c7pa-filehash ARM32 little endian",
+      "passed": true
+    },
+    {
+      "name": "c7pa-filehash no text relocation",
+      "passed": true
+    },
+    {
+      "name": "c7pa-filehash QNX library dependencies",
+      "passed": true
+    }
+  ],
+  "vehicle_tested": false
+}

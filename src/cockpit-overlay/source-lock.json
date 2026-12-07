@@ -1,0 +1,14 @@
+{
+  "distribution_version": "V1.1",
+  "component_version": "0.2.0-test",
+  "base_repo": "https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps",
+  "base_commit": "d332ee956d4e9d4f6b54ee6e7d9428d26fe2c01e",
+  "toprr_repo": "https://github.com/Toprr/audi-a6-a7-c7-mib2-high-diy-info-database-carplay-cockpit-overlay-vehicle-data-3d-car-model-kzb-mods",
+  "toprr_commit": "9585ea88907411958a58ebb01e89b3c452abc73c",
+  "private_inputs": {
+    "lsd.jxe": "a5979e98eb765c942f8b2e2beca36c74ad4b4db31a08c1bf64e4b4f1da3d2787",
+    "lsd-compile.jar": "b5f8670cf70d7d2b0d2f3a5a69502349e30f4d8f6867fb4be9a7227a135fa55b"
+  },
+  "jar_sha256": "df52ce40e89a6de1d7d067bb619dc7209cc0b53b6a099b672fcccc0357cb45e4",
+  "vehicle_tested": false
+}

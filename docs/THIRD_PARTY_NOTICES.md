@@ -20,3 +20,10 @@
 ## 新整理的上游源码
 
 四项上游源码、作者署名与许可范围见 [上游源码与功能来源](UPSTREAM_SOURCES.md)。其许可证与原始说明保留在各自 `third_party/` 目录内。GPL-3.0-only、GPL-3.0-or-later、GPL-3.0 与 MIT 各自按原文适用；原厂派生内容并未因整理而获得统一许可。
+
+## V1.1 新叠加模块
+
+- 新源码与 GPL-3.0 文本：`src/cockpit-overlay/`。
+- 未改动的 Toprr 完整快照及原许可：`third_party/toprr-cockpit-overlay/`。
+- 字体：`src/cockpit-overlay/src/player/DejaVu-LICENSE.txt`。
+- 源码仅补齐新增模块；基础组件仍保留上表原有来源与范围说明。

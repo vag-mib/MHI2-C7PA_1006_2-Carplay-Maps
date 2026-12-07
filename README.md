@@ -1,28 +1,59 @@
-# MHI2 C7PA_1006_2 Carplay Maps
+# MHI2 C7PA_1006_2 Carplay Maps · V1.1
 
-C7PA_1006_2 分发包与包内现有脚本。GitHub 仓库：`vag-mib/MHI2-C7PA_1006_2-Carplay-Maps`。
+适配 **MHI2_CN_AU57x_K1006_2 / MU1005**（`MHI2_CN_AU57X_1006_2`）。较低版本需先自行升级到适配版本。
 
-## 版本要求
+## V1.1 新增功能
 
-适配版本：**`MHI2_CN_AU57X_1006_2`**。低于此版本的车机，请先自行升级到上述适配版本，升级完成后再安装并使用投屏功能。
+CarPlay 地图投到仪表后，有有效原车数据时自动显示，无需新增快捷键：
+
+| 位置 | 信息 |
+| --- | --- |
+| 地图上方左侧 | 红圈限速标：优先读原车有效的交通标志主标，回退到原车导航当前限速 |
+| 地图下方左侧 | 车速，km/h |
+| 地图下方右侧上行 | 长期平均油耗，l/100km |
+| 地图下方右侧下行 | **≈ 估算剩余油量**，L |
+
+限速来自原车导航/交通标志接口。没有有效数据、解除限速、单位或条件不受支持时隐藏；本版不激活车辆原本没有的交通标志识别功能。
+剩余油量由原车续航和油耗估算，不是油箱传感器直接读数。原有投屏、方向盘按键、HUD/导航适配和播放器保留。
+
+**当前为测试版：桌面数据、真实 GLES 绘制、安装和回退测试已完成，国行 K1006 的实际数据、位置和表现仍待实车确认。**
 
 ## 效果图
+
+### 叠加效果参考
+
+![车速、油耗、油量和限速标参考图](docs/images/overlay-reference-v1.1.png)
+
+上图为用户提供的 [Toprr 原图](https://github.com/Toprr/audi-a6-a7-c7-mib2-high-diy-info-database-carplay-cockpit-overlay-vehicle-data-3d-car-model-kzb-mods/blob/9585ea88907411958a58ebb01e89b3c452abc73c/docs/13-cockpit-overlay.md)，原项目实测平台是欧版 K3663；用来说明效果，不代表本次国行移植已实车通过。V1.1 的新增限速圆标由本地绘制层显示。
+
+### V1.1 桌面绘制
+
+![V1.1 真实 GLES 桌面绘制示意，非实车画面](docs/images/overlay-desktop-v1.1.png)
+
+### 原版效果图
 
 ![效果图 1](docs/images/preview-01.png)
 
 ![效果图 2](docs/images/preview-02.png)
 
-## 升级包下载
+## V1.1 下载
 
-- [C7PA_1006_2.zip](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/C7PA_1006_2/C7PA_1006_2.zip)：仅包含升级文件，解压后直接得到原始升级目录。
-- [SHA-256 校验文件](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/C7PA_1006_2/C7PA_1006_2.zip.sha256)
+- [**升级包 ZIP：C7PA_1006_2-V1.1.zip**](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/v1.1/C7PA_1006_2-V1.1.zip)：解压后直接得到升级目录，不含整个源码仓库。
+- [升级包 SHA-256](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/v1.1/C7PA_1006_2-V1.1.zip.sha256)
+- [新增组件源码 ZIP](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/v1.1/C7PA_1006_2-V1.1-overlay-source.zip) · [源码 SHA-256](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/v1.1/C7PA_1006_2-V1.1-overlay-source.zip.sha256)
+- [V1.1 发布页](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/tag/v1.1) · [完整安装、撤销与数据说明](docs/V1.1.md)
 
-GitHub 的 **Source code** 下载项是仓库源码归档。
+GitHub 自动生成的 **Source code** 是整个仓库归档；刷入使用上面的升级包 ZIP。
 
 ## 安装步骤
 
-1. 解压缩升级包。
-2. 进入工程模式执行升级。升级完成后进入绿屏模式，选择 **MIB**，再选择第一个 **INSTALL**。等待片刻后，根据提示，同时按下图示的主机三个按键重启主机。重启后，测试 CarPlay 是否在仪表上显示。
+1. 解压 V1.1 升级包，将内部文件复制到 SD1 根目录，保留目录结构。
+2. 进入工程模式执行升级。
+3. 升级完成后进绿屏，选择 **MIB → 第一个 INSTALL**。同一次 INSTALL 会在原安装成功后接着安装叠加模块。
+4. 等待最后显示 **`AS_V41=FINISHED phase=install code=0`**，然后按原三键组合重启。
+5. 主机保持运行 **2 分钟** 后连接 CarPlay，按原来的方式把地图切到仪表。限速和底部信息自动随有效数据出现。
+
+已安装正常工作的原版或上一版叠加测试包，也可在车机 MMX 终端运行 `sh /fs/sda0/install-overlay.sh` 单独更新叠加模块；结束标志为 `C7PA_OVERLAY_RESULT action=install code=0`，之后重启并等待两分钟。
 
 **工程模式按键参考**
 
@@ -44,91 +75,55 @@ GitHub 的 **Source code** 下载项是仓库源码归档。
 
 ![重启快捷键](docs/images/restart-shortcut.png)
 
-## 源码范围
 
-`package/` 保留原始安装包，`third_party/` 收录四项上游的固定版本源码与许可说明。当前安装包使用的确切历史提交、本地适配修改及完整构建记录仍需补齐，具体见 [上游源码说明](docs/UPSTREAM_SOURCES.md) 与 [源码状态](docs/SOURCE_STATUS.md)。
+## 源码与验证
+
+- [新增组件源码与构建说明](src/cockpit-overlay/BUILD.md)：Java 车辆数据、原车限速解析、GLES 绘制、安装入口和校验记录更新工具。
+- [构建输入及上游固定提交](src/cockpit-overlay/source-lock.json) · [V1.1 验证记录](docs/validation/v1.1/summary.json)
+- [源码覆盖范围](docs/SOURCE_STATUS.md) · [上游来源](docs/UPSTREAM_SOURCES.md)
+
+新叠加模块提供对应源码；原包中部分核心预编译组件的历史源码和完整构建材料仍需补齐。原厂 JXE、私有编译依赖和 SDK 不在仓库中。
 
 ## 开源来源与致谢
 
 | 功能 | 原始项目 | 本地源码 |
 | --- | --- | --- |
-| 方向盘按键与长按事件处理 | [Skywalker / darth-j](https://github.com/darth-j/carplay-steering-wheel-controls) | [carplay-steering-wheel-controls](third_party/carplay-steering-wheel-controls) |
-| HUD 与仪表导航箭头 | [ekuka86](https://github.com/ekuka86/audi-mhi2-carplay-hud) | [audi-mhi2-carplay-hud](third_party/audi-mhi2-carplay-hud) |
-| CarPlay 仪表地图 | [MacsInSpace](https://github.com/MacsInSpace/mib-cluster-map) | [mib-cluster-map](third_party/mib-cluster-map) |
-| 仪表媒体信息与专辑封面参考 | [xPaiiN](https://github.com/xPaiiN/mst2-carplay-vc) | [mst2-carplay-vc 原创部分](third_party/mst2-carplay-vc) |
+| 方向盘按键与长按 | [Skywalker / darth-j](https://github.com/darth-j/carplay-steering-wheel-controls) | [快照](third_party/carplay-steering-wheel-controls) |
+| HUD 与仪表导航箭头 | [ekuka86](https://github.com/ekuka86/audi-mhi2-carplay-hud) | [快照](third_party/audi-mhi2-carplay-hud) |
+| CarPlay 仪表地图 | [MacsInSpace](https://github.com/MacsInSpace/mib-cluster-map) | [快照](third_party/mib-cluster-map) |
+| 仪表媒体/封面参考 | [xPaiiN](https://github.com/xPaiiN/mst2-carplay-vc) | [原创部分](third_party/mst2-carplay-vc) |
+| 车辆数据、车速/油耗/估算油量与绘制参考 | [Toprr](https://github.com/Toprr/audi-a6-a7-c7-mib2-high-diy-info-database-carplay-cockpit-overlay-vehicle-data-3d-car-model-kzb-mods) | [原始快照](third_party/toprr-cockpit-overlay) · [CN1006 扩展](src/cockpit-overlay) |
 
-感谢原作者与各项目的上游贡献者。HUD 上游面向 K3663；封面上游面向 MST2，并不直接适用于 MHI2。各项本地适配的来源关系、许可范围和构建依赖见 [源码整理说明](docs/UPSTREAM_SOURCES.md)。
+限速数据字段和通知处理亦参考 [amjad-alarori / chrzanowy 的原车限速研究](https://github.com/chrzanowy/mhi2-aid-carplay/tree/7fbf8f317ca10d1cab721b199b4a5786e645c8e2/speedlimit)，本版对照 CN1006 接口编译，未安装 VW 补丁或二进制。
 
-## 包内版本
+## 版本与许可
 
-| 位置 | 原始版本内容 |
-| --- | --- |
-| `package/VERSION` | `V3.6.0 "QR Edition"` |
-| `package/mod/altscreen_v41/VERSION` | `V4.4.7-LicenceRequired g231` |
-| `package/mod/au57x_altscreen_v115/VERSION` | `AS_General Release_V3.3-Origin 20261117-V3.3-Origin APP=g106` |
-
-这些是不同组件的原始版本标记，均予以保留。
-
-## 文件结构
-
-| 路径 | 内容 |
-| --- | --- |
-| `package/apps/` | 原有设备管理、备份、恢复等脚本与工具 |
-| `package/config/` | 原有配置与菜单资源 |
-| `package/esd/` | ESD 入口及设备脚本 |
-| `package/Launcher/` | 启动与文件校验相关内容 |
-| `package/mod/` | AltScreen、Java、诊断和其他组件 |
-| `package/patches/` | 原包附带的补丁与镜像 |
-| `third_party/` | 固定版本的上游源码与保留的许可证 |
-| `UPSTREAM_LOCK.json` | 上游完整提交号与收录范围 |
-| `docs/SOURCE_STATUS.md` | 现有源码覆盖范围及缺失材料 |
-| `docs/THIRD_PARTY_NOTICES.md` | 原有许可证与说明文件索引 |
-| `MANIFEST.sha256` | 原始 324 个文件的 SHA-256 清单 |
-
-`package/` 内文件与原始压缩包逐一校验一致，原有文件名、内容和版权说明均保留。仓库文档位于 `package/` 之外。`package/` 是仓库中的整理层级；原始介质根目录对应它的内部内容。
-
-## 运行环境
-
-包内脚本使用 QNX 设备路径，部分程序为 ARM ELF 格式。补丁目录包含面向 `MHI2_CN_AU57x_K1006_MU1005` 的镜像。适配范围与恢复流程需要结合对应设备和固件核实。当前内容未建立可复现的源码构建流程，也不据此声明车辆端功能验证完成。
-
-## 许可证与来源
-
-根目录 [LICENSE](LICENSE) 原样保留原分发包中的 GNU GPL v2 文本。各组件分别保留其自身的 GPL、LGPL、版权说明及原有条款；根目录文本不将所有组件统一重新许可。详见 [第三方说明索引](docs/THIRD_PARTY_NOTICES.md)。
-
-原有脚本中保留了 M.I.B. / More Incredible Bash 等上游信息。多份 NOTICE 指明对应源码另行提供，当前仓库未包含这些源码。目标设备派生组件的原有权利和限制也予以保留；本仓库不另行授予这些组件的权利。
-
-## 原始文件校验
-
-原始压缩包：`C7PA_1006_2.rar`
-
-```text
-SHA-256  f34d9455a030f230030f9928ab4e628d6390d4b63ae67a01b713af44fbfc54c2
-```
-
-压缩包内有 324 个文件，展开后的文件内容共 38,812,351 字节。`MANIFEST.sha256` 中的路径相对于仓库根目录。
+发行版本 **V1.1**，新增叠加组件版本 **0.2.0-test**；M.I.B. 与原 AltScreen 各自的版本文件继续保留。[C7PA_RELEASE](package/C7PA_RELEASE) 记录发行信息。
+根目录保留原 GPL v2 文本；新模块和各上游按自己的 GPL、LGPL、MIT、字体许可及原有条款分别适用，见 [第三方说明](docs/THIRD_PARTY_NOTICES.md)。
+`MANIFEST.sha256` 对应当前 `package/`。原始 324 文件的历史清单另存于 `docs/ORIGINAL_MANIFEST.sha256` 与 `docs/original-file-inventory.json`。
 
 ## English
 
-### Firmware requirement
+### V1.1 features and status
 
-Supported firmware: **`MHI2_CN_AU57X_1006_2`**. If your unit is running an older firmware version, update it to the supported version above before installing and using screen mirroring.
+Target: **MHI2_CN_AU57x_K1006_2 / MU1005**. Older firmware must be updated to the supported version first.
+V1.1 automatically overlays vehicle speed, long-term average consumption, **estimated** remaining fuel (≈), and a red speed-limit circle on the CarPlay cluster map.
+The limit comes from a valid effective native primary sign or the native navigation's current-road limit. Missing, invalid, conditional, advisory or unsupported-unit data is hidden; an end-of-limit event clears the old value. This does not add a traffic-recognition capability the car does not have.
+There is no new shortcut. Existing player, steering controls and navigation/HUD integration are retained.
+**Pre-release: desktop API, rendering, installer and rollback checks passed; this CN1006 port still needs vehicle validation.** The first overlay photo is an attributed Toprr K3663 reference, not a vehicle confirmation for V1.1.
 
 ### Download
 
-- [C7PA_1006_2.zip](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/C7PA_1006_2/C7PA_1006_2.zip): Upgrade files only; extract to obtain the original upgrade layout.
-- [SHA-256 checksum](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/C7PA_1006_2/C7PA_1006_2.zip.sha256)
-
-GitHub's **Source code** downloads are repository source archives.
+- [Upgrade ZIP](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/v1.1/C7PA_1006_2-V1.1.zip) · [SHA-256](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/v1.1/C7PA_1006_2-V1.1.zip.sha256)
+- [New component source ZIP](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/v1.1/C7PA_1006_2-V1.1-overlay-source.zip) · [SHA-256](https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/releases/download/v1.1/C7PA_1006_2-V1.1-overlay-source.zip.sha256)
 
 ### Installation
 
-1. Extract the upgrade package.
-2. Run the update from engineering mode. After the update, open the green engineering menu, select **MIB**, then the first **INSTALL** option. Wait briefly, then follow the on-screen prompt and press the three head-unit buttons shown in the restart diagram simultaneously to restart the MMI. After the restart, check whether CarPlay is displayed on the instrument cluster.
+Extract the upgrade files to the SD1 root, run the engineering-mode update, then open the green menu and select **MIB → the first INSTALL**. The same INSTALL also installs the new overlays.
+Wait for the final `AS_V41=FINISHED phase=install code=0`, restart using the original three-button combination, and keep the MMI running for two minutes before connecting CarPlay.
+For an already working base or the preceding overlay test, `sh /fs/sda0/install-overlay.sh` updates just the overlay on MMX; wait for its final result code 0 and restart.
+Remove the extension with `sh /fs/sda0/remove-overlay.sh`, then restart. [Details and logs](docs/V1.1.md).
 
-### Button references
+### Source coverage
 
-- [Engineering mode buttons](docs/images/engineering-mode.png)
-- [Green menu buttons](docs/images/green-menu.png)
-- [Select MIB in the green menu](docs/images/green-menu-select-mib.png)
-- [Select the first INSTALL option](docs/images/green-menu-select-install.png)
-- [Restart shortcut](docs/images/restart-shortcut.png)
+[New component source/build instructions](src/cockpit-overlay/BUILD.md) and fixed upstream snapshots are included. Historical source gaps in the base prebuilt components remain documented in [SOURCE_STATUS](docs/SOURCE_STATUS.md). Private firmware/JAR/SDK inputs are excluded. Component licenses remain separate.

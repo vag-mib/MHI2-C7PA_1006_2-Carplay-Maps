@@ -1,0 +1,25 @@
+{
+  "base_commit": "d332ee956d4e9d4f6b54ee6e7d9428d26fe2c01e",
+  "original_files": 324,
+  "modified_base_files": [
+    "esd/scripts/au57x_as_v115_install.sh",
+    "esd/scripts/au57x_as_v115_restore.sh",
+    "mod/altscreen_v41/as41-setup",
+    "mod/altscreen_v41/runtime/as41-check",
+    "mod/altscreen_v41/runtime/carplay_cluster.sh"
+  ],
+  "binary_pin_updates": {
+    "launcher_old": "2c7ba518cb25626fafc6b049add7b4deed6ab44aa80f169cc8201c08ee8e0d33",
+    "launcher_new": "d1ce9e163eaf96390b4c0f12d4da9221c7ae39e9597437dc923224a5167b715b",
+    "checker_old": "4407507accff759868aafe8eeb9e03688acdaf7ef6aabbb6b2ef5c20ca84bf2c",
+    "checker_new": "fe6222182a5ecc1a444c0f76e984b299e9d9b33a32e6b4e6a01b954cb25c39e3"
+  },
+  "preserved": [
+    "stream-player",
+    "AltScreenV41.jar",
+    "libfusion_rgi.so",
+    "PF handling",
+    "VIN handling"
+  ],
+  "vehicle_tested": false
+}

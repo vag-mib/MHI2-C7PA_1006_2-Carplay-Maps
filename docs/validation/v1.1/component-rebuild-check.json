@@ -1,0 +1,8 @@
+{
+  "byte_identical_rebuild": {
+    "C7PAOverlay.jar": true,
+    "libc7pa_overlay.so": true,
+    "c7pa-filehash": true
+  },
+  "vehicle_tested": false
+}

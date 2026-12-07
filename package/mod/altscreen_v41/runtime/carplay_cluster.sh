@@ -90,7 +90,18 @@ while kill -0 "$OWNER" 2>/dev/null; do
             if [ -e /ramdisk/as43-recovery.block ]; then sleep 1; continue; fi
             log "CarPlay cluster stream is up; starting player"
             echo "==== stream-player for CarPlay ====" >> "$PLAYER_LOG"
-            "$PLAYER" --no-ack "$SOURCE" >> "$PLAYER_LOG" 2>&1 &
+            C7PA_D=/mnt/app/eso/lib/c7pa-overlay-v010
+            C7PA_P=/mnt/persist/c7pa-overlay-v010
+            C7PA_LOAD=0
+            if [ -x "$C7PA_D/c7pa-filehash" ] && [ ! -f "$C7PA_P/disabled" ] && [ ! -f /tmp/c7pa-overlay-off ]; then
+                C7PA_CRC=$(set -- $(cksum < "$C7PA_D/c7pa-filehash"); echo "${1:-} ${2:-}")
+                if [ "$C7PA_CRC" = '1916727214 6585' ] && [ "$("$C7PA_D/c7pa-filehash" "$C7PA_D/libc7pa_overlay.so")" = '828bd9064d21b3674297b1520a25a5db6b05b534280fb77d383a62119cfeb5b7' ]; then C7PA_LOAD=1; fi
+            fi
+            if [ "$C7PA_LOAD" = 1 ]; then
+                LD_PRELOAD="$C7PA_D/libc7pa_overlay.so${LD_PRELOAD:+:$LD_PRELOAD}" "$PLAYER" --no-ack "$SOURCE" >> "$PLAYER_LOG" 2>&1 &
+            else
+                "$PLAYER" --no-ack "$SOURCE" >> "$PLAYER_LOG" 2>&1 &
+            fi
             PLAYER_PID=$!
             PLAYER_START=${SECONDS%%.*}
         fi

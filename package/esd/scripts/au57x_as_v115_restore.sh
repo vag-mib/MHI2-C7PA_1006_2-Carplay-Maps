@@ -50,7 +50,10 @@ else
     set -C
     if exec 3>"$detail"; then
         set +C
-        on -f mmx /fs/sda0/mod/altscreen_v41/entry.sh restore >&3 2>&1
+        if on -f mmx /bin/sh -c 'grep -q "^# C7PA_OVERLAY_V010_BEGIN$" /mnt/app/eso/hmi/lsd/lsd.sh'; then
+        on -f mmx /bin/sh /fs/sda0/overlay/install-feature.sh uninstall /fs/sda0 || exit $?
+    fi
+    on -f mmx /fs/sda0/mod/altscreen_v41/entry.sh restore >&3 2>&1
         rc=$?
         exec 3>&-
         cat "$detail" || { [ "$rc" -ne 0 ] || rc=74; }

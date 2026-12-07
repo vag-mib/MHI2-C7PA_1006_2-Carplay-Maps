@@ -45,6 +45,9 @@ trap 'cancelled=1' 2 15
 echo "AS_AUTH=SKIPPED_TEST_VARIANT"
 if [ "$cancelled" -ne 0 ]; then exit 143; fi
 
+if on -f mmx /bin/sh -c 'grep -q "^# C7PA_OVERLAY_V010_BEGIN$" /mnt/app/eso/hmi/lsd/lsd.sh'; then
+    on -f mmx /bin/sh /fs/sda0/overlay/install-feature.sh uninstall /fs/sda0 || exit $?
+fi
 echo 'AS INSTALL RUNNING - wait for final FINISHED before reboot'
 echo 'Wait for: AS_V41=FINISHED phase=install code=0'
 if [ -L "$base/entry.sh" ] || [ ! -x "$base/entry.sh" ]; then
@@ -63,6 +66,10 @@ else
         echo AS_V41=DETAIL_LOG_RESERVATION
         rc=74
     fi
+fi
+if [ "$rc" -eq 0 ] && [ "$cancelled" -eq 0 ]; then
+    on -f mmx /bin/sh /fs/sda0/overlay/install-feature.sh install /fs/sda0
+    rc=$?
 fi
 if [ "$cancelled" -ne 0 ]; then rc=143; fi
 if ! sync; then echo AS_V41_SYNC_FAILED; [ "$rc" -ne 0 ] || rc=74; fi

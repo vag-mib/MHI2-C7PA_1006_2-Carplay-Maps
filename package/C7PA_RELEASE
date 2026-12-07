@@ -1,0 +1,4 @@
+distribution=V1.1
+overlay_component=0.2.0-test
+status=pre-release
+base_commit=d332ee956d4e9d4f6b54ee6e7d9428d26fe2c01e
